@@ -1,1 +1,141 @@
-Temp
+- Initialization and Cleanup
+  - [ ] VR_Init
+  - [ ] VR_Shutdown
+
+- IVRSystem
+  - Display
+    - [ ] GetRecommendedRenderTargetSize
+    - [ ] GetProjectionMatrix
+    - [ ] GetProjectionRaw
+    - [ ] ComputeDistortion
+    - [ ] GetEyeToHeadTransform
+    - [ ] GetTimeSinceLastVsync
+    - [ ] GetDXGIOutputInfo
+    - [ ] GetD3D9AdapterIndex
+  - Tracking
+    - [ ] GetDeviceToAbsoluteTrackingPose
+    - [ ] ResetSeatedZeroPose
+    - [ ] GetSeatedZeroPoseToStandingAbsoluteTrackingPose
+  - Property
+    - [ ] GetTrackedDeviceClass
+    - [ ] IsTrackedDeviceConnected
+    - [ ] GetBoolTrackedDeviceProperty
+    - [ ] GetFloatTrackedDeviceProperty
+    - [ ] GetInt32TrackedDeviceProperty
+    - [ ] GetUint64TrackedDeviceProperty
+    - [ ] GetMatrix34TrackedDeviceProperty
+    - [ ] GetStringTrackedDeviceProperty
+    - [ ] GetPropErrorNameFromEnum
+  - Event
+    - [ ] PollNextEvent
+    - [ ] PollNextEventWithPose
+    - [ ] GetEventTypeNameFromEnum 
+  - Rendering
+    - [ ] GetHiddenAreaMesh
+  - Controller
+    - [ ] TriggerHapticPulse
+    - [ ] GetControllerState
+    - [ ] GetControllerStateWithPose
+    - [ ] GetButtonIdNameFromEnum
+    - [ ] GetControllerAxisTypeNameFromEnum
+    - [ ] HandleControllerOverlayInteractionAsMouse
+    - [ ] CaptureInputFocus
+    - [ ] ReleaseInputFocus
+    - [ ] IsInputFocusCapturedByAnotherProcess
+
+- IVRChaperone
+  - [ ] GetCalibrationState
+  - [ ] GetPlayAreaSize
+  - [ ] GetPlayAreaRect
+
+- IVRCompositor
+  - Initialization
+    - [ ] GetLastError
+  - Core Usage
+    - [ ] WaitGetPoses
+    - [ ] Submit
+    - [ ] ClearLastSubmittedFrame
+  - Accessors
+    - [ ] SetGamma
+    - [ ] GetGamma
+    - [ ] SetTrackingSpace
+    - [ ] GetTrackingSpace
+    - [ ] SetVSync
+    - [ ] GetVSync
+    - [ ] GetFrameTiming
+    - [ ] IsFullscreen
+  - Fade Support
+    - [ ] FadeToColor
+    - [ ] FadeGrid
+  - Focus
+    - [ ] CompositorBringToFront
+    - [ ] CompositorGoToBack
+    - [ ] CompositorQuit
+
+- IVROverlay
+  - Management
+    - [ ] FindOverlay
+    - [ ] CreateOverlay
+    - [ ] DestroyOverlay
+    - [ ] SetHighQualityOverlay
+    - [ ] GetHighQualityOverlay
+    - [ ] GetOverlayKey
+    - [ ] GetOverlayName
+    - [ ] GetOverlayImageData
+    - [ ] GetOverlayErrorNameFromEnum
+  - Rendering
+    - [ ] SetOverlayFlag
+    - [ ] GetOverlayFlag
+    - [ ] SetOverlayColor
+    - [ ] GetOverlayColor
+    - [ ] SetOverlayAlpha
+    - [ ] GetOverlayAlpha
+    - [ ] SetOverlayWidthInMeters
+    - [ ] GetOverlayWidthInMeters
+    - [ ] SetOverlayAutoCurveDistanceRangeInMeters
+    - [ ] GetOverlayAutoCurveDistanceRangeInMeters
+    - [ ] SetOverlayTextureBounds
+    - [ ] GetOverlayTextureBounds
+    - [ ] GetOverlayTransformType
+    - [ ] SetOverlayTransformAbsolute
+    - [ ] GetOverlayTransformAbsolute
+    - [ ] SetOverlayTransformTrackedDeviceRelative
+    - [ ] GetOverlayTransformTrackedDeviceRelative
+    - [ ] ShowOverlay
+    - [ ] HideOverlay
+    - [ ] IsOverlayVisible
+  - Input
+    - [ ] PollNextOverlayEvent
+    - [ ] SetOverlayInputMethod
+    - [ ] GetOverlayInputMethod
+    - [ ] SetOverlayMouseScale
+    - [ ] GetOverlayMouseScale
+    - [ ] ComputeOverlayIntersection
+    - [ ] HandleControllerOverlayInteractionAsMouse
+  - Textures
+    - [ ] SetOverlayTexture
+    - [ ] ClearOverlayTexture
+    - [ ] SetOverlayRaw
+    - [ ] SetOverlayFromFile
+  - Dashboard
+    - [ ] CreateDashboardOverlay
+    - [ ] IsDashboardVisible
+    - [ ] IsActiveDashboardOverlay
+    - [ ] SetDashboardOverlaySceneProcess
+    - [ ] GetDashboardOverlaySceneProcess
+    - [ ] ShowDashboard
+
+- IVRRenderModels
+  - [ ] LoadRenderModel
+  - [ ] FreeRenderModel
+  - [ ] GetRenderModelName
+  - [ ] GetRenderModelCount
+
+- IVRScreenshots
+  - [ ] RequestScreenshot
+  - [ ] HookScreenshot
+  - [ ] GetScreenshotPropertyType
+  - [ ] GetScreenshotPropertyFilename
+  - [ ] UpdateScreenshotProgress
+  - [ ] TakeStereoScreenshot
+  - [ ] SubmitScreenshot
