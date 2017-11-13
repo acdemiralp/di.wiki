@@ -1,1 +1,800 @@
 SDL2
+- Basics
+  - Initialization and Shutdown (SDL.h)
+    - Functions
+      - [ ] SDL_Init
+      - [ ] SDL_InitSubSystem
+      - [ ] SDL_Quit
+      - [ ] SDL_QuitSubSystem
+      - [ ] SDL_SetMainReady
+      - [ ] SDL_WasInit
+      - [ ] SDL_WinRTRunApp
+  - Configuration Variables (SDL_hints.h)
+    - Hints
+      - [ ] SDL_HINT_ACCELEROMETER_AS_JOYSTICK
+      - [ ] SDL_HINT_ANDROID_APK_EXPANSION_MAIN_FILE_VERSION
+      - [ ] SDL_HINT_ANDROID_APK_EXPANSION_PATCH_FILE_VERSION
+      - [ ] SDL_HINT_ANDROID_SEPARATE_MOUSE_AND_TOUCH
+      - [ ] SDL_HINT_APPLE_TV_CONTROLLER_UI_EVENTS
+      - [ ] SDL_HINT_APPLE_TV_REMOTE_ALLOW_ROTATION
+      - [ ] SDL_HINT_BMP_SAVE_LEGACY_FORMAT
+      - [ ] SDL_HINT_EMSCRIPTEN_KEYBOARD_ELEMENT
+      - [ ] SDL_HINT_FRAMEBUFFER_ACCELERATION
+      - [ ] SDL_HINT_GAMECONTROLLERCONFIG
+      - [ ] SDL_HINT_GRAB_KEYBOARD
+      - [ ] SDL_HINT_IDLE_TIMER_DISABLED
+      - [ ] SDL_HINT_IME_INTERNAL_EDITING
+      - [ ] SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS
+      - [ ] SDL_HINT_MAC_BACKGROUND_APP
+      - [ ] SDL_HINT_MAC_CTRL_CLICK_EMULATE_RIGHT_CLICK
+      - [ ] SDL_HINT_MOUSE_FOCUS_CLICKTHROUGH
+      - [ ] SDL_HINT_MOUSE_RELATIVE_MODE_WARP
+      - [ ] SDL_HINT_NO_SIGNAL_HANDLERS
+      - [ ] SDL_HINT_ORIENTATIONS
+      - [ ] SDL_HINT_RENDER_DIRECT3D11_DEBUG
+      - [ ] SDL_HINT_RENDER_DIRECT3D_THREADSAFE
+      - [ ] SDL_HINT_RENDER_DRIVER
+      - [ ] SDL_HINT_RENDER_OPENGL_SHADERS
+      - [ ] SDL_HINT_RENDER_SCALE_QUALITY
+      - [ ] SDL_HINT_RENDER_VSYNC
+      - [ ] SDL_HINT_RPI_VIDEO_LAYER
+      - [ ] SDL_HINT_THREAD_STACK_SIZE
+      - [ ] SDL_HINT_TIMER_RESOLUTION
+      - [ ] SDL_HINT_VIDEO_ALLOW_SCREENSAVER
+      - [ ] SDL_HINT_VIDEO_HIGHDPI_DISABLED
+      - [ ] SDL_HINT_VIDEO_MAC_FULLSCREEN_SPACES
+      - [ ] SDL_HINT_VIDEO_MINIMIZE_ON_FOCUS_LOSS
+      - [ ] SDL_HINT_VIDEO_WINDOW_SHARE_PIXEL_FORMAT
+      - [ ] SDL_HINT_VIDEO_WIN_D3DCOMPILER
+      - [ ] SDL_HINT_VIDEO_X11_NET_WM_PING
+      - [ ] SDL_HINT_VIDEO_X11_XINERAMA
+      - [ ] SDL_HINT_VIDEO_X11_XRANDR
+      - [ ] SDL_HINT_VIDEO_X11_XVIDMODE
+      - [ ] SDL_HINT_WINDOWS_DISABLE_THREAD_NAMING
+      - [ ] SDL_HINT_WINDOWS_ENABLE_MESSAGELOOP
+      - [ ] SDL_HINT_WINDOWS_NO_CLOSE_ON_ALT_F4
+      - [ ] SDL_HINT_WINDOW_FRAME_USABLE_WHILE_CURSOR_HIDDEN
+      - [ ] SDL_HINT_WINRT_HANDLE_BACK_BUTTON
+      - [ ] SDL_HINT_WINRT_PRIVACY_POLICY_LABEL
+      - [ ] SDL_HINT_WINRT_PRIVACY_POLICY_URL
+      - [ ] SDL_HINT_XINPUT_ENABLED
+      - [ ] SDL_HINT_XINPUT_USE_OLD_JOYSTICK_MAPPING
+    - Enumerations
+      - [ ] SDL_HintPriority
+    - Functions
+      - [ ] SDL_AddHintCallback
+      - [ ] SDL_ClearHints
+      - [ ] SDL_DelHintCallback
+      - [ ] SDL_GetHint
+      - [ ] SDL_GetHintBoolean
+      - [ ] SDL_SetHint
+      - [ ] SDL_SetHintWithPriority
+  - Error Handling (SDL_error.h)
+    - Functions
+      - [ ] SDL_ClearError
+      - [ ] SDL_GetError
+      - [ ] SDL_SetError
+  - Log Handling (SDL_log.h)
+    - Enumerations
+      - [ ] SDL_LOG_CATEGORY
+      - [ ] SDL_LogPriority
+    - Functions
+      - [ ] SDL_Log
+      - [ ] SDL_LogCritical
+      - [ ] SDL_LogDebug
+      - [ ] SDL_LogError
+      - [ ] SDL_LogGetOutputFunction
+      - [ ] SDL_LogGetPriority
+      - [ ] SDL_LogInfo
+      - [ ] SDL_LogMessage
+      - [ ] SDL_LogMessageV
+      - [ ] SDL_LogResetPriorities
+      - [ ] SDL_LogSetAllPriority
+      - [ ] SDL_LogSetOutputFunction
+      - [ ] SDL_LogSetPriority
+      - [ ] SDL_LogVerbose
+      - [ ] SDL_LogWarn
+  - Assertions (SDL_assert.h)
+    - Enumerations
+      - [ ] SDL_AssertState
+    - Structures
+      - [ ] SDL_assert_data
+    - Functions
+      - [ ] SDL_GetAssertionHandler
+      - [ ] SDL_GetAssertionReport
+      - [ ] SDL_GetDefaultAssertionHandler
+      - [ ] SDL_ResetAssertionReport
+      - [ ] SDL_SetAssertionHandler
+      - [ ] SDL_TriggerBreakpoint
+      - [ ] SDL_assert
+      - [ ] SDL_assert_paranoid
+      - [ ] SDL_assert_release
+  - Querying SDL Version (SDL_version.h)
+    - Structures
+      - [ ] SDL_version
+    - Functions
+      - [ ] SDL_COMPILEDVERSION
+      - [ ] SDL_GetRevision
+      - [ ] SDL_GetRevisionNumber
+      - [ ] SDL_GetVersion
+      - [ ] SDL_REVISION
+      - [ ] SDL_VERSION
+      - [ ] SDL_VERSIONNUM
+      - [ ] SDL_VERSION_ATLEAST
+
+- Video
+  - Display and Window Management (SDL_video.h)
+    - Enumerations
+      - [ ] SDL_BlendMode
+      - [ ] SDL_GLattr
+      - [ ] SDL_GLcontextFlag
+      - [ ] SDL_GLprofile
+      - [ ] SDL_HitTestResult
+      - [ ] SDL_MessageBoxButtonFlags
+      - [ ] SDL_MessageBoxColorType
+      - [ ] SDL_MessageBoxFlags
+      - [ ] SDL_WindowEventID
+      - [ ] SDL_WindowFlags
+    - Structures
+      - [ ] SDL_DisplayMode
+      - [ ] SDL_MessageBoxButtonData
+      - [ ] SDL_MessageBoxColor
+      - [ ] SDL_MessageBoxColorScheme
+      - [ ] SDL_MessageBoxData
+      - [ ] SDL_WindowEvent
+    - Functions
+      - [ ] SDL_CreateWindow
+      - [ ] SDL_CreateWindowAndRenderer
+      - [ ] SDL_CreateWindowFrom
+      - [ ] SDL_DestroyWindow
+      - [ ] SDL_DisableScreenSaver
+      - [ ] SDL_EnableScreenSaver
+      - [ ] SDL_GL_CreateContext
+      - [ ] SDL_GL_DeleteContext
+      - [ ] SDL_GL_ExtensionSupported
+      - [ ] SDL_GL_GetAttribute
+      - [ ] SDL_GL_GetCurrentContext
+      - [ ] SDL_GL_GetCurrentWindow
+      - [ ] SDL_GL_GetDrawableSize
+      - [ ] SDL_GL_GetProcAddress
+      - [ ] SDL_GL_GetSwapInterval
+      - [ ] SDL_GL_LoadLibrary
+      - [ ] SDL_GL_MakeCurrent
+      - [ ] SDL_GL_ResetAttributes
+      - [ ] SDL_GL_SetAttribute
+      - [ ] SDL_GL_SetSwapInterval
+      - [ ] SDL_GL_SwapWindow
+      - [ ] SDL_GL_UnloadLibrary
+      - [ ] SDL_GetClosestDisplayMode
+      - [ ] SDL_GetCurrentDisplayMode
+      - [ ] SDL_GetCurrentVideoDriver
+      - [ ] SDL_GetDesktopDisplayMode
+      - [ ] SDL_GetDisplayBounds
+      - [ ] SDL_GetDisplayDPI
+      - [ ] SDL_GetDisplayMode
+      - [ ] SDL_GetDisplayName
+      - [ ] SDL_GetDisplayUsableBounds
+      - [ ] SDL_GetGrabbedWindow
+      - [ ] SDL_GetNumDisplayModes
+      - [ ] SDL_GetNumVideoDisplays
+      - [ ] SDL_GetNumVideoDrivers
+      - [ ] SDL_GetVideoDriver
+      - [ ] SDL_GetWindowBordersSize
+      - [ ] SDL_GetWindowBrightness
+      - [ ] SDL_GetWindowData
+      - [ ] SDL_GetWindowDisplayIndex
+      - [ ] SDL_GetWindowDisplayMode
+      - [ ] SDL_GetWindowFlags
+      - [ ] SDL_GetWindowFromID
+      - [ ] SDL_GetWindowGammaRamp
+      - [ ] SDL_GetWindowGrab
+      - [ ] SDL_GetWindowID
+      - [ ] SDL_GetWindowMaximumSize
+      - [ ] SDL_GetWindowMinimumSize
+      - [ ] SDL_GetWindowOpacity
+      - [ ] SDL_GetWindowPixelFormat
+      - [ ] SDL_GetWindowPosition
+      - [ ] SDL_GetWindowSize
+      - [ ] SDL_GetWindowSurface
+      - [ ] SDL_GetWindowTitle
+      - [ ] SDL_GetWindowWMInfo
+      - [ ] SDL_HideWindow
+      - [ ] SDL_IsScreenSaverEnabled
+      - [ ] SDL_MaximizeWindow
+      - [ ] SDL_MinimizeWindow
+      - [ ] SDL_RaiseWindow
+      - [ ] SDL_RestoreWindow
+      - [ ] SDL_SetWindowBordered
+      - [ ] SDL_SetWindowBrightness
+      - [ ] SDL_SetWindowData
+      - [ ] SDL_SetWindowDisplayMode
+      - [ ] SDL_SetWindowFullscreen
+      - [ ] SDL_SetWindowGammaRamp
+      - [ ] SDL_SetWindowGrab
+      - [ ] SDL_SetWindowHitTest
+      - [ ] SDL_SetWindowIcon
+      - [ ] SDL_SetWindowInputFocus
+      - [ ] SDL_SetWindowMaximumSize
+      - [ ] SDL_SetWindowMinimumSize
+      - [ ] SDL_SetWindowModalFor
+      - [ ] SDL_SetWindowOpacity
+      - [ ] SDL_SetWindowPosition
+      - [ ] SDL_SetWindowResizable
+      - [ ] SDL_SetWindowSize
+      - [ ] SDL_SetWindowTitle
+      - [ ] SDL_ShowMessageBox
+      - [ ] SDL_ShowSimpleMessageBox
+      - [ ] SDL_ShowWindow
+      - [ ] SDL_UpdateWindowSurface
+      - [ ] SDL_UpdateWindowSurfaceRects
+      - [ ] SDL_VideoInit
+      - [ ] SDL_VideoQuit
+  - 2D Accelerated Rendering (SDL_render.h)
+    - Enumerations
+      - [ ] SDL_RendererFlags
+      - [ ] SDL_RendererFlip
+      - [ ] SDL_TextureAccess
+      - [ ] SDL_TextureModulate
+    - Structures
+      - [ ] SDL_Renderer
+      - [ ] SDL_RendererInfo
+      - [ ] SDL_Texture
+    - Functions
+      - [ ] SDL_CreateRenderer
+      - [ ] SDL_CreateSoftwareRenderer
+      - [ ] SDL_CreateTexture
+      - [ ] SDL_CreateTextureFromSurface
+      - [ ] SDL_CreateWindowAndRenderer
+      - [ ] SDL_DestroyRenderer
+      - [ ] SDL_DestroyTexture
+      - [ ] SDL_GL_BindTexture
+      - [ ] SDL_GL_UnbindTexture
+      - [ ] SDL_GetNumRenderDrivers
+      - [ ] SDL_GetRenderDrawBlendMode
+      - [ ] SDL_GetRenderDrawColor
+      - [ ] SDL_GetRenderDriverInfo
+      - [ ] SDL_GetRenderTarget
+      - [ ] SDL_GetRenderer
+      - [ ] SDL_GetRendererInfo
+      - [ ] SDL_GetRendererOutputSize
+      - [ ] SDL_GetTextureAlphaMod
+      - [ ] SDL_GetTextureBlendMode
+      - [ ] SDL_GetTextureColorMod
+      - [ ] SDL_LockTexture
+      - [ ] SDL_QueryTexture
+      - [ ] SDL_RenderClear
+      - [ ] SDL_RenderCopy
+      - [ ] SDL_RenderCopyEx
+      - [ ] SDL_RenderDrawLine
+      - [ ] SDL_RenderDrawLines
+      - [ ] SDL_RenderDrawPoint
+      - [ ] SDL_RenderDrawPoints
+      - [ ] SDL_RenderDrawRect
+      - [ ] SDL_RenderDrawRects
+      - [ ] SDL_RenderFillRect
+      - [ ] SDL_RenderFillRects
+      - [ ] SDL_RenderGetClipRect
+      - [ ] SDL_RenderGetIntegerScale
+      - [ ] SDL_RenderGetLogicalSize
+      - [ ] SDL_RenderGetScale
+      - [ ] SDL_RenderGetViewport
+      - [ ] SDL_RenderIsClipEnabled
+      - [ ] SDL_RenderPresent
+      - [ ] SDL_RenderReadPixels
+      - [ ] SDL_RenderSetClipRect
+      - [ ] SDL_RenderSetIntegerScale
+      - [ ] SDL_RenderSetLogicalSize
+      - [ ] SDL_RenderSetScale
+      - [ ] SDL_RenderSetViewport
+      - [ ] SDL_RenderTargetSupported
+      - [ ] SDL_SetRenderDrawBlendMode
+      - [ ] SDL_SetRenderDrawColor
+      - [ ] SDL_SetRenderTarget
+      - [ ] SDL_SetTextureAlphaMod
+      - [ ] SDL_SetTextureBlendMode
+      - [ ] SDL_SetTextureColorMod
+      - [ ] SDL_UnlockTexture
+      - [ ] SDL_UpdateTexture
+      - [ ] SDL_UpdateYUVTexture
+  - Pixel Formats and Conversion Routines (SDL_pixels.h)
+    - Enumerations
+      - [ ] SDL_PixelFormatEnum
+    - Structures
+      - [ ] SDL_Color
+      - [ ] SDL_Palette
+      - [ ] SDL_PixelFormat
+    - Functions
+      - [ ] SDL_AllocFormat
+      - [ ] SDL_AllocPalette
+      - [ ] SDL_CalculateGammaRamp
+      - [ ] SDL_FreeFormat
+      - [ ] SDL_FreePalette
+      - [ ] SDL_GetPixelFormatName
+      - [ ] SDL_GetRGB
+      - [ ] SDL_GetRGBA
+      - [ ] SDL_MapRGB
+      - [ ] SDL_MapRGBA
+      - [ ] SDL_MasksToPixelFormatEnum
+      - [ ] SDL_PixelFormatEnumToMasks
+      - [ ] SDL_SetPaletteColors
+      - [ ] SDL_SetPixelFormatPalette
+  - Rectangle Functions (SDL_rect.h)
+    - Enumerations
+      - [ ] SDL_Point
+      - [ ] SDL_Rect
+    - Functions
+      - [ ] SDL_EnclosePoints
+      - [ ] SDL_HasIntersection
+      - [ ] SDL_IntersectRect
+      - [ ] SDL_IntersectRectAndLine
+      - [ ] SDL_PointInRect
+      - [ ] SDL_RectEmpty
+      - [ ] SDL_RectEquals
+      - [ ] SDL_UnionRect
+  - Surface Creation and Simple Drawing (SDL_surface.h)
+    - Enumerations
+      - [ ] SDL_Surface
+    - Functions
+      - [ ] SDL_BlitScaled
+      - [ ] SDL_BlitSurface
+      - [ ] SDL_ConvertPixels
+      - [ ] SDL_ConvertSurface
+      - [ ] SDL_ConvertSurfaceFormat
+      - [ ] SDL_CreateRGBSurface
+      - [ ] SDL_CreateRGBSurfaceFrom
+      - [ ] SDL_CreateRGBSurfaceWithFormat
+      - [ ] SDL_CreateRGBSurfaceWithFormatFrom
+      - [ ] SDL_FillRect
+      - [ ] SDL_FillRects
+      - [ ] SDL_FreeSurface
+      - [ ] SDL_GetClipRect
+      - [ ] SDL_GetColorKey
+      - [ ] SDL_GetSurfaceAlphaMod
+      - [ ] SDL_GetSurfaceBlendMode
+      - [ ] SDL_GetSurfaceColorMod
+      - [ ] SDL_LoadBMP
+      - [ ] SDL_LoadBMP_RW
+      - [ ] SDL_LockSurface
+      - [ ] SDL_LowerBlit
+      - [ ] SDL_LowerBlitScaled
+      - [ ] SDL_MUSTLOCK
+      - [ ] SDL_SaveBMP
+      - [ ] SDL_SaveBMP_RW
+      - [ ] SDL_SetClipRect
+      - [ ] SDL_SetColorKey
+      - [ ] SDL_SetSurfaceAlphaMod
+      - [ ] SDL_SetSurfaceBlendMode
+      - [ ] SDL_SetSurfaceColorMod
+      - [ ] SDL_SetSurfacePalette
+      - [ ] SDL_SetSurfaceRLE
+      - [ ] SDL_UnlockSurface
+  - Platform-specific Window Management (SDL_syswm.h)
+    - Enumerations
+      - [ ] SDL_SYSWM_TYPE
+    - Structures
+      - [ ] SDL_SysWMinfo
+      - [ ] SDL_SysWMmsg
+    - Functions
+      - [ ] SDL_GetWindowWMInfo
+  - Clipboard Handling (SDL_clipboard.h)
+    - Functions
+      - [ ] SDL_GetClipboardText
+      - [ ] SDL_HasClipboardText
+      - [ ] SDL_SetClipboardText
+
+- Input Events
+  - Event Handling (SDL_events.h)
+    - Enumerations
+      - [ ] SDL_EventType
+      - [ ] SDL_WindowEventID
+    - Structures
+      - [ ] SDL_AudioDeviceEvent
+      - [ ] SDL_ControllerAxisEvent
+      - [ ] SDL_ControllerButtonEvent
+      - [ ] SDL_ControllerDeviceEvent
+      - [ ] SDL_DollarGestureEvent
+      - [ ] SDL_DropEvent
+      - [ ] SDL_Event
+      - [ ] SDL_Finger
+      - [ ] SDL_JoyAxisEvent
+      - [ ] SDL_JoyBallEvent
+      - [ ] SDL_JoyButtonEvent
+      - [ ] SDL_JoyDeviceEvent
+      - [ ] SDL_JoyHatEvent
+      - [ ] SDL_KeyboardEvent
+      - [ ] SDL_MouseButtonEvent
+      - [ ] SDL_MouseMotionEvent
+      - [ ] SDL_MouseWheelEvent
+      - [ ] SDL_MultiGestureEvent
+      - [ ] SDL_QuitEvent
+      - [ ] SDL_SysWMEvent
+      - [ ] SDL_TextEditingEvent
+      - [ ] SDL_TextInputEvent
+      - [ ] SDL_TouchFingerEvent
+      - [ ] SDL_UserEvent
+      - [ ] SDL_WindowEvent
+    - Functions
+      - [ ] SDL_AddEventWatch
+      - [ ] SDL_DelEventWatch
+      - [ ] SDL_EventState
+      - [ ] SDL_FilterEvents
+      - [ ] SDL_FlushEvent
+      - [ ] SDL_FlushEvents
+      - [ ] SDL_GetEventFilter
+      - [ ] SDL_GetEventState
+      - [ ] SDL_GetNumTouchDevices
+      - [ ] SDL_GetNumTouchFingers
+      - [ ] SDL_GetTouchDevice
+      - [ ] SDL_GetTouchFinger
+      - [ ] SDL_HasEvent
+      - [ ] SDL_HasEvents
+      - [ ] SDL_LoadDollarTemplates
+      - [ ] SDL_PeepEvents
+      - [ ] SDL_PollEvent
+      - [ ] SDL_PumpEvents
+      - [ ] SDL_PushEvent
+      - [ ] SDL_QuitRequested
+      - [ ] SDL_RecordGesture
+      - [ ] SDL_RegisterEvents
+      - [ ] SDL_SaveAllDollarTemplates
+      - [ ] SDL_SaveDollarTemplate
+      - [ ] SDL_SetEventFilter
+      - [ ] SDL_WaitEvent
+      - [ ] SDL_WaitEventTimeout
+  - Keyboard Support (SDL_keyboard.h, SDL_keycode.h, SDL_scancode.h)
+    - Enumerations
+      - [ ] SDL_Keycode
+      - [ ] SDL_Keymod
+      - [ ] SDL_Scancode
+    - Structures
+      - [ ] SDL_Keysym
+    - Functions
+      - [ ] SDL_GetKeyFromName
+      - [ ] SDL_GetKeyFromScancode
+      - [ ] SDL_GetKeyName
+      - [ ] SDL_GetKeyboardFocus
+      - [ ] SDL_GetKeyboardState
+      - [ ] SDL_GetModState
+      - [ ] SDL_GetScancodeFromKey
+      - [ ] SDL_GetScancodeFromName
+      - [ ] SDL_GetScancodeName
+      - [ ] SDL_HasScreenKeyboardSupport
+      - [ ] SDL_IsScreenKeyboardShown
+      - [ ] SDL_IsTextInputActive
+      - [ ] SDL_SetModState
+      - [ ] SDL_SetTextInputRect
+      - [ ] SDL_StartTextInput
+      - [ ] SDL_StopTextInput
+  - Mouse Support (SDL_mouse.h)
+    - Functions
+      - [ ] SDL_CaptureMouse
+      - [ ] SDL_CreateColorCursor
+      - [ ] SDL_CreateCursor
+      - [ ] SDL_CreateSystemCursor
+      - [ ] SDL_FreeCursor
+      - [ ] SDL_GetCursor
+      - [ ] SDL_GetDefaultCursor
+      - [ ] SDL_GetGlobalMouseState
+      - [ ] SDL_GetMouseFocus
+      - [ ] SDL_GetMouseState
+      - [ ] SDL_GetRelativeMouseMode
+      - [ ] SDL_GetRelativeMouseState
+      - [ ] SDL_SetCursor
+      - [ ] SDL_SetRelativeMouseMode
+      - [ ] SDL_ShowCursor
+      - [ ] SDL_WarpMouseGlobal
+      - [ ] SDL_WarpMouseInWindow
+  - Joystick Support (SDL_joystick.h)
+    - Enumerations
+      - [ ] SDL_JoystickPowerLevel
+    - Functions
+      - [ ] SDL_JoystickClose
+      - [ ] SDL_JoystickCurrentPowerLevel
+      - [ ] SDL_JoystickEventState
+      - [ ] SDL_JoystickFromInstanceID
+      - [ ] SDL_JoystickGetAttached
+      - [ ] SDL_JoystickGetAxis
+      - [ ] SDL_JoystickGetBall
+      - [ ] SDL_JoystickGetButton
+      - [ ] SDL_JoystickGetDeviceGUID
+      - [ ] SDL_JoystickGetGUID
+      - [ ] SDL_JoystickGetGUIDFromString
+      - [ ] SDL_JoystickGetGUIDString
+      - [ ] SDL_JoystickGetHat
+      - [ ] SDL_JoystickInstanceID
+      - [ ] SDL_JoystickName
+      - [ ] SDL_JoystickNameForIndex
+      - [ ] SDL_JoystickNumAxes
+      - [ ] SDL_JoystickNumBalls
+      - [ ] SDL_JoystickNumButtons
+      - [ ] SDL_JoystickNumHats
+      - [ ] SDL_JoystickOpen
+      - [ ] SDL_JoystickUpdate
+      - [ ] SDL_NumJoysticks
+  - Game Controller Support (SDL_gamecontroller.h)
+    - Enumerations
+      - [ ] SDL_GameControllerAxis
+      - [ ] SDL_GameControllerButton
+    - Functions
+      - [ ] SDL_GameControllerAddMapping
+      - [ ] SDL_GameControllerAddMappingsFromFile
+      - [ ] SDL_GameControllerAddMappingsFromRW
+      - [ ] SDL_GameControllerClose
+      - [ ] SDL_GameControllerEventState
+      - [ ] SDL_GameControllerFromInstanceID
+      - [ ] SDL_GameControllerGetAttached
+      - [ ] SDL_GameControllerGetAxis
+      - [ ] SDL_GameControllerGetAxisFromString
+      - [ ] SDL_GameControllerGetBindForAxis
+      - [ ] SDL_GameControllerGetBindForButton
+      - [ ] SDL_GameControllerGetButton
+      - [ ] SDL_GameControllerGetButtonFromString
+      - [ ] SDL_GameControllerGetJoystick
+      - [ ] SDL_GameControllerGetStringForAxis
+      - [ ] SDL_GameControllerGetStringForButton
+      - [ ] SDL_GameControllerMapping
+      - [ ] SDL_GameControllerMappingForGUID
+      - [ ] SDL_GameControllerName
+      - [ ] SDL_GameControllerNameForIndex
+      - [ ] SDL_GameControllerOpen
+      - [ ] SDL_GameControllerUpdate
+      - [ ] SDL_IsGameController
+
+- Force Feedback
+  - Force Feedback Support (SDL_haptic.h)
+    - Structures
+      - [ ] SDL_HapticCondition
+      - [ ] SDL_HapticConstant
+      - [ ] SDL_HapticCustom
+      - [ ] SDL_HapticDirection
+      - [ ] SDL_HapticEffect
+      - [ ] SDL_HapticLeftRight
+      - [ ] SDL_HapticPeriodic
+      - [ ] SDL_HapticRamp
+    - Functions
+      - [ ] SDL_HapticClose
+      - [ ] SDL_HapticDestroyEffect
+      - [ ] SDL_HapticEffectSupported
+      - [ ] SDL_HapticGetEffectStatus
+      - [ ] SDL_HapticIndex
+      - [ ] SDL_HapticName
+      - [ ] SDL_HapticNewEffect
+      - [ ] SDL_HapticNumAxes
+      - [ ] SDL_HapticNumEffects
+      - [ ] SDL_HapticNumEffectsPlaying
+      - [ ] SDL_HapticOpen
+      - [ ] SDL_HapticOpenFromJoystick
+      - [ ] SDL_HapticOpenFromMouse
+      - [ ] SDL_HapticOpened
+      - [ ] SDL_HapticPause
+      - [ ] SDL_HapticQuery
+      - [ ] SDL_HapticRumbleInit
+      - [ ] SDL_HapticRumblePlay
+      - [ ] SDL_HapticRumbleStop
+      - [ ] SDL_HapticRumbleSupported
+      - [ ] SDL_HapticRunEffect
+      - [ ] SDL_HapticSetAutocenter
+      - [ ] SDL_HapticSetGain
+      - [ ] SDL_HapticStopAll
+      - [ ] SDL_HapticStopEffect
+      - [ ] SDL_HapticUnpause
+      - [ ] SDL_HapticUpdateEffect
+      - [ ] SDL_JoystickIsHaptic
+      - [ ] SDL_MouseIsHaptic
+      - [ ] SDL_NumHaptics
+
+- Audio
+  - Audio Device Management and Audio Playback (SDL_audio.h)
+    - Enumerations
+      - [ ] SDL_AudioFormat
+      - [ ] SDL_AudioStatus
+    - Structures
+      - [ ] SDL_AudioCVT
+      - [ ] SDL_AudioSpec
+    - Functions
+      - [ ] SDL_AudioInit
+      - [ ] SDL_AudioQuit
+      - [ ] SDL_BuildAudioCVT
+      - [ ] SDL_ClearQueuedAudio
+      - [ ] SDL_CloseAudio
+      - [ ] SDL_CloseAudioDevice
+      - [ ] SDL_ConvertAudio
+      - [ ] SDL_DequeueAudio
+      - [ ] SDL_FreeWAV
+      - [ ] SDL_GetAudioDeviceName
+      - [ ] SDL_GetAudioDeviceStatus
+      - [ ] SDL_GetAudioDriver
+      - [ ] SDL_GetAudioStatus
+      - [ ] SDL_GetCurrentAudioDriver
+      - [ ] SDL_GetNumAudioDevices
+      - [ ] SDL_GetNumAudioDrivers
+      - [ ] SDL_GetQueuedAudioSize
+      - [ ] SDL_LoadWAV
+      - [ ] SDL_LoadWAV_RW
+      - [ ] SDL_LockAudio
+      - [ ] SDL_LockAudioDevice
+      - [ ] SDL_MixAudio
+      - [ ] SDL_MixAudioFormat
+      - [ ] SDL_OpenAudio
+      - [ ] SDL_OpenAudioDevice
+      - [ ] SDL_PauseAudio
+      - [ ] SDL_PauseAudioDevice
+      - [ ] SDL_QueueAudio
+      - [ ] SDL_UnlockAudio
+      - [ ] SDL_UnlockAudioDevice
+
+- Threads
+  - Thread Management (SDL_thread.h)
+    - Enumerations
+      - [ ] SDL_ThreadPriority
+    - Functions
+      - [ ] SDL_CreateThread
+      - [ ] SDL_DetachThread
+      - [ ] SDL_GetThreadID
+      - [ ] SDL_GetThreadName
+      - [ ] SDL_SetThreadPriority
+      - [ ] SDL_TLSCreate
+      - [ ] SDL_TLSGet
+      - [ ] SDL_TLSSet
+      - [ ] SDL_ThreadID
+      - [ ] SDL_WaitThread
+  - Thread Synchronization Primitives (SDL_mutex.h)
+    - Functions
+      - [ ] SDL_CondBroadcast
+      - [ ] SDL_CondSignal
+      - [ ] SDL_CondWait
+      - [ ] SDL_CondWaitTimeout
+      - [ ] SDL_CreateCond
+      - [ ] SDL_CreateMutex
+      - [ ] SDL_CreateSemaphore
+      - [ ] SDL_DestroyCond
+      - [ ] SDL_DestroyMutex
+      - [ ] SDL_DestroySemaphore
+      - [ ] SDL_LockMutex
+      - [ ] SDL_SemPost
+      - [ ] SDL_SemTryWait
+      - [ ] SDL_SemValue
+      - [ ] SDL_SemWait
+      - [ ] SDL_SemWaitTimeout
+      - [ ] SDL_TryLockMutex
+      - [ ] SDL_UnlockMutex
+  - Atomic Operations (SDL_atomic.h)
+    - Structures
+      - [ ] SDL_atomic_t
+    - Functions
+      - [ ] SDL_AtomicAdd
+      - [ ] SDL_AtomicCAS
+      - [ ] SDL_AtomicCASPtr
+      - [ ] SDL_AtomicDecRef
+      - [ ] SDL_AtomicGet
+      - [ ] SDL_AtomicGetPtr
+      - [ ] SDL_AtomicIncRef
+      - [ ] SDL_AtomicLock
+      - [ ] SDL_AtomicSet
+      - [ ] SDL_AtomicSetPtr
+      - [ ] SDL_AtomicTryLock
+      - [ ] SDL_AtomicUnlock
+      - [ ] SDL_CompilerBarrier
+
+- Timers
+  - Timer Support (SDL_timer.h)
+    - Functions
+      - [ ] SDL_AddTimer
+      - [ ] SDL_Delay
+      - [ ] SDL_GetPerformanceCounter
+      - [ ] SDL_GetPerformanceFrequency
+      - [ ] SDL_GetTicks
+      - [ ] SDL_RemoveTimer
+      - [ ] SDL_TICKS_PASSED
+
+- File Abstraction
+  - Filesystem Paths (SDL_filesystem.h)
+    - Functions
+      - [ ] SDL_GetBasePath
+      - [ ] SDL_GetPrefPath
+  - File I/O Abstraction (SDL_rwops.h)
+    - Structures
+      - [ ] SDL_RWops
+    - Functions
+      - [ ] SDL_AllocRW
+      - [ ] SDL_FreeRW
+      - [ ] SDL_RWFromConstMem
+      - [ ] SDL_RWFromFP
+      - [ ] SDL_RWFromFile
+      - [ ] SDL_RWFromMem
+      - [ ] SDL_RWclose
+      - [ ] SDL_RWread
+      - [ ] SDL_RWseek
+      - [ ] SDL_RWsize
+      - [ ] SDL_RWtell
+      - [ ] SDL_RWwrite
+      - [ ] SDL_ReadBE16
+      - [ ] SDL_ReadBE32
+      - [ ] SDL_ReadBE64
+      - [ ] SDL_ReadLE16
+      - [ ] SDL_ReadLE32
+      - [ ] SDL_ReadLE64
+      - [ ] SDL_ReadU8
+      - [ ] SDL_WriteBE16
+      - [ ] SDL_WriteBE32
+      - [ ] SDL_WriteBE64
+      - [ ] SDL_WriteLE16
+      - [ ] SDL_WriteLE32
+      - [ ] SDL_WriteLE64
+      - [ ] SDL_WriteU8
+
+- Shared Object Support
+  - Shared Object Loading and Function Lookup (SDL_loadso.h)
+    - Functions
+      - [ ] SDL_LoadFunction
+      - [ ] SDL_LoadObject
+      - [ ] SDL_UnloadObject
+
+- Platform and CPU Information
+  - Platform Detection (SDL_platform.h)
+    - Functions
+      - [ ] SDL_GetPlatform
+  - CPU Feature Detection (SDL_cpuinfo.h)
+    - Functions
+      - [ ] SDL_GetCPUCacheLineSize
+      - [ ] SDL_GetCPUCount
+      - [ ] SDL_GetSystemRAM
+      - [ ] SDL_Has3DNow
+      - [ ] SDL_HasAVX
+      - [ ] SDL_HasAVX2
+      - [ ] SDL_HasAltiVec
+      - [ ] SDL_HasMMX
+      - [ ] SDL_HasRDTSC
+      - [ ] SDL_HasSSE
+      - [ ] SDL_HasSSE2
+      - [ ] SDL_HasSSE3
+      - [ ] SDL_HasSSE41
+      - [ ] SDL_HasSSE42
+  - Byte Order and Byte Swapping (SDL_endian.h)
+    - Functions
+      - [ ] SDL_Swap16
+      - [ ] SDL_Swap32
+      - [ ] SDL_Swap64
+      - [ ] SDL_SwapBE16
+      - [ ] SDL_SwapBE32
+      - [ ] SDL_SwapBE64
+      - [ ] SDL_SwapFloat
+      - [ ] SDL_SwapFloatBE
+      - [ ] SDL_SwapFloatLE
+      - [ ] SDL_SwapLE16
+      - [ ] SDL_SwapLE32
+      - [ ] SDL_SwapLE64
+  - Bit Manipulation (SDL_bits.h)
+    - Functions
+      - [ ] SDL_MostSignificantBitIndex32
+
+- Power Management
+  - Power Management Status (SDL_power.h)
+    - Enumerations
+      - [ ] SDL_PowerState
+    - Functions
+      - [ ] SDL_GetPowerInfo
+
+- Additional Functionality
+  - Platform-specific Functionality (SDL_system.h)
+    - Enumerations
+      - [ ] SDL_WinRT_Path
+    - Functions
+      - [ ] SDL_AndroidGetActivity
+      - [ ] SDL_AndroidGetExternalStoragePath
+      - [ ] SDL_AndroidGetExternalStorageState
+      - [ ] SDL_AndroidGetInternalStoragePath
+      - [ ] SDL_AndroidGetJNIEnv
+      - [ ] SDL_DXGIGetOutputInfo
+      - [ ] SDL_Direct3D9GetAdapterIndex
+      - [ ] SDL_RenderGetD3D9Device
+      - [ ] SDL_SetWindowsMessageHook
+      - [ ] SDL_WinRTGetFSPathUNICODE
+      - [ ] SDL_WinRTGetFSPathUTF8
+      - [ ] SDL_iPhoneSetAnimationCallback
+      - [ ] SDL_iPhoneSetEventPump
+  - Standard-library Functionality (SDL_stdinc.h)
+    - Enumerations
+      - [ ] SDL_bool
+    - Functions
+      - [ ] SDL_acos
