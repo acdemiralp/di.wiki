@@ -111,14 +111,14 @@ SDL2
       - [ ] ~~SDL_assert_release~~
   - Querying SDL Version (SDL_version.h)
     - Structures
-      - [ ] SDL_version
+      - [x] SDL_version
     - Functions
       - [ ] ~~SDL_COMPILEDVERSION~~
       - [ ] ~~SDL_GetRevision~~
       - [ ] ~~SDL_GetRevisionNumber~~
-      - [ ] SDL_GetVersion
+      - [ ] ~~SDL_GetVersion~~
       - [ ] ~~SDL_REVISION~~
-      - [ ] ~~SDL_VERSION~~
+      - [x] SDL_VERSION
       - [ ] ~~SDL_VERSIONNUM~~
       - [ ] ~~SDL_VERSION_ATLEAST~~
 
@@ -153,149 +153,149 @@ SDL2
       - [x] SDL_GL_DeleteContext
       - [ ] ~~SDL_GL_ExtensionSupported~~
       - [ ] ~~SDL_GL_GetAttribute~~
-      - [ ] SDL_GL_GetCurrentContext
-      - [ ] SDL_GL_GetCurrentWindow
-      - [ ] SDL_GL_GetDrawableSize
-      - [ ] SDL_GL_GetProcAddress
-      - [ ] SDL_GL_GetSwapInterval
-      - [ ] SDL_GL_LoadLibrary
-      - [ ] SDL_GL_MakeCurrent
-      - [ ] SDL_GL_ResetAttributes
-      - [ ] SDL_GL_SetAttribute
-      - [ ] SDL_GL_SetSwapInterval
-      - [ ] SDL_GL_SwapWindow
-      - [ ] SDL_GL_UnloadLibrary
-      - [ ] SDL_GetClosestDisplayMode
-      - [ ] SDL_GetCurrentDisplayMode
-      - [ ] SDL_GetCurrentVideoDriver
-      - [ ] SDL_GetDesktopDisplayMode
-      - [ ] SDL_GetDisplayBounds
-      - [ ] SDL_GetDisplayDPI
-      - [ ] SDL_GetDisplayMode
-      - [ ] SDL_GetDisplayName
-      - [ ] SDL_GetDisplayUsableBounds
-      - [ ] SDL_GetGrabbedWindow
-      - [ ] SDL_GetNumDisplayModes
-      - [ ] SDL_GetNumVideoDisplays
-      - [ ] SDL_GetNumVideoDrivers
-      - [ ] SDL_GetVideoDriver
-      - [ ] SDL_GetWindowBordersSize
-      - [ ] SDL_GetWindowBrightness
-      - [ ] SDL_GetWindowData
-      - [ ] SDL_GetWindowDisplayIndex
-      - [ ] SDL_GetWindowDisplayMode
-      - [ ] SDL_GetWindowFlags
-      - [ ] SDL_GetWindowFromID
-      - [ ] SDL_GetWindowGammaRamp
-      - [ ] SDL_GetWindowGrab
-      - [ ] SDL_GetWindowID
-      - [ ] SDL_GetWindowMaximumSize
-      - [ ] SDL_GetWindowMinimumSize
-      - [ ] SDL_GetWindowOpacity
-      - [ ] SDL_GetWindowPixelFormat
-      - [ ] SDL_GetWindowPosition
-      - [ ] SDL_GetWindowSize
-      - [ ] SDL_GetWindowSurface
-      - [ ] SDL_GetWindowTitle
-      - [ ] SDL_GetWindowWMInfo
-      - [ ] SDL_HideWindow
-      - [ ] SDL_IsScreenSaverEnabled
-      - [ ] SDL_MaximizeWindow
-      - [ ] SDL_MinimizeWindow
-      - [ ] SDL_RaiseWindow
-      - [ ] SDL_RestoreWindow
-      - [ ] SDL_SetWindowBordered
-      - [ ] SDL_SetWindowBrightness
-      - [ ] SDL_SetWindowData
-      - [ ] SDL_SetWindowDisplayMode
-      - [ ] SDL_SetWindowFullscreen
-      - [ ] SDL_SetWindowGammaRamp
-      - [ ] SDL_SetWindowGrab
+      - [x] SDL_GL_GetCurrentContext
+      - [x] SDL_GL_GetCurrentWindow
+      - [x] SDL_GL_GetDrawableSize
+      - [ ] ~~SDL_GL_GetProcAddress~~
+      - [x] SDL_GL_GetSwapInterval
+      - [ ] ~~SDL_GL_LoadLibrary~~
+      - [x] SDL_GL_MakeCurrent
+      - [ ] ~~SDL_GL_ResetAttributes~~
+      - [x] SDL_GL_SetAttribute
+      - [x] SDL_GL_SetSwapInterval
+      - [x] SDL_GL_SwapWindow
+      - [ ] ~~SDL_GL_UnloadLibrary~~
+      - [x] SDL_GetClosestDisplayMode
+      - [x] SDL_GetCurrentDisplayMode
+      - [x] SDL_GetCurrentVideoDriver
+      - [x] SDL_GetDesktopDisplayMode
+      - [x] SDL_GetDisplayBounds
+      - [x] SDL_GetDisplayDPI
+      - [x] SDL_GetDisplayMode
+      - [x] SDL_GetDisplayName
+      - [x] SDL_GetDisplayUsableBounds
+      - [ ] ~~SDL_GetGrabbedWindow~~
+      - [x] SDL_GetNumDisplayModes
+      - [x] SDL_GetNumVideoDisplays
+      - [x] SDL_GetNumVideoDrivers
+      - [x] SDL_GetVideoDriver
+      - [x] SDL_GetWindowBordersSize
+      - [x] SDL_GetWindowBrightness
+      - [ ] ~~SDL_GetWindowData~~
+      - [x] SDL_GetWindowDisplayIndex
+      - [x] SDL_GetWindowDisplayMode
+      - [x] SDL_GetWindowFlags
+      - [ ] ~~SDL_GetWindowFromID~~
+      - [x] SDL_GetWindowGammaRamp
+      - [x] SDL_GetWindowGrab
+      - [ ] ~~SDL_GetWindowID~~
+      - [x] SDL_GetWindowMaximumSize
+      - [x] SDL_GetWindowMinimumSize
+      - [x] SDL_GetWindowOpacity
+      - [ ] ~~SDL_GetWindowPixelFormat~~
+      - [x] SDL_GetWindowPosition
+      - [x] SDL_GetWindowSize
+      - [ ] ~~SDL_GetWindowSurface~~
+      - [x] SDL_GetWindowTitle
+      - [x] SDL_GetWindowWMInfo
+      - [x] SDL_HideWindow
+      - [x] SDL_IsScreenSaverEnabled
+      - [x] SDL_MaximizeWindow
+      - [x] SDL_MinimizeWindow
+      - [x] SDL_RaiseWindow
+      - [x] SDL_RestoreWindow
+      - [x] SDL_SetWindowBordered
+      - [x] SDL_SetWindowBrightness
+      - [ ] ~~SDL_SetWindowData~~
+      - [x] SDL_SetWindowDisplayMode
+      - [x] SDL_SetWindowFullscreen
+      - [x] SDL_SetWindowGammaRamp
+      - [x] SDL_SetWindowGrab
       - [ ] SDL_SetWindowHitTest
-      - [ ] SDL_SetWindowIcon
-      - [ ] SDL_SetWindowInputFocus
-      - [ ] SDL_SetWindowMaximumSize
-      - [ ] SDL_SetWindowMinimumSize
-      - [ ] SDL_SetWindowModalFor
-      - [ ] SDL_SetWindowOpacity
-      - [ ] SDL_SetWindowPosition
-      - [ ] SDL_SetWindowResizable
-      - [ ] SDL_SetWindowSize
-      - [ ] SDL_SetWindowTitle
-      - [ ] SDL_ShowMessageBox
-      - [ ] SDL_ShowSimpleMessageBox
-      - [ ] SDL_ShowWindow
-      - [ ] SDL_UpdateWindowSurface
-      - [ ] SDL_UpdateWindowSurfaceRects
-      - [ ] SDL_VideoInit
-      - [ ] SDL_VideoQuit
-  - 2D Accelerated Rendering (SDL_render.h)
-    - Enumerations
-      - [ ] SDL_RendererFlags
-      - [ ] SDL_RendererFlip
-      - [ ] SDL_TextureAccess
-      - [ ] SDL_TextureModulate
-    - Structures
-      - [ ] SDL_Renderer
-      - [ ] SDL_RendererInfo
-      - [ ] SDL_Texture
-    - Functions
-      - [ ] SDL_CreateRenderer
-      - [ ] SDL_CreateSoftwareRenderer
-      - [ ] SDL_CreateTexture
-      - [ ] SDL_CreateTextureFromSurface
-      - [ ] SDL_CreateWindowAndRenderer
-      - [ ] SDL_DestroyRenderer
-      - [ ] SDL_DestroyTexture
-      - [ ] SDL_GL_BindTexture
-      - [ ] SDL_GL_UnbindTexture
-      - [ ] SDL_GetNumRenderDrivers
-      - [ ] SDL_GetRenderDrawBlendMode
-      - [ ] SDL_GetRenderDrawColor
-      - [ ] SDL_GetRenderDriverInfo
-      - [ ] SDL_GetRenderTarget
-      - [ ] SDL_GetRenderer
-      - [ ] SDL_GetRendererInfo
-      - [ ] SDL_GetRendererOutputSize
-      - [ ] SDL_GetTextureAlphaMod
-      - [ ] SDL_GetTextureBlendMode
-      - [ ] SDL_GetTextureColorMod
-      - [ ] SDL_LockTexture
-      - [ ] SDL_QueryTexture
-      - [ ] SDL_RenderClear
-      - [ ] SDL_RenderCopy
-      - [ ] SDL_RenderCopyEx
-      - [ ] SDL_RenderDrawLine
-      - [ ] SDL_RenderDrawLines
-      - [ ] SDL_RenderDrawPoint
-      - [ ] SDL_RenderDrawPoints
-      - [ ] SDL_RenderDrawRect
-      - [ ] SDL_RenderDrawRects
-      - [ ] SDL_RenderFillRect
-      - [ ] SDL_RenderFillRects
-      - [ ] SDL_RenderGetClipRect
-      - [ ] SDL_RenderGetIntegerScale
-      - [ ] SDL_RenderGetLogicalSize
-      - [ ] SDL_RenderGetScale
-      - [ ] SDL_RenderGetViewport
-      - [ ] SDL_RenderIsClipEnabled
-      - [ ] SDL_RenderPresent
-      - [ ] SDL_RenderReadPixels
-      - [ ] SDL_RenderSetClipRect
-      - [ ] SDL_RenderSetIntegerScale
-      - [ ] SDL_RenderSetLogicalSize
-      - [ ] SDL_RenderSetScale
-      - [ ] SDL_RenderSetViewport
-      - [ ] SDL_RenderTargetSupported
-      - [ ] SDL_SetRenderDrawBlendMode
-      - [ ] SDL_SetRenderDrawColor
-      - [ ] SDL_SetRenderTarget
-      - [ ] SDL_SetTextureAlphaMod
-      - [ ] SDL_SetTextureBlendMode
-      - [ ] SDL_SetTextureColorMod
-      - [ ] SDL_UnlockTexture
-      - [ ] SDL_UpdateTexture
-      - [ ] SDL_UpdateYUVTexture
+      - [x] SDL_SetWindowIcon
+      - [x] SDL_SetWindowInputFocus
+      - [x] SDL_SetWindowMaximumSize
+      - [x] SDL_SetWindowMinimumSize
+      - [x] SDL_SetWindowModalFor
+      - [x] SDL_SetWindowOpacity
+      - [x] SDL_SetWindowPosition
+      - [x] SDL_SetWindowResizable
+      - [x] SDL_SetWindowSize
+      - [x] SDL_SetWindowTitle
+      - [x] SDL_ShowMessageBox
+      - [x] SDL_ShowSimpleMessageBox
+      - [x] SDL_ShowWindow
+      - [ ] ~~SDL_UpdateWindowSurface~~
+      - [ ] ~~SDL_UpdateWindowSurfaceRects~~
+      - [x] SDL_VideoInit
+      - [x] SDL_VideoQuit
+  - ~~2D Accelerated Rendering (SDL_render.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_RendererFlags~~
+      - [ ] ~~SDL_RendererFlip~~
+      - [ ] ~~SDL_TextureAccess~~
+      - [ ] ~~SDL_TextureModulate~~
+    - ~~Structures~~
+      - [ ] ~~SDL_Renderer~~
+      - [ ] ~~SDL_RendererInfo~~
+      - [ ] ~~SDL_Texture~~
+    - ~~Functions~~
+      - [ ] ~~SDL_CreateRenderer~~
+      - [ ] ~~SDL_CreateSoftwareRenderer~~
+      - [ ] ~~SDL_CreateTexture~~
+      - [ ] ~~SDL_CreateTextureFromSurface~~
+      - [ ] ~~SDL_CreateWindowAndRenderer~~
+      - [ ] ~~SDL_DestroyRenderer~~
+      - [ ] ~~SDL_DestroyTexture~~
+      - [ ] ~~SDL_GL_BindTexture~~
+      - [ ] ~~SDL_GL_UnbindTexture~~
+      - [ ] ~~SDL_GetNumRenderDrivers~~
+      - [ ] ~~SDL_GetRenderDrawBlendMode~~
+      - [ ] ~~SDL_GetRenderDrawColor~~
+      - [ ] ~~SDL_GetRenderDriverInfo~~
+      - [ ] ~~SDL_GetRenderTarget~~
+      - [ ] ~~SDL_GetRenderer~~
+      - [ ] ~~SDL_GetRendererInfo~~
+      - [ ] ~~SDL_GetRendererOutputSize~~
+      - [ ] ~~SDL_GetTextureAlphaMod~~
+      - [ ] ~~SDL_GetTextureBlendMode~~
+      - [ ] ~~SDL_GetTextureColorMod~~
+      - [ ] ~~SDL_LockTexture~~
+      - [ ] ~~SDL_QueryTexture~~
+      - [ ] ~~SDL_RenderClear~~
+      - [ ] ~~SDL_RenderCopy~~
+      - [ ] ~~SDL_RenderCopyEx~~
+      - [ ] ~~SDL_RenderDrawLine~~
+      - [ ] ~~SDL_RenderDrawLines~~
+      - [ ] ~~SDL_RenderDrawPoint~~
+      - [ ] ~~SDL_RenderDrawPoints~~
+      - [ ] ~~SDL_RenderDrawRect~~
+      - [ ] ~~SDL_RenderDrawRects~~
+      - [ ] ~~SDL_RenderFillRect~~
+      - [ ] ~~SDL_RenderFillRects~~
+      - [ ] ~~SDL_RenderGetClipRect~~
+      - [ ] ~~SDL_RenderGetIntegerScale~~
+      - [ ] ~~SDL_RenderGetLogicalSize~~
+      - [ ] ~~SDL_RenderGetScale~~
+      - [ ] ~~SDL_RenderGetViewport~~
+      - [ ] ~~SDL_RenderIsClipEnabled~~
+      - [ ] ~~SDL_RenderPresent~~
+      - [ ] ~~SDL_RenderReadPixels~~
+      - [ ] ~~SDL_RenderSetClipRect~~
+      - [ ] ~~SDL_RenderSetIntegerScale~~
+      - [ ] ~~SDL_RenderSetLogicalSize~~
+      - [ ] ~~SDL_RenderSetScale~~
+      - [ ] ~~SDL_RenderSetViewport~~
+      - [ ] ~~SDL_RenderTargetSupported~~
+      - [ ] ~~SDL_SetRenderDrawBlendMode~~
+      - [ ] ~~SDL_SetRenderDrawColor~~
+      - [ ] ~~SDL_SetRenderTarget~~
+      - [ ] ~~SDL_SetTextureAlphaMod~~
+      - [ ] ~~SDL_SetTextureBlendMode~~
+      - [ ] ~~SDL_SetTextureColorMod~~
+      - [ ] ~~SDL_UnlockTexture~~
+      - [ ] ~~SDL_UpdateTexture~~
+      - [ ] ~~SDL_UpdateYUVTexture~~
   - Pixel Formats and Conversion Routines (SDL_pixels.h)
     - Enumerations
       - [ ] SDL_PixelFormatEnum
