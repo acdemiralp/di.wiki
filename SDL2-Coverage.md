@@ -6,7 +6,7 @@ SDL2
       - [ ] ~~SDL_InitSubSystem~~
       - [ ] ~~SDL_Quit~~
       - [ ] ~~SDL_QuitSubSystem~~
-      - [ ] ~~SDL_SetMainReady~~
+      - [ ] SDL_SetMainReady
       - [ ] ~~SDL_WasInit~~
       - [ ] ~~SDL_WinRTRunApp~~
   - Configuration Variables (SDL_hints.h)
