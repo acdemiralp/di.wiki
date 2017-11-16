@@ -1,7 +1,5 @@
 SDL2
 - Basics
-<details>
-  <summary>Initialization and Shutdown (SDL.h)</summary>
   - ~~Initialization and Shutdown (SDL.h)~~
     - ~~Functions~~
       - [ ] ~~SDL_Init~~
@@ -11,7 +9,6 @@ SDL2
       - [ ] ~~SDL_SetMainReady~~
       - [ ] ~~SDL_WasInit~~
       - [ ] ~~SDL_WinRTRunApp~~
-</details>
   - Configuration Variables (SDL_hints.h)
     - Hints
       - [ ] SDL_HINT_ACCELEROMETER_AS_JOYSTICK
