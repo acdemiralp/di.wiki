@@ -94,12 +94,12 @@ SDL2
       - [ ] ~~SDL_LogSetPriority~~
       - [ ] ~~SDL_LogVerbose~~
       - [ ] ~~SDL_LogWarn~~
-  - Assertions (SDL_assert.h)
-    - Enumerations
+  - ~~Assertions (SDL_assert.h)~~
+    - ~~Enumerations~~
       - [ ] ~~SDL_AssertState~~
-    - Structures
+    - ~~Structures~~
       - [ ] ~~SDL_assert_data~~
-    - Functions
+    - ~~Functions~~
       - [ ] ~~SDL_GetAssertionHandler~~
       - [ ] ~~SDL_GetAssertionReport~~
       - [ ] ~~SDL_GetDefaultAssertionHandler~~
