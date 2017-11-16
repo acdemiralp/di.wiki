@@ -2,7 +2,7 @@ SDL2
 - Basics
   - Initialization and Shutdown (SDL.h)
     - Functions
-~~     - [ ] SDL_Init
+~~    - [ ] SDL_Init
       - [ ] SDL_InitSubSystem
       - [ ] SDL_Quit
       - [ ] SDL_QuitSubSystem
