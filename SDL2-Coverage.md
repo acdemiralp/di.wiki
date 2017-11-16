@@ -76,83 +76,83 @@ SDL2
       - [ ] SDL_SetError
   - Log Handling (SDL_log.h)
     - Enumerations
-      - [ ] SDL_LOG_CATEGORY
-      - [ ] SDL_LogPriority
+      - [ ] ~~SDL_LOG_CATEGORY~~
+      - [ ] ~~SDL_LogPriority~~
     - Functions
-      - [ ] SDL_Log
-      - [ ] SDL_LogCritical
-      - [ ] SDL_LogDebug
-      - [ ] SDL_LogError
-      - [ ] SDL_LogGetOutputFunction
-      - [ ] SDL_LogGetPriority
-      - [ ] SDL_LogInfo
-      - [ ] SDL_LogMessage
-      - [ ] SDL_LogMessageV
-      - [ ] SDL_LogResetPriorities
-      - [ ] SDL_LogSetAllPriority
-      - [ ] SDL_LogSetOutputFunction
-      - [ ] SDL_LogSetPriority
-      - [ ] SDL_LogVerbose
-      - [ ] SDL_LogWarn
+      - [ ] ~~SDL_Log~~
+      - [ ] ~~SDL_LogCritical~~
+      - [ ] ~~SDL_LogDebug~~
+      - [ ] ~~SDL_LogError~~
+      - [ ] ~~SDL_LogGetOutputFunction~~
+      - [ ] ~~SDL_LogGetPriority~~
+      - [ ] ~~SDL_LogInfo~~
+      - [ ] ~~SDL_LogMessage~~
+      - [ ] ~~SDL_LogMessageV~~
+      - [ ] ~~SDL_LogResetPriorities~~
+      - [ ] ~~SDL_LogSetAllPriority~~
+      - [ ] ~~SDL_LogSetOutputFunction~~
+      - [ ] ~~SDL_LogSetPriority~~
+      - [ ] ~~SDL_LogVerbose~~
+      - [ ] ~~SDL_LogWarn~~
   - Assertions (SDL_assert.h)
     - Enumerations
-      - [ ] SDL_AssertState
+      - [ ] ~~SDL_AssertState~~
     - Structures
-      - [ ] SDL_assert_data
+      - [ ] ~~SDL_assert_data~~
     - Functions
-      - [ ] SDL_GetAssertionHandler
-      - [ ] SDL_GetAssertionReport
-      - [ ] SDL_GetDefaultAssertionHandler
-      - [ ] SDL_ResetAssertionReport
-      - [ ] SDL_SetAssertionHandler
-      - [ ] SDL_TriggerBreakpoint
-      - [ ] SDL_assert
-      - [ ] SDL_assert_paranoid
-      - [ ] SDL_assert_release
+      - [ ] ~~SDL_GetAssertionHandler~~
+      - [ ] ~~SDL_GetAssertionReport~~
+      - [ ] ~~SDL_GetDefaultAssertionHandler~~
+      - [ ] ~~SDL_ResetAssertionReport~~
+      - [ ] ~~SDL_SetAssertionHandler~~
+      - [ ] ~~SDL_TriggerBreakpoint~~
+      - [ ] ~~SDL_assert~~
+      - [ ] ~~SDL_assert_paranoid~~
+      - [ ] ~~SDL_assert_release~~
   - Querying SDL Version (SDL_version.h)
     - Structures
       - [ ] SDL_version
     - Functions
-      - [ ] SDL_COMPILEDVERSION
-      - [ ] SDL_GetRevision
-      - [ ] SDL_GetRevisionNumber
+      - [ ] ~~SDL_COMPILEDVERSION~~
+      - [ ] ~~SDL_GetRevision~~
+      - [ ] ~~SDL_GetRevisionNumber~~
       - [ ] SDL_GetVersion
-      - [ ] SDL_REVISION
-      - [ ] SDL_VERSION
-      - [ ] SDL_VERSIONNUM
-      - [ ] SDL_VERSION_ATLEAST
+      - [ ] ~~SDL_REVISION~~
+      - [ ] ~~SDL_VERSION~~
+      - [ ] ~~SDL_VERSIONNUM~~
+      - [ ] ~~SDL_VERSION_ATLEAST~~
 
 - Video
   - Display and Window Management (SDL_video.h)
     - Enumerations
       - [ ] SDL_BlendMode
-      - [ ] SDL_GLattr
-      - [ ] SDL_GLcontextFlag
-      - [ ] SDL_GLprofile
+      - [x] SDL_GLattr
+      - [x] SDL_GLcontextFlag
+      - [x] SDL_GLprofile
       - [ ] SDL_HitTestResult
-      - [ ] SDL_MessageBoxButtonFlags
-      - [ ] SDL_MessageBoxColorType
-      - [ ] SDL_MessageBoxFlags
+      - [x] SDL_MessageBoxButtonFlags
+      - [x] SDL_MessageBoxColorType
+      - [x] SDL_MessageBoxFlags
       - [ ] SDL_WindowEventID
-      - [ ] SDL_WindowFlags
+      - [x] SDL_WindowFlags
     - Structures
-      - [ ] SDL_DisplayMode
-      - [ ] SDL_MessageBoxButtonData
-      - [ ] SDL_MessageBoxColor
-      - [ ] SDL_MessageBoxColorScheme
-      - [ ] SDL_MessageBoxData
+      - [x] SDL_DisplayMode
+      - [x] SDL_MessageBoxButtonData
+      - [x] SDL_MessageBoxColor
+      - [x] SDL_MessageBoxColorScheme
+      - [x] SDL_MessageBoxData
       - [ ] SDL_WindowEvent
     - Functions
-      - [ ] SDL_CreateWindow
-      - [ ] SDL_CreateWindowAndRenderer
-      - [ ] SDL_CreateWindowFrom
-      - [ ] SDL_DestroyWindow
-      - [ ] SDL_DisableScreenSaver
-      - [ ] SDL_EnableScreenSaver
-      - [ ] SDL_GL_CreateContext
-      - [ ] SDL_GL_DeleteContext
-      - [ ] SDL_GL_ExtensionSupported
-      - [ ] SDL_GL_GetAttribute
+      - [x] SDL_CreateWindow
+      - [ ] ~~SDL_CreateWindowAndRenderer~~
+      - [ ] ~~SDL_CreateWindowFrom~~
+      - [x] SDL_DestroyWindow
+      - [x] SDL_DisableScreenSaver
+      - [x] SDL_EnableScreenSaver
+      - [x] SDL_GL_CreateContext
+      - [x] SDL_GL_DeleteContext
+      - [ ] ~~SDL_GL_ExtensionSupported~~
+      - [ ] ~~SDL_GL_GetAttribute~~
       - [ ] SDL_GL_GetCurrentContext
       - [ ] SDL_GL_GetCurrentWindow
       - [ ] SDL_GL_GetDrawableSize
