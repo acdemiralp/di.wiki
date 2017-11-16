@@ -623,157 +623,157 @@ SDL2
       - [ ] SDL_UnlockAudio
       - [ ] SDL_UnlockAudioDevice
 
-- Threads
-  - Thread Management (SDL_thread.h)
-    - Enumerations
-      - [ ] SDL_ThreadPriority
-    - Functions
-      - [ ] SDL_CreateThread
-      - [ ] SDL_DetachThread
-      - [ ] SDL_GetThreadID
-      - [ ] SDL_GetThreadName
-      - [ ] SDL_SetThreadPriority
-      - [ ] SDL_TLSCreate
-      - [ ] SDL_TLSGet
-      - [ ] SDL_TLSSet
-      - [ ] SDL_ThreadID
-      - [ ] SDL_WaitThread
-  - Thread Synchronization Primitives (SDL_mutex.h)
-    - Functions
-      - [ ] SDL_CondBroadcast
-      - [ ] SDL_CondSignal
-      - [ ] SDL_CondWait
-      - [ ] SDL_CondWaitTimeout
-      - [ ] SDL_CreateCond
-      - [ ] SDL_CreateMutex
-      - [ ] SDL_CreateSemaphore
-      - [ ] SDL_DestroyCond
-      - [ ] SDL_DestroyMutex
-      - [ ] SDL_DestroySemaphore
-      - [ ] SDL_LockMutex
-      - [ ] SDL_SemPost
-      - [ ] SDL_SemTryWait
-      - [ ] SDL_SemValue
-      - [ ] SDL_SemWait
-      - [ ] SDL_SemWaitTimeout
-      - [ ] SDL_TryLockMutex
-      - [ ] SDL_UnlockMutex
-  - Atomic Operations (SDL_atomic.h)
-    - Structures
-      - [ ] SDL_atomic_t
-    - Functions
-      - [ ] SDL_AtomicAdd
-      - [ ] SDL_AtomicCAS
-      - [ ] SDL_AtomicCASPtr
-      - [ ] SDL_AtomicDecRef
-      - [ ] SDL_AtomicGet
-      - [ ] SDL_AtomicGetPtr
-      - [ ] SDL_AtomicIncRef
-      - [ ] SDL_AtomicLock
-      - [ ] SDL_AtomicSet
-      - [ ] SDL_AtomicSetPtr
-      - [ ] SDL_AtomicTryLock
-      - [ ] SDL_AtomicUnlock
-      - [ ] SDL_CompilerBarrier
+- ~~Threads~~
+  - ~~Thread Management (SDL_thread.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_ThreadPriority~~
+    - ~~Functions~~
+      - [ ] ~~SDL_CreateThread~~
+      - [ ] ~~SDL_DetachThread~~
+      - [ ] ~~SDL_GetThreadID~~
+      - [ ] ~~SDL_GetThreadName~~
+      - [ ] ~~SDL_SetThreadPriority~~
+      - [ ] ~~SDL_TLSCreate~~
+      - [ ] ~~SDL_TLSGet~~
+      - [ ] ~~SDL_TLSSet~~
+      - [ ] ~~SDL_ThreadID~~
+      - [ ] ~~SDL_WaitThread~~
+  - ~~Thread Synchronization Primitives (SDL_mutex.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_CondBroadcast~~
+      - [ ] ~~SDL_CondSignal~~
+      - [ ] ~~SDL_CondWait~~
+      - [ ] ~~SDL_CondWaitTimeout~~
+      - [ ] ~~SDL_CreateCond~~
+      - [ ] ~~SDL_CreateMutex~~
+      - [ ] ~~SDL_CreateSemaphore~~
+      - [ ] ~~SDL_DestroyCond~~
+      - [ ] ~~SDL_DestroyMutex~~
+      - [ ] ~~SDL_DestroySemaphore~~
+      - [ ] ~~SDL_LockMutex~~
+      - [ ] ~~SDL_SemPost~~
+      - [ ] ~~SDL_SemTryWait~~
+      - [ ] ~~SDL_SemValue~~
+      - [ ] ~~SDL_SemWait~~
+      - [ ] ~~SDL_SemWaitTimeout~~
+      - [ ] ~~SDL_TryLockMutex~~
+      - [ ] ~~SDL_UnlockMutex~~
+  - ~~Atomic Operations (SDL_atomic.h)~~
+    - ~~Structures~~
+      - [ ] ~~SDL_atomic_t~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AtomicAdd~~
+      - [ ] ~~SDL_AtomicCAS~~
+      - [ ] ~~SDL_AtomicCASPtr~~
+      - [ ] ~~SDL_AtomicDecRef~~
+      - [ ] ~~SDL_AtomicGet~~
+      - [ ] ~~SDL_AtomicGetPtr~~
+      - [ ] ~~SDL_AtomicIncRef~~
+      - [ ] ~~SDL_AtomicLock~~
+      - [ ] ~~SDL_AtomicSet~~
+      - [ ] ~~SDL_AtomicSetPtr~~
+      - [ ] ~~SDL_AtomicTryLock~~
+      - [ ] ~~SDL_AtomicUnlock~~
+      - [ ] ~~SDL_CompilerBarrier~~
 
-- Timers
-  - Timer Support (SDL_timer.h)
-    - Functions
-      - [ ] SDL_AddTimer
-      - [ ] SDL_Delay
-      - [ ] SDL_GetPerformanceCounter
-      - [ ] SDL_GetPerformanceFrequency
-      - [ ] SDL_GetTicks
-      - [ ] SDL_RemoveTimer
-      - [ ] SDL_TICKS_PASSED
+- ~~Timers~~
+  - ~~Timer Support (SDL_timer.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AddTimer~~
+      - [ ] ~~SDL_Delay~~
+      - [ ] ~~SDL_GetPerformanceCounter~~
+      - [ ] ~~SDL_GetPerformanceFrequency~~
+      - [ ] ~~SDL_GetTicks~~
+      - [ ] ~~SDL_RemoveTimer~~
+      - [ ] ~~SDL_TICKS_PASSED~~
 
-- File Abstraction
-  - Filesystem Paths (SDL_filesystem.h)
-    - Functions
-      - [ ] SDL_GetBasePath
-      - [ ] SDL_GetPrefPath
-  - File I/O Abstraction (SDL_rwops.h)
-    - Structures
-      - [ ] SDL_RWops
-    - Functions
-      - [ ] SDL_AllocRW
-      - [ ] SDL_FreeRW
-      - [ ] SDL_RWFromConstMem
-      - [ ] SDL_RWFromFP
-      - [ ] SDL_RWFromFile
-      - [ ] SDL_RWFromMem
-      - [ ] SDL_RWclose
-      - [ ] SDL_RWread
-      - [ ] SDL_RWseek
-      - [ ] SDL_RWsize
-      - [ ] SDL_RWtell
-      - [ ] SDL_RWwrite
-      - [ ] SDL_ReadBE16
-      - [ ] SDL_ReadBE32
-      - [ ] SDL_ReadBE64
-      - [ ] SDL_ReadLE16
-      - [ ] SDL_ReadLE32
-      - [ ] SDL_ReadLE64
-      - [ ] SDL_ReadU8
-      - [ ] SDL_WriteBE16
-      - [ ] SDL_WriteBE32
-      - [ ] SDL_WriteBE64
-      - [ ] SDL_WriteLE16
-      - [ ] SDL_WriteLE32
-      - [ ] SDL_WriteLE64
-      - [ ] SDL_WriteU8
+- ~~File Abstraction~~
+  - ~~Filesystem Paths (SDL_filesystem.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetBasePath~~
+      - [ ] ~~SDL_GetPrefPath~~
+  - ~~File I/O Abstraction (SDL_rwops.h)~~
+    - ~~Structures~~
+      - [ ] ~~SDL_RWops~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AllocRW~~
+      - [ ] ~~SDL_FreeRW~~
+      - [ ] ~~SDL_RWFromConstMem~~
+      - [ ] ~~SDL_RWFromFP~~
+      - [ ] ~~SDL_RWFromFile~~
+      - [ ] ~~SDL_RWFromMem~~
+      - [ ] ~~SDL_RWclose~~
+      - [ ] ~~SDL_RWread~~
+      - [ ] ~~SDL_RWseek~~
+      - [ ] ~~SDL_RWsize~~
+      - [ ] ~~SDL_RWtell~~
+      - [ ] ~~SDL_RWwrite~~
+      - [ ] ~~SDL_ReadBE16~~
+      - [ ] ~~SDL_ReadBE32~~
+      - [ ] ~~SDL_ReadBE64~~
+      - [ ] ~~SDL_ReadLE16~~
+      - [ ] ~~SDL_ReadLE32~~
+      - [ ] ~~SDL_ReadLE64~~
+      - [ ] ~~SDL_ReadU8~~
+      - [ ] ~~SDL_WriteBE16~~
+      - [ ] ~~SDL_WriteBE32~~
+      - [ ] ~~SDL_WriteBE64~~
+      - [ ] ~~SDL_WriteLE16~~
+      - [ ] ~~SDL_WriteLE32~~
+      - [ ] ~~SDL_WriteLE64~~
+      - [ ] ~~SDL_WriteU8~~
 
-- Shared Object Support
-  - Shared Object Loading and Function Lookup (SDL_loadso.h)
-    - Functions
-      - [ ] SDL_LoadFunction
-      - [ ] SDL_LoadObject
-      - [ ] SDL_UnloadObject
+- ~~Shared Object Support~~
+  - ~~Shared Object Loading and Function Lookup (SDL_loadso.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_LoadFunction~~
+      - [ ] ~~SDL_LoadObject~~
+      - [ ] ~~SDL_UnloadObject~~
 
-- Platform and CPU Information
-  - Platform Detection (SDL_platform.h)
-    - Functions
-      - [ ] SDL_GetPlatform
-  - CPU Feature Detection (SDL_cpuinfo.h)
-    - Functions
-      - [ ] SDL_GetCPUCacheLineSize
-      - [ ] SDL_GetCPUCount
-      - [ ] SDL_GetSystemRAM
-      - [ ] SDL_Has3DNow
-      - [ ] SDL_HasAVX
-      - [ ] SDL_HasAVX2
-      - [ ] SDL_HasAltiVec
-      - [ ] SDL_HasMMX
-      - [ ] SDL_HasRDTSC
-      - [ ] SDL_HasSSE
-      - [ ] SDL_HasSSE2
-      - [ ] SDL_HasSSE3
-      - [ ] SDL_HasSSE41
-      - [ ] SDL_HasSSE42
-  - Byte Order and Byte Swapping (SDL_endian.h)
-    - Functions
-      - [ ] SDL_Swap16
-      - [ ] SDL_Swap32
-      - [ ] SDL_Swap64
-      - [ ] SDL_SwapBE16
-      - [ ] SDL_SwapBE32
-      - [ ] SDL_SwapBE64
-      - [ ] SDL_SwapFloat
-      - [ ] SDL_SwapFloatBE
-      - [ ] SDL_SwapFloatLE
-      - [ ] SDL_SwapLE16
-      - [ ] SDL_SwapLE32
-      - [ ] SDL_SwapLE64
-  - Bit Manipulation (SDL_bits.h)
-    - Functions
-      - [ ] SDL_MostSignificantBitIndex32
+- ~~Platform and CPU Information~~
+  - ~~Platform Detection (SDL_platform.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetPlatform~~
+  - ~~CPU Feature Detection (SDL_cpuinfo.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetCPUCacheLineSize~~
+      - [ ] ~~SDL_GetCPUCount~~
+      - [ ] ~~SDL_GetSystemRAM~~
+      - [ ] ~~SDL_Has3DNow~~
+      - [ ] ~~SDL_HasAVX~~
+      - [ ] ~~SDL_HasAVX2~~
+      - [ ] ~~SDL_HasAltiVec~~
+      - [ ] ~~SDL_HasMMX~~
+      - [ ] ~~SDL_HasRDTSC~~
+      - [ ] ~~SDL_HasSSE~~
+      - [ ] ~~SDL_HasSSE2~~
+      - [ ] ~~SDL_HasSSE3~~
+      - [ ] ~~SDL_HasSSE41~~
+      - [ ] ~~SDL_HasSSE42~~
+  - ~~Byte Order and Byte Swapping (SDL_endian.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_Swap16~~
+      - [ ] ~~SDL_Swap32~~
+      - [ ] ~~SDL_Swap64~~
+      - [ ] ~~SDL_SwapBE16~~
+      - [ ] ~~SDL_SwapBE32~~
+      - [ ] ~~SDL_SwapBE64~~
+      - [ ] ~~SDL_SwapFloat~~
+      - [ ] ~~SDL_SwapFloatBE~~
+      - [ ] ~~SDL_SwapFloatLE~~
+      - [ ] ~~SDL_SwapLE16~~
+      - [ ] ~~SDL_SwapLE32~~
+      - [ ] ~~SDL_SwapLE64~~
+  - ~~Bit Manipulation (SDL_bits.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_MostSignificantBitIndex32~~
 
-- Power Management
-  - Power Management Status (SDL_power.h)
-    - Enumerations
-      - [ ] SDL_PowerState
-    - Functions
-      - [ ] SDL_GetPowerInfo
+- ~~Power Management~~
+  - ~~Power Management Status (SDL_power.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_PowerState~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetPowerInfo~~
 
 - Additional Functionality
   - Platform-specific Functionality (SDL_system.h)
@@ -795,6 +795,6 @@ SDL2
       - [ ] SDL_iPhoneSetEventPump
   - Standard-library Functionality (SDL_stdinc.h)
     - Enumerations
-      - [ ] SDL_bool
-    - Functions
-      - [ ] SDL_acos
+      - [x] SDL_bool
+    - ~~Functions~~
+      - [ ] ~~SDL_acos~~
