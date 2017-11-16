@@ -321,61 +321,61 @@ SDL2
   - Rectangle Functions (SDL_rect.h)
     - Enumerations
       - [ ] SDL_Point
-      - [ ] SDL_Rect
-    - Functions
-      - [ ] SDL_EnclosePoints
-      - [ ] SDL_HasIntersection
-      - [ ] SDL_IntersectRect
-      - [ ] SDL_IntersectRectAndLine
-      - [ ] SDL_PointInRect
-      - [ ] SDL_RectEmpty
-      - [ ] SDL_RectEquals
-      - [ ] SDL_UnionRect
-  - Surface Creation and Simple Drawing (SDL_surface.h)
-    - Enumerations
-      - [ ] SDL_Surface
-    - Functions
-      - [ ] SDL_BlitScaled
-      - [ ] SDL_BlitSurface
-      - [ ] SDL_ConvertPixels
-      - [ ] SDL_ConvertSurface
-      - [ ] SDL_ConvertSurfaceFormat
-      - [ ] SDL_CreateRGBSurface
-      - [ ] SDL_CreateRGBSurfaceFrom
-      - [ ] SDL_CreateRGBSurfaceWithFormat
-      - [ ] SDL_CreateRGBSurfaceWithFormatFrom
-      - [ ] SDL_FillRect
-      - [ ] SDL_FillRects
-      - [ ] SDL_FreeSurface
-      - [ ] SDL_GetClipRect
-      - [ ] SDL_GetColorKey
-      - [ ] SDL_GetSurfaceAlphaMod
-      - [ ] SDL_GetSurfaceBlendMode
-      - [ ] SDL_GetSurfaceColorMod
-      - [ ] SDL_LoadBMP
-      - [ ] SDL_LoadBMP_RW
-      - [ ] SDL_LockSurface
-      - [ ] SDL_LowerBlit
-      - [ ] SDL_LowerBlitScaled
-      - [ ] SDL_MUSTLOCK
-      - [ ] SDL_SaveBMP
-      - [ ] SDL_SaveBMP_RW
-      - [ ] SDL_SetClipRect
-      - [ ] SDL_SetColorKey
-      - [ ] SDL_SetSurfaceAlphaMod
-      - [ ] SDL_SetSurfaceBlendMode
-      - [ ] SDL_SetSurfaceColorMod
-      - [ ] SDL_SetSurfacePalette
-      - [ ] SDL_SetSurfaceRLE
-      - [ ] SDL_UnlockSurface
+      - [x] SDL_Rect
+    - ~~Functions~~
+      - [ ] ~~SDL_EnclosePoints~~
+      - [ ] ~~SDL_HasIntersection~~
+      - [ ] ~~SDL_IntersectRect~~
+      - [ ] ~~SDL_IntersectRectAndLine~~
+      - [ ] ~~SDL_PointInRect~~
+      - [ ] ~~SDL_RectEmpty~~
+      - [ ] ~~SDL_RectEquals~~
+      - [ ] ~~SDL_UnionRect~~
+  - ~~Surface Creation and Simple Drawing (SDL_surface.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_Surface~~
+    - ~~Functions~~
+      - [ ] ~~SDL_BlitScaled~~
+      - [ ] ~~SDL_BlitSurface~~
+      - [ ] ~~SDL_ConvertPixels~~
+      - [ ] ~~SDL_ConvertSurface~~
+      - [ ] ~~SDL_ConvertSurfaceFormat~~
+      - [ ] ~~SDL_CreateRGBSurface~~
+      - [ ] ~~SDL_CreateRGBSurfaceFrom~~
+      - [ ] ~~SDL_CreateRGBSurfaceWithFormat~~
+      - [ ] ~~SDL_CreateRGBSurfaceWithFormatFrom~~
+      - [ ] ~~SDL_FillRect~~
+      - [ ] ~~SDL_FillRects~~
+      - [ ] ~~SDL_FreeSurface~~
+      - [ ] ~~SDL_GetClipRect~~
+      - [ ] ~~SDL_GetColorKey~~
+      - [ ] ~~SDL_GetSurfaceAlphaMod~~
+      - [ ] ~~SDL_GetSurfaceBlendMode~~
+      - [ ] ~~SDL_GetSurfaceColorMod~~
+      - [ ] ~~SDL_LoadBMP~~
+      - [ ] ~~SDL_LoadBMP_RW~~
+      - [ ] ~~SDL_LockSurface~~
+      - [ ] ~~SDL_LowerBlit~~
+      - [ ] ~~SDL_LowerBlitScaled~~
+      - [ ] ~~SDL_MUSTLOCK~~
+      - [ ] ~~SDL_SaveBMP~~
+      - [ ] ~~SDL_SaveBMP_RW~~
+      - [ ] ~~SDL_SetClipRect~~
+      - [ ] ~~SDL_SetColorKey~~
+      - [ ] ~~SDL_SetSurfaceAlphaMod~~
+      - [ ] ~~SDL_SetSurfaceBlendMode~~
+      - [ ] ~~SDL_SetSurfaceColorMod~~
+      - [ ] ~~SDL_SetSurfacePalette~~
+      - [ ] ~~SDL_SetSurfaceRLE~~
+      - [ ] ~~SDL_UnlockSurface~~
   - Platform-specific Window Management (SDL_syswm.h)
     - Enumerations
-      - [ ] SDL_SYSWM_TYPE
+      - [x] SDL_SYSWM_TYPE
     - Structures
-      - [ ] SDL_SysWMinfo
+      - [x] SDL_SysWMinfo
       - [ ] SDL_SysWMmsg
     - Functions
-      - [ ] SDL_GetWindowWMInfo
+      - [x] SDL_GetWindowWMInfo
   - Clipboard Handling (SDL_clipboard.h)
     - Functions
       - [ ] SDL_GetClipboardText
