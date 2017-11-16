@@ -1,4 +1,8 @@
 SDL2
+<details>
+  <summary>Click to expand</summary>
+  whatever
+</details>
 - Basics
   - ~~Initialization and Shutdown (SDL.h)~~
     - ~~Functions~~
