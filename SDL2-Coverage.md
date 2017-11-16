@@ -1,7 +1,7 @@
 SDL2
 - Basics
-  - Initialization and Shutdown (SDL.h)
-    - Functions
+  - ~~Initialization and Shutdown (SDL.h)~~
+    - ~~Functions~~
       - [ ] ~~SDL_Init~~
       - [ ] ~~SDL_InitSubSystem~~
       - [ ] ~~SDL_Quit~~
@@ -74,11 +74,11 @@ SDL2
       - [ ] SDL_ClearError
       - [ ] SDL_GetError
       - [ ] SDL_SetError
-  - Log Handling (SDL_log.h)
-    - Enumerations
+  - ~~Log Handling (SDL_log.h)~~
+    - ~~Enumerations~~
       - [ ] ~~SDL_LOG_CATEGORY~~
       - [ ] ~~SDL_LogPriority~~
-    - Functions
+    - ~~Functions~~
       - [ ] ~~SDL_Log~~
       - [ ] ~~SDL_LogCritical~~
       - [ ] ~~SDL_LogDebug~~
