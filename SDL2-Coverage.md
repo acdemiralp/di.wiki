@@ -297,27 +297,27 @@ SDL2
       - [ ] ~~SDL_UpdateTexture~~
       - [ ] ~~SDL_UpdateYUVTexture~~
   - Pixel Formats and Conversion Routines (SDL_pixels.h)
-    - Enumerations
-      - [ ] SDL_PixelFormatEnum
+    - ~~Enumerations~~
+      - [ ] ~~SDL_PixelFormatEnum~~
     - Structures
-      - [ ] SDL_Color
-      - [ ] SDL_Palette
-      - [ ] SDL_PixelFormat
-    - Functions
-      - [ ] SDL_AllocFormat
-      - [ ] SDL_AllocPalette
-      - [ ] SDL_CalculateGammaRamp
-      - [ ] SDL_FreeFormat
-      - [ ] SDL_FreePalette
-      - [ ] SDL_GetPixelFormatName
-      - [ ] SDL_GetRGB
-      - [ ] SDL_GetRGBA
-      - [ ] SDL_MapRGB
-      - [ ] SDL_MapRGBA
-      - [ ] SDL_MasksToPixelFormatEnum
-      - [ ] SDL_PixelFormatEnumToMasks
-      - [ ] SDL_SetPaletteColors
-      - [ ] SDL_SetPixelFormatPalette
+      - [x] SDL_Color
+      - [ ] ~~SDL_Palette~~
+      - [ ] ~~SDL_PixelFormat~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AllocFormat~~
+      - [ ] ~~SDL_AllocPalette~~
+      - [ ] ~~SDL_CalculateGammaRamp~~
+      - [ ] ~~SDL_FreeFormat~~
+      - [ ] ~~SDL_FreePalette~~
+      - [ ] ~~SDL_GetPixelFormatName~~
+      - [ ] ~~SDL_GetRGB~~
+      - [ ] ~~SDL_GetRGBA~~
+      - [ ] ~~SDL_MapRGB~~
+      - [ ] ~~SDL_MapRGBA~~
+      - [ ] ~~SDL_MasksToPixelFormatEnum~~
+      - [ ] ~~SDL_PixelFormatEnumToMasks~~
+      - [ ] ~~SDL_SetPaletteColors~~
+      - [ ] ~~SDL_SetPixelFormatPalette~~
   - Rectangle Functions (SDL_rect.h)
     - Enumerations
       - [ ] SDL_Point
@@ -583,45 +583,45 @@ SDL2
       - [ ] SDL_MouseIsHaptic
       - [ ] SDL_NumHaptics
 
-- Audio
-  - Audio Device Management and Audio Playback (SDL_audio.h)
-    - Enumerations
-      - [ ] SDL_AudioFormat
-      - [ ] SDL_AudioStatus
-    - Structures
-      - [ ] SDL_AudioCVT
-      - [ ] SDL_AudioSpec
-    - Functions
-      - [ ] SDL_AudioInit
-      - [ ] SDL_AudioQuit
-      - [ ] SDL_BuildAudioCVT
-      - [ ] SDL_ClearQueuedAudio
-      - [ ] SDL_CloseAudio
-      - [ ] SDL_CloseAudioDevice
-      - [ ] SDL_ConvertAudio
-      - [ ] SDL_DequeueAudio
-      - [ ] SDL_FreeWAV
-      - [ ] SDL_GetAudioDeviceName
-      - [ ] SDL_GetAudioDeviceStatus
-      - [ ] SDL_GetAudioDriver
-      - [ ] SDL_GetAudioStatus
-      - [ ] SDL_GetCurrentAudioDriver
-      - [ ] SDL_GetNumAudioDevices
-      - [ ] SDL_GetNumAudioDrivers
-      - [ ] SDL_GetQueuedAudioSize
-      - [ ] SDL_LoadWAV
-      - [ ] SDL_LoadWAV_RW
-      - [ ] SDL_LockAudio
-      - [ ] SDL_LockAudioDevice
-      - [ ] SDL_MixAudio
-      - [ ] SDL_MixAudioFormat
-      - [ ] SDL_OpenAudio
-      - [ ] SDL_OpenAudioDevice
-      - [ ] SDL_PauseAudio
-      - [ ] SDL_PauseAudioDevice
-      - [ ] SDL_QueueAudio
-      - [ ] SDL_UnlockAudio
-      - [ ] SDL_UnlockAudioDevice
+- ~~Audio~~
+  - ~~Audio Device Management and Audio Playback (SDL_audio.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_AudioFormat~~
+      - [ ] ~~SDL_AudioStatus~~
+    - ~~Structures~~
+      - [ ] ~~SDL_AudioCVT~~
+      - [ ] ~~SDL_AudioSpec~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AudioInit~~
+      - [ ] ~~SDL_AudioQuit~~
+      - [ ] ~~SDL_BuildAudioCVT~~
+      - [ ] ~~SDL_ClearQueuedAudio~~
+      - [ ] ~~SDL_CloseAudio~~
+      - [ ] ~~SDL_CloseAudioDevice~~
+      - [ ] ~~SDL_ConvertAudio~~
+      - [ ] ~~SDL_DequeueAudio~~
+      - [ ] ~~SDL_FreeWAV~~
+      - [ ] ~~SDL_GetAudioDeviceName~~
+      - [ ] ~~SDL_GetAudioDeviceStatus~~
+      - [ ] ~~SDL_GetAudioDriver~~
+      - [ ] ~~SDL_GetAudioStatus~~
+      - [ ] ~~SDL_GetCurrentAudioDriver~~
+      - [ ] ~~SDL_GetNumAudioDevices~~
+      - [ ] ~~SDL_GetNumAudioDrivers~~
+      - [ ] ~~SDL_GetQueuedAudioSize~~
+      - [ ] ~~SDL_LoadWAV~~
+      - [ ] ~~SDL_LoadWAV_RW~~
+      - [ ] ~~SDL_LockAudio~~
+      - [ ] ~~SDL_LockAudioDevice~~
+      - [ ] ~~SDL_MixAudio~~
+      - [ ] ~~SDL_MixAudioFormat~~
+      - [ ] ~~SDL_OpenAudio~~
+      - [ ] ~~SDL_OpenAudioDevice~~
+      - [ ] ~~SDL_PauseAudio~~
+      - [ ] ~~SDL_PauseAudioDevice~~
+      - [ ] ~~SDL_QueueAudio~~
+      - [ ] ~~SDL_UnlockAudio~~
+      - [ ] ~~SDL_UnlockAudioDevice~~
 
 - ~~Threads~~
   - ~~Thread Management (SDL_thread.h)~~
