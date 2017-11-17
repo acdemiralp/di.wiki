@@ -81,7 +81,7 @@ SDL2
 - Video
   - Display and Window Management (SDL_video.h)
     - Enumerations
-      - [ ] SDL_BlendMode
+      - [ ] ~~SDL_BlendMode~~
       - [x] SDL_GLattr
       - [x] SDL_GLcontextFlag
       - [x] SDL_GLprofile
