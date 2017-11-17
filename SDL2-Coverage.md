@@ -240,9 +240,9 @@ SDL2
       - [x] SDL_GetWindowWMInfo
   - Clipboard Handling (SDL_clipboard.h)
     - Functions
-      - [ ] SDL_GetClipboardText
-      - [ ] SDL_HasClipboardText
-      - [ ] SDL_SetClipboardText
+      - [x] SDL_GetClipboardText
+      - [x] SDL_HasClipboardText
+      - [x] SDL_SetClipboardText
 
 - Input Events
   - Event Handling (SDL_events.h)
