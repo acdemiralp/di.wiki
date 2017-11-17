@@ -1,1 +1,359 @@
-A
+- Basics
+  - ~~Initialization and Shutdown (SDL.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_Init~~
+      - [ ] ~~SDL_InitSubSystem~~
+      - [ ] ~~SDL_Quit~~
+      - [ ] ~~SDL_QuitSubSystem~~
+      - [ ] ~~SDL_SetMainReady~~
+      - [ ] ~~SDL_WasInit~~
+      - [ ] ~~SDL_WinRTRunApp~~
+  - ~~Log Handling (SDL_log.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_LOG_CATEGORY~~
+      - [ ] ~~SDL_LogPriority~~
+    - ~~Functions~~
+      - [ ] ~~SDL_Log~~
+      - [ ] ~~SDL_LogCritical~~
+      - [ ] ~~SDL_LogDebug~~
+      - [ ] ~~SDL_LogError~~
+      - [ ] ~~SDL_LogGetOutputFunction~~
+      - [ ] ~~SDL_LogGetPriority~~
+      - [ ] ~~SDL_LogInfo~~
+      - [ ] ~~SDL_LogMessage~~
+      - [ ] ~~SDL_LogMessageV~~
+      - [ ] ~~SDL_LogResetPriorities~~
+      - [ ] ~~SDL_LogSetAllPriority~~
+      - [ ] ~~SDL_LogSetOutputFunction~~
+      - [ ] ~~SDL_LogSetPriority~~
+      - [ ] ~~SDL_LogVerbose~~
+      - [ ] ~~SDL_LogWarn~~
+  - ~~Assertions (SDL_assert.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_AssertState~~
+    - ~~Structures~~
+      - [ ] ~~SDL_assert_data~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetAssertionHandler~~
+      - [ ] ~~SDL_GetAssertionReport~~
+      - [ ] ~~SDL_GetDefaultAssertionHandler~~
+      - [ ] ~~SDL_ResetAssertionReport~~
+      - [ ] ~~SDL_SetAssertionHandler~~
+      - [ ] ~~SDL_TriggerBreakpoint~~
+      - [ ] ~~SDL_assert~~
+      - [ ] ~~SDL_assert_paranoid~~
+      - [ ] ~~SDL_assert_release~~
+  - ~~2D Accelerated Rendering (SDL_render.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_RendererFlags~~
+      - [ ] ~~SDL_RendererFlip~~
+      - [ ] ~~SDL_TextureAccess~~
+      - [ ] ~~SDL_TextureModulate~~
+    - ~~Structures~~
+      - [ ] ~~SDL_Renderer~~
+      - [ ] ~~SDL_RendererInfo~~
+      - [ ] ~~SDL_Texture~~
+    - ~~Functions~~
+      - [ ] ~~SDL_CreateRenderer~~
+      - [ ] ~~SDL_CreateSoftwareRenderer~~
+      - [ ] ~~SDL_CreateTexture~~
+      - [ ] ~~SDL_CreateTextureFromSurface~~
+      - [ ] ~~SDL_CreateWindowAndRenderer~~
+      - [ ] ~~SDL_DestroyRenderer~~
+      - [ ] ~~SDL_DestroyTexture~~
+      - [ ] ~~SDL_GL_BindTexture~~
+      - [ ] ~~SDL_GL_UnbindTexture~~
+      - [ ] ~~SDL_GetNumRenderDrivers~~
+      - [ ] ~~SDL_GetRenderDrawBlendMode~~
+      - [ ] ~~SDL_GetRenderDrawColor~~
+      - [ ] ~~SDL_GetRenderDriverInfo~~
+      - [ ] ~~SDL_GetRenderTarget~~
+      - [ ] ~~SDL_GetRenderer~~
+      - [ ] ~~SDL_GetRendererInfo~~
+      - [ ] ~~SDL_GetRendererOutputSize~~
+      - [ ] ~~SDL_GetTextureAlphaMod~~
+      - [ ] ~~SDL_GetTextureBlendMode~~
+      - [ ] ~~SDL_GetTextureColorMod~~
+      - [ ] ~~SDL_LockTexture~~
+      - [ ] ~~SDL_QueryTexture~~
+      - [ ] ~~SDL_RenderClear~~
+      - [ ] ~~SDL_RenderCopy~~
+      - [ ] ~~SDL_RenderCopyEx~~
+      - [ ] ~~SDL_RenderDrawLine~~
+      - [ ] ~~SDL_RenderDrawLines~~
+      - [ ] ~~SDL_RenderDrawPoint~~
+      - [ ] ~~SDL_RenderDrawPoints~~
+      - [ ] ~~SDL_RenderDrawRect~~
+      - [ ] ~~SDL_RenderDrawRects~~
+      - [ ] ~~SDL_RenderFillRect~~
+      - [ ] ~~SDL_RenderFillRects~~
+      - [ ] ~~SDL_RenderGetClipRect~~
+      - [ ] ~~SDL_RenderGetIntegerScale~~
+      - [ ] ~~SDL_RenderGetLogicalSize~~
+      - [ ] ~~SDL_RenderGetScale~~
+      - [ ] ~~SDL_RenderGetViewport~~
+      - [ ] ~~SDL_RenderIsClipEnabled~~
+      - [ ] ~~SDL_RenderPresent~~
+      - [ ] ~~SDL_RenderReadPixels~~
+      - [ ] ~~SDL_RenderSetClipRect~~
+      - [ ] ~~SDL_RenderSetIntegerScale~~
+      - [ ] ~~SDL_RenderSetLogicalSize~~
+      - [ ] ~~SDL_RenderSetScale~~
+      - [ ] ~~SDL_RenderSetViewport~~
+      - [ ] ~~SDL_RenderTargetSupported~~
+      - [ ] ~~SDL_SetRenderDrawBlendMode~~
+      - [ ] ~~SDL_SetRenderDrawColor~~
+      - [ ] ~~SDL_SetRenderTarget~~
+      - [ ] ~~SDL_SetTextureAlphaMod~~
+      - [ ] ~~SDL_SetTextureBlendMode~~
+      - [ ] ~~SDL_SetTextureColorMod~~
+      - [ ] ~~SDL_UnlockTexture~~
+      - [ ] ~~SDL_UpdateTexture~~
+      - [ ] ~~SDL_UpdateYUVTexture~~
+  - ~~Surface Creation and Simple Drawing (SDL_surface.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_Surface~~
+    - ~~Functions~~
+      - [ ] ~~SDL_BlitScaled~~
+      - [ ] ~~SDL_BlitSurface~~
+      - [ ] ~~SDL_ConvertPixels~~
+      - [ ] ~~SDL_ConvertSurface~~
+      - [ ] ~~SDL_ConvertSurfaceFormat~~
+      - [ ] ~~SDL_CreateRGBSurface~~
+      - [ ] ~~SDL_CreateRGBSurfaceFrom~~
+      - [ ] ~~SDL_CreateRGBSurfaceWithFormat~~
+      - [ ] ~~SDL_CreateRGBSurfaceWithFormatFrom~~
+      - [ ] ~~SDL_FillRect~~
+      - [ ] ~~SDL_FillRects~~
+      - [ ] ~~SDL_FreeSurface~~
+      - [ ] ~~SDL_GetClipRect~~
+      - [ ] ~~SDL_GetColorKey~~
+      - [ ] ~~SDL_GetSurfaceAlphaMod~~
+      - [ ] ~~SDL_GetSurfaceBlendMode~~
+      - [ ] ~~SDL_GetSurfaceColorMod~~
+      - [ ] ~~SDL_LoadBMP~~
+      - [ ] ~~SDL_LoadBMP_RW~~
+      - [ ] ~~SDL_LockSurface~~
+      - [ ] ~~SDL_LowerBlit~~
+      - [ ] ~~SDL_LowerBlitScaled~~
+      - [ ] ~~SDL_MUSTLOCK~~
+      - [ ] ~~SDL_SaveBMP~~
+      - [ ] ~~SDL_SaveBMP_RW~~
+      - [ ] ~~SDL_SetClipRect~~
+      - [ ] ~~SDL_SetColorKey~~
+      - [ ] ~~SDL_SetSurfaceAlphaMod~~
+      - [ ] ~~SDL_SetSurfaceBlendMode~~
+      - [ ] ~~SDL_SetSurfaceColorMod~~
+      - [ ] ~~SDL_SetSurfacePalette~~
+      - [ ] ~~SDL_SetSurfaceRLE~~
+      - [ ] ~~SDL_UnlockSurface~~
+- ~~Audio~~
+  - ~~Audio Device Management and Audio Playback (SDL_audio.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_AudioFormat~~
+      - [ ] ~~SDL_AudioStatus~~
+    - ~~Structures~~
+      - [ ] ~~SDL_AudioCVT~~
+      - [ ] ~~SDL_AudioSpec~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AudioInit~~
+      - [ ] ~~SDL_AudioQuit~~
+      - [ ] ~~SDL_BuildAudioCVT~~
+      - [ ] ~~SDL_ClearQueuedAudio~~
+      - [ ] ~~SDL_CloseAudio~~
+      - [ ] ~~SDL_CloseAudioDevice~~
+      - [ ] ~~SDL_ConvertAudio~~
+      - [ ] ~~SDL_DequeueAudio~~
+      - [ ] ~~SDL_FreeWAV~~
+      - [ ] ~~SDL_GetAudioDeviceName~~
+      - [ ] ~~SDL_GetAudioDeviceStatus~~
+      - [ ] ~~SDL_GetAudioDriver~~
+      - [ ] ~~SDL_GetAudioStatus~~
+      - [ ] ~~SDL_GetCurrentAudioDriver~~
+      - [ ] ~~SDL_GetNumAudioDevices~~
+      - [ ] ~~SDL_GetNumAudioDrivers~~
+      - [ ] ~~SDL_GetQueuedAudioSize~~
+      - [ ] ~~SDL_LoadWAV~~
+      - [ ] ~~SDL_LoadWAV_RW~~
+      - [ ] ~~SDL_LockAudio~~
+      - [ ] ~~SDL_LockAudioDevice~~
+      - [ ] ~~SDL_MixAudio~~
+      - [ ] ~~SDL_MixAudioFormat~~
+      - [ ] ~~SDL_OpenAudio~~
+      - [ ] ~~SDL_OpenAudioDevice~~
+      - [ ] ~~SDL_PauseAudio~~
+      - [ ] ~~SDL_PauseAudioDevice~~
+      - [ ] ~~SDL_QueueAudio~~
+      - [ ] ~~SDL_UnlockAudio~~
+      - [ ] ~~SDL_UnlockAudioDevice~~
+
+- ~~Threads~~
+  - ~~Thread Management (SDL_thread.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_ThreadPriority~~
+    - ~~Functions~~
+      - [ ] ~~SDL_CreateThread~~
+      - [ ] ~~SDL_DetachThread~~
+      - [ ] ~~SDL_GetThreadID~~
+      - [ ] ~~SDL_GetThreadName~~
+      - [ ] ~~SDL_SetThreadPriority~~
+      - [ ] ~~SDL_TLSCreate~~
+      - [ ] ~~SDL_TLSGet~~
+      - [ ] ~~SDL_TLSSet~~
+      - [ ] ~~SDL_ThreadID~~
+      - [ ] ~~SDL_WaitThread~~
+  - ~~Thread Synchronization Primitives (SDL_mutex.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_CondBroadcast~~
+      - [ ] ~~SDL_CondSignal~~
+      - [ ] ~~SDL_CondWait~~
+      - [ ] ~~SDL_CondWaitTimeout~~
+      - [ ] ~~SDL_CreateCond~~
+      - [ ] ~~SDL_CreateMutex~~
+      - [ ] ~~SDL_CreateSemaphore~~
+      - [ ] ~~SDL_DestroyCond~~
+      - [ ] ~~SDL_DestroyMutex~~
+      - [ ] ~~SDL_DestroySemaphore~~
+      - [ ] ~~SDL_LockMutex~~
+      - [ ] ~~SDL_SemPost~~
+      - [ ] ~~SDL_SemTryWait~~
+      - [ ] ~~SDL_SemValue~~
+      - [ ] ~~SDL_SemWait~~
+      - [ ] ~~SDL_SemWaitTimeout~~
+      - [ ] ~~SDL_TryLockMutex~~
+      - [ ] ~~SDL_UnlockMutex~~
+  - ~~Atomic Operations (SDL_atomic.h)~~
+    - ~~Structures~~
+      - [ ] ~~SDL_atomic_t~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AtomicAdd~~
+      - [ ] ~~SDL_AtomicCAS~~
+      - [ ] ~~SDL_AtomicCASPtr~~
+      - [ ] ~~SDL_AtomicDecRef~~
+      - [ ] ~~SDL_AtomicGet~~
+      - [ ] ~~SDL_AtomicGetPtr~~
+      - [ ] ~~SDL_AtomicIncRef~~
+      - [ ] ~~SDL_AtomicLock~~
+      - [ ] ~~SDL_AtomicSet~~
+      - [ ] ~~SDL_AtomicSetPtr~~
+      - [ ] ~~SDL_AtomicTryLock~~
+      - [ ] ~~SDL_AtomicUnlock~~
+      - [ ] ~~SDL_CompilerBarrier~~
+
+- ~~Timers~~
+  - ~~Timer Support (SDL_timer.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AddTimer~~
+      - [ ] ~~SDL_Delay~~
+      - [ ] ~~SDL_GetPerformanceCounter~~
+      - [ ] ~~SDL_GetPerformanceFrequency~~
+      - [ ] ~~SDL_GetTicks~~
+      - [ ] ~~SDL_RemoveTimer~~
+      - [ ] ~~SDL_TICKS_PASSED~~
+
+- ~~File Abstraction~~
+  - ~~Filesystem Paths (SDL_filesystem.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetBasePath~~
+      - [ ] ~~SDL_GetPrefPath~~
+  - ~~File I/O Abstraction (SDL_rwops.h)~~
+    - ~~Structures~~
+      - [ ] ~~SDL_RWops~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AllocRW~~
+      - [ ] ~~SDL_FreeRW~~
+      - [ ] ~~SDL_RWFromConstMem~~
+      - [ ] ~~SDL_RWFromFP~~
+      - [ ] ~~SDL_RWFromFile~~
+      - [ ] ~~SDL_RWFromMem~~
+      - [ ] ~~SDL_RWclose~~
+      - [ ] ~~SDL_RWread~~
+      - [ ] ~~SDL_RWseek~~
+      - [ ] ~~SDL_RWsize~~
+      - [ ] ~~SDL_RWtell~~
+      - [ ] ~~SDL_RWwrite~~
+      - [ ] ~~SDL_ReadBE16~~
+      - [ ] ~~SDL_ReadBE32~~
+      - [ ] ~~SDL_ReadBE64~~
+      - [ ] ~~SDL_ReadLE16~~
+      - [ ] ~~SDL_ReadLE32~~
+      - [ ] ~~SDL_ReadLE64~~
+      - [ ] ~~SDL_ReadU8~~
+      - [ ] ~~SDL_WriteBE16~~
+      - [ ] ~~SDL_WriteBE32~~
+      - [ ] ~~SDL_WriteBE64~~
+      - [ ] ~~SDL_WriteLE16~~
+      - [ ] ~~SDL_WriteLE32~~
+      - [ ] ~~SDL_WriteLE64~~
+      - [ ] ~~SDL_WriteU8~~
+
+- ~~Shared Object Support~~
+  - ~~Shared Object Loading and Function Lookup (SDL_loadso.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_LoadFunction~~
+      - [ ] ~~SDL_LoadObject~~
+      - [ ] ~~SDL_UnloadObject~~
+
+- ~~Platform and CPU Information~~
+  - ~~Platform Detection (SDL_platform.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetPlatform~~
+  - ~~CPU Feature Detection (SDL_cpuinfo.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetCPUCacheLineSize~~
+      - [ ] ~~SDL_GetCPUCount~~
+      - [ ] ~~SDL_GetSystemRAM~~
+      - [ ] ~~SDL_Has3DNow~~
+      - [ ] ~~SDL_HasAVX~~
+      - [ ] ~~SDL_HasAVX2~~
+      - [ ] ~~SDL_HasAltiVec~~
+      - [ ] ~~SDL_HasMMX~~
+      - [ ] ~~SDL_HasRDTSC~~
+      - [ ] ~~SDL_HasSSE~~
+      - [ ] ~~SDL_HasSSE2~~
+      - [ ] ~~SDL_HasSSE3~~
+      - [ ] ~~SDL_HasSSE41~~
+      - [ ] ~~SDL_HasSSE42~~
+  - ~~Byte Order and Byte Swapping (SDL_endian.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_Swap16~~
+      - [ ] ~~SDL_Swap32~~
+      - [ ] ~~SDL_Swap64~~
+      - [ ] ~~SDL_SwapBE16~~
+      - [ ] ~~SDL_SwapBE32~~
+      - [ ] ~~SDL_SwapBE64~~
+      - [ ] ~~SDL_SwapFloat~~
+      - [ ] ~~SDL_SwapFloatBE~~
+      - [ ] ~~SDL_SwapFloatLE~~
+      - [ ] ~~SDL_SwapLE16~~
+      - [ ] ~~SDL_SwapLE32~~
+      - [ ] ~~SDL_SwapLE64~~
+  - ~~Bit Manipulation (SDL_bits.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_MostSignificantBitIndex32~~
+
+- ~~Power Management~~
+  - ~~Power Management Status (SDL_power.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_PowerState~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetPowerInfo~~
+
+- ~~Additional Functionality~~
+  - ~~Platform-specific Functionality (SDL_system.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_WinRT_Path~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AndroidGetActivity~~
+      - [ ] ~~SDL_AndroidGetExternalStoragePath~~
+      - [ ] ~~SDL_AndroidGetExternalStorageState~~
+      - [ ] ~~SDL_AndroidGetInternalStoragePath~~
+      - [ ] ~~SDL_AndroidGetJNIEnv~~
+      - [ ] ~~SDL_DXGIGetOutputInfo~~
+      - [ ] ~~SDL_Direct3D9GetAdapterIndex~~
+      - [ ] ~~SDL_RenderGetD3D9Device~~
+      - [ ] ~~SDL_SetWindowsMessageHook~~
+      - [ ] ~~SDL_WinRTGetFSPathUNICODE~~
+      - [ ] ~~SDL_WinRTGetFSPathUTF8~~
+      - [ ] ~~SDL_iPhoneSetAnimationCallback~~
+      - [ ] ~~SDL_iPhoneSetEventPump~~
