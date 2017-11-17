@@ -1,3 +1,4 @@
+The following modules are fully omitted, due to either not fitting to the scope of this project or due to the existence of equivalent functionality in the C++11/14/17 standard libraries.
 - Basics
   - ~~Initialization and Shutdown (SDL.h)~~
     - ~~Functions~~
