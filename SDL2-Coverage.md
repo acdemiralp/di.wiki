@@ -775,24 +775,24 @@ SDL2
     - ~~Functions~~
       - [ ] ~~SDL_GetPowerInfo~~
 
-- Additional Functionality
-  - Platform-specific Functionality (SDL_system.h)
-    - Enumerations
-      - [ ] SDL_WinRT_Path
-    - Functions
-      - [ ] SDL_AndroidGetActivity
-      - [ ] SDL_AndroidGetExternalStoragePath
-      - [ ] SDL_AndroidGetExternalStorageState
-      - [ ] SDL_AndroidGetInternalStoragePath
-      - [ ] SDL_AndroidGetJNIEnv
-      - [ ] SDL_DXGIGetOutputInfo
-      - [ ] SDL_Direct3D9GetAdapterIndex
-      - [ ] SDL_RenderGetD3D9Device
-      - [ ] SDL_SetWindowsMessageHook
-      - [ ] SDL_WinRTGetFSPathUNICODE
-      - [ ] SDL_WinRTGetFSPathUTF8
-      - [ ] SDL_iPhoneSetAnimationCallback
-      - [ ] SDL_iPhoneSetEventPump
+- ~~Additional Functionality~~
+  - ~~Platform-specific Functionality (SDL_system.h)~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_WinRT_Path~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AndroidGetActivity~~
+      - [ ] ~~SDL_AndroidGetExternalStoragePath~~
+      - [ ] ~~SDL_AndroidGetExternalStorageState~~
+      - [ ] ~~SDL_AndroidGetInternalStoragePath~~
+      - [ ] ~~SDL_AndroidGetJNIEnv~~
+      - [ ] ~~SDL_DXGIGetOutputInfo~~
+      - [ ] ~~SDL_Direct3D9GetAdapterIndex~~
+      - [ ] ~~SDL_RenderGetD3D9Device~~
+      - [ ] ~~SDL_SetWindowsMessageHook~~
+      - [ ] ~~SDL_WinRTGetFSPathUNICODE~~
+      - [ ] ~~SDL_WinRTGetFSPathUTF8~~
+      - [ ] ~~SDL_iPhoneSetAnimationCallback~~
+      - [ ] ~~SDL_iPhoneSetEventPump~~
   - Standard-library Functionality (SDL_stdinc.h)
     - Enumerations
       - [x] SDL_bool
