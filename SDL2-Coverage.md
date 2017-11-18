@@ -71,7 +71,7 @@ SDL2
       - [ ] SDL_SetHintWithPriority
   - Error Handling (SDL_error.h)
     - Functions
-      - [ ] SDL_ClearError
+      - [ ] ~~SDL_ClearError~~
       - [x] SDL_GetError
       - [ ] ~~SDL_SetError~~
   - Querying SDL Version (SDL_version.h)
@@ -241,7 +241,7 @@ SDL2
   - Clipboard Handling (SDL_clipboard.h)
     - Functions
       - [x] SDL_GetClipboardText
-      - [x] SDL_HasClipboardText
+      - [ ] ~~SDL_HasClipboardText~~
       - [x] SDL_SetClipboardText
 
 - Input Events
@@ -444,6 +444,8 @@ SDL2
       - [ ] SDL_JoystickIsHaptic
       - [ ] SDL_MouseIsHaptic
       - [ ] SDL_NumHaptics
+
+- Additional Functionality
   - Standard-library Functionality (SDL_stdinc.h)
     - Enumerations
       - [x] SDL_bool
