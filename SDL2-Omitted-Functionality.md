@@ -1,5 +1,65 @@
 The following modules are fully omitted, due to either not fitting to the scope of this project or due to the existence of equivalent functionality in the C++11/14/17 standard libraries.
-- Basics
+- ~~Basics~~
+  - ~~Configuration Variables (SDL_hints.h)~~
+    - ~~Hints~~
+      - [ ] ~~SDL_HINT_ACCELEROMETER_AS_JOYSTICK~~
+      - [ ] ~~SDL_HINT_ANDROID_APK_EXPANSION_MAIN_FILE_VERSION~~
+      - [ ] ~~SDL_HINT_ANDROID_APK_EXPANSION_PATCH_FILE_VERSION~~
+      - [ ] ~~SDL_HINT_ANDROID_SEPARATE_MOUSE_AND_TOUCH~~
+      - [ ] ~~SDL_HINT_APPLE_TV_CONTROLLER_UI_EVENTS~~
+      - [ ] ~~SDL_HINT_APPLE_TV_REMOTE_ALLOW_ROTATION~~
+      - [ ] ~~SDL_HINT_BMP_SAVE_LEGACY_FORMAT~~
+      - [ ] ~~SDL_HINT_EMSCRIPTEN_KEYBOARD_ELEMENT~~
+      - [ ] ~~SDL_HINT_FRAMEBUFFER_ACCELERATION~~
+      - [ ] ~~SDL_HINT_GAMECONTROLLERCONFIG~~
+      - [ ] ~~SDL_HINT_GRAB_KEYBOARD~~
+      - [ ] ~~SDL_HINT_IDLE_TIMER_DISABLED~~
+      - [ ] ~~SDL_HINT_IME_INTERNAL_EDITING~~
+      - [ ] ~~SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS~~
+      - [ ] ~~SDL_HINT_MAC_BACKGROUND_APP~~
+      - [ ] ~~SDL_HINT_MAC_CTRL_CLICK_EMULATE_RIGHT_CLICK~~
+      - [ ] ~~SDL_HINT_MOUSE_FOCUS_CLICKTHROUGH~~
+      - [ ] ~~SDL_HINT_MOUSE_RELATIVE_MODE_WARP~~
+      - [ ] ~~SDL_HINT_NO_SIGNAL_HANDLERS~~
+      - [ ] ~~SDL_HINT_ORIENTATIONS~~
+      - [ ] ~~SDL_HINT_RENDER_DIRECT3D11_DEBUG~~
+      - [ ] ~~SDL_HINT_RENDER_DIRECT3D_THREADSAFE~~
+      - [ ] ~~SDL_HINT_RENDER_DRIVER~~
+      - [ ] ~~SDL_HINT_RENDER_OPENGL_SHADERS~~
+      - [ ] ~~SDL_HINT_RENDER_SCALE_QUALITY~~
+      - [ ] ~~SDL_HINT_RENDER_VSYNC~~
+      - [ ] ~~SDL_HINT_RPI_VIDEO_LAYER~~
+      - [ ] ~~SDL_HINT_THREAD_STACK_SIZE~~
+      - [ ] ~~SDL_HINT_TIMER_RESOLUTION~~
+      - [ ] ~~SDL_HINT_VIDEO_ALLOW_SCREENSAVER~~
+      - [ ] ~~SDL_HINT_VIDEO_HIGHDPI_DISABLED~~
+      - [ ] ~~SDL_HINT_VIDEO_MAC_FULLSCREEN_SPACES~~
+      - [ ] ~~SDL_HINT_VIDEO_MINIMIZE_ON_FOCUS_LOSS~~
+      - [ ] ~~SDL_HINT_VIDEO_WINDOW_SHARE_PIXEL_FORMAT~~
+      - [ ] ~~SDL_HINT_VIDEO_WIN_D3DCOMPILER~~
+      - [ ] ~~SDL_HINT_VIDEO_X11_NET_WM_PING~~
+      - [ ] ~~SDL_HINT_VIDEO_X11_XINERAMA~~
+      - [ ] ~~SDL_HINT_VIDEO_X11_XRANDR~~
+      - [ ] ~~SDL_HINT_VIDEO_X11_XVIDMODE~~
+      - [ ] ~~SDL_HINT_WINDOWS_DISABLE_THREAD_NAMING~~
+      - [ ] ~~SDL_HINT_WINDOWS_ENABLE_MESSAGELOOP~~
+      - [ ] ~~SDL_HINT_WINDOWS_NO_CLOSE_ON_ALT_F4~~
+      - [ ] ~~SDL_HINT_WINDOW_FRAME_USABLE_WHILE_CURSOR_HIDDEN~~
+      - [ ] ~~SDL_HINT_WINRT_HANDLE_BACK_BUTTON~~
+      - [ ] ~~SDL_HINT_WINRT_PRIVACY_POLICY_LABEL~~
+      - [ ] ~~SDL_HINT_WINRT_PRIVACY_POLICY_URL~~
+      - [ ] ~~SDL_HINT_XINPUT_ENABLED~~
+      - [ ] ~~SDL_HINT_XINPUT_USE_OLD_JOYSTICK_MAPPING~~
+    - ~~Enumerations~~
+      - [ ] ~~SDL_HintPriority~~
+    - ~~Functions~~
+      - [ ] ~~SDL_AddHintCallback~~
+      - [ ] ~~SDL_ClearHints~~
+      - [ ] ~~SDL_DelHintCallback~~
+      - [ ] ~~SDL_GetHint~~
+      - [ ] ~~SDL_GetHintBoolean~~
+      - [ ] ~~SDL_SetHint~~
+      - [ ] ~~SDL_SetHintWithPriority~~
   - ~~Log Handling (SDL_log.h)~~
     - ~~Enumerations~~
       - [ ] ~~SDL_LOG_CATEGORY~~
@@ -139,6 +199,50 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_SetSurfacePalette~~
       - [ ] ~~SDL_SetSurfaceRLE~~
       - [ ] ~~SDL_UnlockSurface~~
+
+- ~~Force Feedback~~
+  - ~~Force Feedback Support (SDL_haptic.h)~~
+    - ~~Structures~~
+      - [ ] ~~SDL_HapticCondition~~
+      - [ ] ~~SDL_HapticConstant~~
+      - [ ] ~~SDL_HapticCustom~~
+      - [ ] ~~SDL_HapticDirection~~
+      - [ ] ~~SDL_HapticEffect~~
+      - [ ] ~~SDL_HapticLeftRight~~
+      - [ ] ~~SDL_HapticPeriodic~~
+      - [ ] ~~SDL_HapticRamp~~
+    - ~~Functions~~
+      - [ ] ~~SDL_HapticClose~~
+      - [ ] ~~SDL_HapticDestroyEffect~~
+      - [ ] ~~SDL_HapticEffectSupported~~
+      - [ ] ~~SDL_HapticGetEffectStatus~~
+      - [ ] ~~SDL_HapticIndex~~
+      - [ ] ~~SDL_HapticName~~
+      - [ ] ~~SDL_HapticNewEffect~~
+      - [ ] ~~SDL_HapticNumAxes~~
+      - [ ] ~~SDL_HapticNumEffects~~
+      - [ ] ~~SDL_HapticNumEffectsPlaying~~
+      - [ ] ~~SDL_HapticOpen~~
+      - [ ] ~~SDL_HapticOpenFromJoystick~~
+      - [ ] ~~SDL_HapticOpenFromMouse~~
+      - [ ] ~~SDL_HapticOpened~~
+      - [ ] ~~SDL_HapticPause~~
+      - [ ] ~~SDL_HapticQuery~~
+      - [ ] ~~SDL_HapticRumbleInit~~
+      - [ ] ~~SDL_HapticRumblePlay~~
+      - [ ] ~~SDL_HapticRumbleStop~~
+      - [ ] ~~SDL_HapticRumbleSupported~~
+      - [ ] ~~SDL_HapticRunEffect~~
+      - [ ] ~~SDL_HapticSetAutocenter~~
+      - [ ] ~~SDL_HapticSetGain~~
+      - [ ] ~~SDL_HapticStopAll~~
+      - [ ] ~~SDL_HapticStopEffect~~
+      - [ ] ~~SDL_HapticUnpause~~
+      - [ ] ~~SDL_HapticUpdateEffect~~
+      - [ ] ~~SDL_JoystickIsHaptic~~
+      - [ ] ~~SDL_MouseIsHaptic~~
+      - [ ] ~~SDL_NumHaptics~~
+
 - ~~Audio~~
   - ~~Audio Device Management and Audio Playback (SDL_audio.h)~~
     - ~~Enumerations~~
