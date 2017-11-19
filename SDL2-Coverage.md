@@ -256,7 +256,7 @@ SDL2
       - [ ] SDL_ControllerDeviceEvent
       - [ ] SDL_DollarGestureEvent
       - [ ] SDL_DropEvent
-      - [ ] SDL_Event
+      - [x] SDL_Event
       - [ ] SDL_Finger
       - [ ] SDL_JoyAxisEvent
       - [ ] SDL_JoyBallEvent
@@ -269,11 +269,11 @@ SDL2
       - [ ] SDL_MouseWheelEvent
       - [ ] SDL_MultiGestureEvent
       - [ ] SDL_QuitEvent
-      - [ ] SDL_SysWMEvent
+      - [ ] ~~SDL_SysWMEvent~~
       - [ ] SDL_TextEditingEvent
       - [ ] SDL_TextInputEvent
       - [ ] SDL_TouchFingerEvent
-      - [ ] SDL_UserEvent
+      - [ ] ~~SDL_UserEvent~~
       - [x] SDL_WindowEvent
     - Functions
       - [ ] ~~SDL_AddEventWatch~~
