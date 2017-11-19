@@ -435,7 +435,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
     - ~~Functions~~
       - [ ] ~~SDL_GetPowerInfo~~
 
-- ~~Additional Functionality~~
+- Additional Functionality
   - ~~Platform-specific Functionality (SDL_system.h)~~
     - ~~Enumerations~~
       - [ ] ~~SDL_WinRT_Path~~
