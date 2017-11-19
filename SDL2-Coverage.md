@@ -253,19 +253,19 @@ SDL2
       - [ ] SDL_GetKeyFromName
       - [ ] SDL_GetKeyFromScancode
       - [ ] SDL_GetKeyName
-      - [ ] SDL_GetKeyboardFocus
-      - [ ] SDL_GetKeyboardState
-      - [ ] SDL_GetModState
+      - [ ] ~~SDL_GetKeyboardFocus~~
+      - [x] SDL_GetKeyboardState
+      - [x] SDL_GetModState
       - [ ] SDL_GetScancodeFromKey
       - [ ] SDL_GetScancodeFromName
       - [ ] SDL_GetScancodeName
-      - [ ] SDL_HasScreenKeyboardSupport
-      - [ ] SDL_IsScreenKeyboardShown
-      - [ ] SDL_IsTextInputActive
-      - [ ] SDL_SetModState
-      - [ ] SDL_SetTextInputRect
-      - [ ] SDL_StartTextInput
-      - [ ] SDL_StopTextInput
+      - [x] SDL_HasScreenKeyboardSupport
+      - [x] SDL_IsScreenKeyboardShown
+      - [x] SDL_IsTextInputActive
+      - [ ] ~~SDL_SetModState~~
+      - [ ] ~~SDL_SetTextInputRect~~
+      - [x] SDL_StartTextInput
+      - [x] SDL_StopTextInput
   - Mouse Support (SDL_mouse.h)
     - Functions
       - [ ] SDL_CaptureMouse
