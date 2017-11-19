@@ -235,7 +235,7 @@ SDL2
       - [x] SDL_SYSWM_TYPE
     - Structures
       - [x] SDL_SysWMinfo
-      - [ ] SDL_SysWMmsg
+      - [ ] ~~SDL_SysWMmsg~~
     - Functions
       - [x] SDL_GetWindowWMInfo
   - Clipboard Handling (SDL_clipboard.h)
