@@ -94,11 +94,11 @@ SDL2
       - [x] SDL_GLattr
       - [x] SDL_GLcontextFlag
       - [x] SDL_GLprofile
-      - [ ] SDL_HitTestResult
+      - [ ] ~~SDL_HitTestResult~~
       - [x] SDL_MessageBoxButtonFlags
       - [x] SDL_MessageBoxColorType
       - [x] SDL_MessageBoxFlags
-      - [ ] SDL_WindowEventID
+      - [x] SDL_WindowEventID
       - [x] SDL_WindowFlags
     - Structures
       - [x] SDL_DisplayMode
@@ -106,7 +106,7 @@ SDL2
       - [x] SDL_MessageBoxColor
       - [x] SDL_MessageBoxColorScheme
       - [x] SDL_MessageBoxData
-      - [ ] SDL_WindowEvent
+      - [x] SDL_WindowEvent
     - Functions
       - [x] SDL_CreateWindow
       - [ ] ~~SDL_CreateWindowAndRenderer~~
@@ -176,7 +176,7 @@ SDL2
       - [x] SDL_SetWindowFullscreen
       - [x] SDL_SetWindowGammaRamp
       - [x] SDL_SetWindowGrab
-      - [ ] SDL_SetWindowHitTest
+      - [ ] ~~SDL_SetWindowHitTest~~
       - [x] SDL_SetWindowIcon
       - [x] SDL_SetWindowInputFocus
       - [x] SDL_SetWindowMaximumSize
@@ -218,7 +218,7 @@ SDL2
       - [ ] ~~SDL_SetPixelFormatPalette~~
   - Rectangle Functions (SDL_rect.h)
     - Enumerations
-      - [ ] SDL_Point
+      - [ ] ~~SDL_Point~~
       - [x] SDL_Rect
     - ~~Functions~~
       - [ ] ~~SDL_EnclosePoints~~
@@ -247,10 +247,10 @@ SDL2
 - Input Events
   - Event Handling (SDL_events.h)
     - Enumerations
-      - [ ] SDL_EventType
-      - [ ] SDL_WindowEventID
+      - [x] SDL_EventType
+      - [x] SDL_WindowEventID
     - Structures
-      - [ ] SDL_AudioDeviceEvent
+      - [ ] ~~SDL_AudioDeviceEvent~~
       - [ ] SDL_ControllerAxisEvent
       - [ ] SDL_ControllerButtonEvent
       - [ ] SDL_ControllerDeviceEvent
@@ -274,7 +274,7 @@ SDL2
       - [ ] SDL_TextInputEvent
       - [ ] SDL_TouchFingerEvent
       - [ ] SDL_UserEvent
-      - [ ] SDL_WindowEvent
+      - [x] SDL_WindowEvent
     - Functions
       - [ ] ~~SDL_AddEventWatch~~
       - [ ] ~~SDL_DelEventWatch~~
@@ -290,16 +290,16 @@ SDL2
       - [ ] SDL_GetTouchFinger
       - [ ] ~~SDL_HasEvent~~
       - [ ] ~~SDL_HasEvents~~
-      - [ ] ~~SDL_LoadDollarTemplates~~
-      - [ ] ~~SDL_PeepEvents~~
-      - [ ] SDL_PollEvent
-      - [ ] ~~SDL_PumpEvents~~
+      - [ ] SDL_LoadDollarTemplates
+      - [x] SDL_PeepEvents
+      - [ ] ~~SDL_PollEvent~~
+      - [x] SDL_PumpEvents
       - [ ] ~~SDL_PushEvent~~
       - [ ] SDL_QuitRequested
       - [ ] SDL_RecordGesture
       - [ ] ~~SDL_RegisterEvents~~
-      - [ ] ~~SDL_SaveAllDollarTemplates~~
-      - [ ] ~~SDL_SaveDollarTemplate~~
+      - [ ] SDL_SaveAllDollarTemplates
+      - [ ] SDL_SaveDollarTemplate
       - [ ] ~~SDL_SetEventFilter~~
       - [ ] ~~SDL_WaitEvent~~
       - [ ] ~~SDL_WaitEventTimeout~~
