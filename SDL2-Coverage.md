@@ -276,33 +276,33 @@ SDL2
       - [ ] SDL_UserEvent
       - [ ] SDL_WindowEvent
     - Functions
-      - [ ] SDL_AddEventWatch
-      - [ ] SDL_DelEventWatch
-      - [ ] SDL_EventState
-      - [ ] SDL_FilterEvents
-      - [ ] SDL_FlushEvent
-      - [ ] SDL_FlushEvents
-      - [ ] SDL_GetEventFilter
-      - [ ] SDL_GetEventState
+      - [ ] ~~SDL_AddEventWatch~~
+      - [ ] ~~SDL_DelEventWatch~~
+      - [ ] ~~SDL_EventState~~
+      - [ ] ~~SDL_FilterEvents~~
+      - [ ] ~~SDL_FlushEvent~~
+      - [ ] ~~SDL_FlushEvents~~
+      - [ ] ~~SDL_GetEventFilter~~
+      - [ ] ~~SDL_GetEventState~~
       - [ ] SDL_GetNumTouchDevices
       - [ ] SDL_GetNumTouchFingers
       - [ ] SDL_GetTouchDevice
       - [ ] SDL_GetTouchFinger
-      - [ ] SDL_HasEvent
-      - [ ] SDL_HasEvents
-      - [ ] SDL_LoadDollarTemplates
-      - [ ] SDL_PeepEvents
+      - [ ] ~~SDL_HasEvent~~
+      - [ ] ~~SDL_HasEvents~~
+      - [ ] ~~SDL_LoadDollarTemplates~~
+      - [ ] ~~SDL_PeepEvents~~
       - [ ] SDL_PollEvent
-      - [ ] SDL_PumpEvents
-      - [ ] SDL_PushEvent
+      - [ ] ~~SDL_PumpEvents~~
+      - [ ] ~~SDL_PushEvent~~
       - [ ] SDL_QuitRequested
       - [ ] SDL_RecordGesture
-      - [ ] SDL_RegisterEvents
-      - [ ] SDL_SaveAllDollarTemplates
-      - [ ] SDL_SaveDollarTemplate
-      - [ ] SDL_SetEventFilter
-      - [ ] SDL_WaitEvent
-      - [ ] SDL_WaitEventTimeout
+      - [ ] ~~SDL_RegisterEvents~~
+      - [ ] ~~SDL_SaveAllDollarTemplates~~
+      - [ ] ~~SDL_SaveDollarTemplate~~
+      - [ ] ~~SDL_SetEventFilter~~
+      - [ ] ~~SDL_WaitEvent~~
+      - [ ] ~~SDL_WaitEventTimeout~~
   - Keyboard Support (SDL_keyboard.h, SDL_keycode.h, SDL_scancode.h)
     - Enumerations
       - [ ] SDL_Keycode
