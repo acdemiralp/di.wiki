@@ -262,8 +262,8 @@ SDL2
       - [x] SDL_HasScreenKeyboardSupport
       - [x] SDL_IsScreenKeyboardShown
       - [x] SDL_IsTextInputActive
-      - [ ] ~~SDL_SetModState~~
-      - [ ] ~~SDL_SetTextInputRect~~
+      - [x] SDL_SetModState
+      - [x] SDL_SetTextInputRect
       - [x] SDL_StartTextInput
       - [x] SDL_StopTextInput
   - Mouse Support (SDL_mouse.h)
