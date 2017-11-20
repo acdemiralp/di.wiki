@@ -248,12 +248,12 @@ SDL2
       - [x] SDL_Keymod
       - [x] SDL_Scancode
     - Structures
-      - [ ] SDL_Keysym
+      - [x] SDL_Keysym
     - Functions
       - [ ] ~~SDL_GetKeyFromName~~
       - [ ] ~~SDL_GetKeyFromScancode~~
       - [x] SDL_GetKeyName
-      - [ ] ~~SDL_GetKeyboardFocus~~
+      - [ ] SDL_GetKeyboardFocus
       - [x] SDL_GetKeyboardState
       - [x] SDL_GetModState
       - [ ] ~~SDL_GetScancodeFromKey~~
@@ -268,22 +268,22 @@ SDL2
       - [x] SDL_StopTextInput
   - Mouse Support (SDL_mouse.h)
     - Functions
-      - [ ] SDL_CaptureMouse
+      - [x] SDL_CaptureMouse
       - [ ] SDL_CreateColorCursor
       - [ ] SDL_CreateCursor
       - [ ] SDL_CreateSystemCursor
       - [ ] SDL_FreeCursor
       - [ ] SDL_GetCursor
       - [ ] SDL_GetDefaultCursor
-      - [ ] SDL_GetGlobalMouseState
+      - [x] SDL_GetGlobalMouseState
       - [ ] SDL_GetMouseFocus
-      - [ ] SDL_GetMouseState
-      - [ ] SDL_GetRelativeMouseMode
-      - [ ] SDL_GetRelativeMouseState
+      - [x] SDL_GetMouseState
+      - [x] SDL_GetRelativeMouseMode
+      - [x] SDL_GetRelativeMouseState
       - [ ] SDL_SetCursor
-      - [ ] SDL_SetRelativeMouseMode
-      - [ ] SDL_ShowCursor
-      - [ ] SDL_WarpMouseGlobal
+      - [x] SDL_SetRelativeMouseMode
+      - [x] SDL_ShowCursor
+      - [x] SDL_WarpMouseGlobal
       - [ ] SDL_WarpMouseInWindow
   - Joystick Support (SDL_joystick.h)
     - Enumerations
