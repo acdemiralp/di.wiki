@@ -244,21 +244,21 @@ SDL2
       - [ ] ~~SDL_WaitEventTimeout~~
   - Keyboard Support (SDL_keyboard.h, SDL_keycode.h, SDL_scancode.h)
     - Enumerations
-      - [ ] SDL_Keycode
-      - [ ] SDL_Keymod
-      - [ ] SDL_Scancode
+      - [x] SDL_Keycode
+      - [x] SDL_Keymod
+      - [x] SDL_Scancode
     - Structures
       - [ ] SDL_Keysym
     - Functions
-      - [ ] SDL_GetKeyFromName
-      - [ ] SDL_GetKeyFromScancode
-      - [ ] SDL_GetKeyName
+      - [ ] ~~SDL_GetKeyFromName~~
+      - [x] SDL_GetKeyFromScancode
+      - [x] SDL_GetKeyName
       - [ ] ~~SDL_GetKeyboardFocus~~
       - [x] SDL_GetKeyboardState
       - [x] SDL_GetModState
-      - [ ] SDL_GetScancodeFromKey
-      - [ ] SDL_GetScancodeFromName
-      - [ ] SDL_GetScancodeName
+      - [ ] ~~SDL_GetScancodeFromKey~~
+      - [ ] ~~SDL_GetScancodeFromName~~
+      - [x] SDL_GetScancodeName
       - [x] SDL_HasScreenKeyboardSupport
       - [x] SDL_IsScreenKeyboardShown
       - [x] SDL_IsTextInputActive
