@@ -202,15 +202,15 @@ SDL2
       - [ ] SDL_JoyButtonEvent
       - [ ] SDL_JoyDeviceEvent
       - [ ] SDL_JoyHatEvent
-      - [ ] SDL_KeyboardEvent
+      - [x] SDL_KeyboardEvent
       - [ ] SDL_MouseButtonEvent
       - [ ] SDL_MouseMotionEvent
       - [ ] SDL_MouseWheelEvent
       - [ ] SDL_MultiGestureEvent
       - [ ] SDL_QuitEvent
       - [ ] ~~SDL_SysWMEvent~~
-      - [ ] SDL_TextEditingEvent
-      - [ ] SDL_TextInputEvent
+      - [x] SDL_TextEditingEvent
+      - [x] SDL_TextInputEvent
       - [ ] SDL_TouchFingerEvent
       - [ ] ~~SDL_UserEvent~~
       - [x] SDL_WindowEvent
@@ -251,7 +251,7 @@ SDL2
       - [ ] SDL_Keysym
     - Functions
       - [ ] ~~SDL_GetKeyFromName~~
-      - [x] SDL_GetKeyFromScancode
+      - [ ] ~~SDL_GetKeyFromScancode~~
       - [x] SDL_GetKeyName
       - [ ] ~~SDL_GetKeyboardFocus~~
       - [x] SDL_GetKeyboardState
