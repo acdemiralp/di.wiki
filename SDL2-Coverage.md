@@ -34,7 +34,7 @@ SDL2
       - [x] SDL_GLattr
       - [x] SDL_GLcontextFlag
       - [x] SDL_GLprofile
-      - [ ] ~~SDL_HitTestResult~~
+      - [ ] SDL_HitTestResult
       - [x] SDL_MessageBoxButtonFlags
       - [x] SDL_MessageBoxColorType
       - [x] SDL_MessageBoxFlags
@@ -79,7 +79,7 @@ SDL2
       - [x] SDL_GetDisplayMode
       - [x] SDL_GetDisplayName
       - [x] SDL_GetDisplayUsableBounds
-      - [ ] ~~SDL_GetGrabbedWindow~~
+      - [x] SDL_GetGrabbedWindow
       - [x] SDL_GetNumDisplayModes
       - [x] SDL_GetNumVideoDisplays
       - [x] SDL_GetNumVideoDrivers
@@ -116,7 +116,7 @@ SDL2
       - [x] SDL_SetWindowFullscreen
       - [x] SDL_SetWindowGammaRamp
       - [x] SDL_SetWindowGrab
-      - [ ] ~~SDL_SetWindowHitTest~~
+      - [ ] SDL_SetWindowHitTest
       - [x] SDL_SetWindowIcon
       - [x] SDL_SetWindowInputFocus
       - [x] SDL_SetWindowMaximumSize
@@ -180,7 +180,7 @@ SDL2
   - Clipboard Handling (SDL_clipboard.h)
     - Functions
       - [x] SDL_GetClipboardText
-      - [ ] ~~SDL_HasClipboardText~~
+      - [x] SDL_HasClipboardText
       - [x] SDL_SetClipboardText
 
 - Input Events
@@ -253,7 +253,7 @@ SDL2
       - [ ] ~~SDL_GetKeyFromName~~
       - [ ] ~~SDL_GetKeyFromScancode~~
       - [x] SDL_GetKeyName
-      - [ ] SDL_GetKeyboardFocus
+      - [x] SDL_GetKeyboardFocus
       - [x] SDL_GetKeyboardState
       - [x] SDL_GetModState
       - [ ] ~~SDL_GetScancodeFromKey~~
@@ -276,7 +276,7 @@ SDL2
       - [ ] SDL_GetCursor
       - [ ] SDL_GetDefaultCursor
       - [x] SDL_GetGlobalMouseState
-      - [ ] SDL_GetMouseFocus
+      - [x] SDL_GetMouseFocus
       - [x] SDL_GetMouseState
       - [x] SDL_GetRelativeMouseMode
       - [x] SDL_GetRelativeMouseState
@@ -284,7 +284,7 @@ SDL2
       - [x] SDL_SetRelativeMouseMode
       - [x] SDL_ShowCursor
       - [x] SDL_WarpMouseGlobal
-      - [ ] SDL_WarpMouseInWindow
+      - [x] SDL_WarpMouseInWindow
   - Joystick Support (SDL_joystick.h)
     - Enumerations
       - [ ] SDL_JoystickPowerLevel
