@@ -251,7 +251,7 @@ SDL2
       - [x] SDL_Keysym
     - Functions
       - [ ] ~~SDL_GetKeyFromName~~
-      - [ ] ~~SDL_GetKeyFromScancode~~
+      - [x] SDL_GetKeyFromScancode
       - [x] SDL_GetKeyName
       - [x] SDL_GetKeyboardFocus
       - [x] SDL_GetKeyboardState
