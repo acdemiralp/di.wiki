@@ -269,18 +269,18 @@ SDL2
   - Mouse Support (SDL_mouse.h)
     - Functions
       - [x] SDL_CaptureMouse
-      - [ ] SDL_CreateColorCursor
-      - [ ] SDL_CreateCursor
-      - [ ] SDL_CreateSystemCursor
-      - [ ] SDL_FreeCursor
-      - [ ] SDL_GetCursor
-      - [ ] SDL_GetDefaultCursor
+      - [ ] ~~SDL_CreateColorCursor~~
+      - [x] SDL_CreateCursor
+      - [x] SDL_CreateSystemCursor
+      - [x] SDL_FreeCursor
+      - [x] SDL_GetCursor
+      - [x] SDL_GetDefaultCursor
       - [x] SDL_GetGlobalMouseState
       - [x] SDL_GetMouseFocus
       - [x] SDL_GetMouseState
       - [x] SDL_GetRelativeMouseMode
       - [x] SDL_GetRelativeMouseState
-      - [ ] SDL_SetCursor
+      - [x] SDL_SetCursor
       - [x] SDL_SetRelativeMouseMode
       - [x] SDL_ShowCursor
       - [x] SDL_WarpMouseGlobal
