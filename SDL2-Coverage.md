@@ -203,11 +203,11 @@ SDL2
       - [ ] SDL_JoyDeviceEvent
       - [ ] SDL_JoyHatEvent
       - [x] SDL_KeyboardEvent
-      - [ ] SDL_MouseButtonEvent
-      - [ ] SDL_MouseMotionEvent
-      - [ ] SDL_MouseWheelEvent
+      - [x] SDL_MouseButtonEvent
+      - [x] SDL_MouseMotionEvent
+      - [x] SDL_MouseWheelEvent
       - [ ] SDL_MultiGestureEvent
-      - [ ] SDL_QuitEvent
+      - [x] SDL_QuitEvent
       - [ ] ~~SDL_SysWMEvent~~
       - [x] SDL_TextEditingEvent
       - [x] SDL_TextInputEvent
@@ -220,7 +220,7 @@ SDL2
       - [ ] ~~SDL_EventState~~
       - [ ] ~~SDL_FilterEvents~~
       - [ ] ~~SDL_FlushEvent~~
-      - [ ] ~~SDL_FlushEvents~~
+      - [x] SDL_FlushEvents
       - [ ] ~~SDL_GetEventFilter~~
       - [ ] ~~SDL_GetEventState~~
       - [ ] SDL_GetNumTouchDevices
@@ -228,13 +228,13 @@ SDL2
       - [ ] SDL_GetTouchDevice
       - [ ] SDL_GetTouchFinger
       - [ ] ~~SDL_HasEvent~~
-      - [ ] ~~SDL_HasEvents~~
+      - [x] SDL_HasEvents
       - [ ] SDL_LoadDollarTemplates
       - [x] SDL_PeepEvents
       - [ ] ~~SDL_PollEvent~~
       - [x] SDL_PumpEvents
       - [ ] ~~SDL_PushEvent~~
-      - [ ] SDL_QuitRequested
+      - [x] SDL_QuitRequested
       - [ ] SDL_RecordGesture
       - [ ] ~~SDL_RegisterEvents~~
       - [ ] SDL_SaveAllDollarTemplates
