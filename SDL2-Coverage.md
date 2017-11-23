@@ -294,21 +294,21 @@ SDL2
       - [ ] ~~SDL_JoystickEventState~~
       - [ ] ~~SDL_JoystickFromInstanceID~~
       - [x] SDL_JoystickGetAttached
-      - [ ] SDL_JoystickGetAxis
-      - [ ] SDL_JoystickGetBall
-      - [ ] SDL_JoystickGetButton
+      - [x] SDL_JoystickGetAxis
+      - [x] SDL_JoystickGetBall
+      - [x] SDL_JoystickGetButton
       - [x] SDL_JoystickGetDeviceGUID
       - [x] SDL_JoystickGetGUID
       - [ ] ~~SDL_JoystickGetGUIDFromString~~
       - [x] SDL_JoystickGetGUIDString
-      - [ ] SDL_JoystickGetHat
+      - [x] SDL_JoystickGetHat
       - [x] SDL_JoystickInstanceID
       - [x] SDL_JoystickName
       - [x] SDL_JoystickNameForIndex
-      - [ ] SDL_JoystickNumAxes
-      - [ ] SDL_JoystickNumBalls
-      - [ ] SDL_JoystickNumButtons
-      - [ ] SDL_JoystickNumHats
+      - [x] SDL_JoystickNumAxes
+      - [x] SDL_JoystickNumBalls
+      - [x] SDL_JoystickNumButtons
+      - [x] SDL_JoystickNumHats
       - [x] SDL_JoystickOpen
       - [x] SDL_JoystickUpdate
       - [x] SDL_NumJoysticks
