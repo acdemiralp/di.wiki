@@ -287,31 +287,31 @@ SDL2
       - [x] SDL_WarpMouseInWindow
   - Joystick Support (SDL_joystick.h)
     - Enumerations
-      - [ ] SDL_JoystickPowerLevel
+      - [x] SDL_JoystickPowerLevel
     - Functions
-      - [ ] SDL_JoystickClose
-      - [ ] SDL_JoystickCurrentPowerLevel
-      - [ ] SDL_JoystickEventState
-      - [ ] SDL_JoystickFromInstanceID
-      - [ ] SDL_JoystickGetAttached
+      - [x] SDL_JoystickClose
+      - [x] SDL_JoystickCurrentPowerLevel
+      - [ ] ~~SDL_JoystickEventState~~
+      - [ ] ~~SDL_JoystickFromInstanceID~~
+      - [x] SDL_JoystickGetAttached
       - [ ] SDL_JoystickGetAxis
       - [ ] SDL_JoystickGetBall
       - [ ] SDL_JoystickGetButton
-      - [ ] SDL_JoystickGetDeviceGUID
-      - [ ] SDL_JoystickGetGUID
-      - [ ] SDL_JoystickGetGUIDFromString
-      - [ ] SDL_JoystickGetGUIDString
+      - [x] SDL_JoystickGetDeviceGUID
+      - [x] SDL_JoystickGetGUID
+      - [ ] ~~SDL_JoystickGetGUIDFromString~~
+      - [x] SDL_JoystickGetGUIDString
       - [ ] SDL_JoystickGetHat
-      - [ ] SDL_JoystickInstanceID
-      - [ ] SDL_JoystickName
-      - [ ] SDL_JoystickNameForIndex
+      - [x] SDL_JoystickInstanceID
+      - [x] SDL_JoystickName
+      - [x] SDL_JoystickNameForIndex
       - [ ] SDL_JoystickNumAxes
       - [ ] SDL_JoystickNumBalls
       - [ ] SDL_JoystickNumButtons
       - [ ] SDL_JoystickNumHats
-      - [ ] SDL_JoystickOpen
-      - [ ] SDL_JoystickUpdate
-      - [ ] SDL_NumJoysticks
+      - [x] SDL_JoystickOpen
+      - [x] SDL_JoystickUpdate
+      - [x] SDL_NumJoysticks
   - Game Controller Support (SDL_gamecontroller.h)
     - Enumerations
       - [ ] SDL_GameControllerAxis
