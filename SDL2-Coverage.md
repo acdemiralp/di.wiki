@@ -320,7 +320,7 @@ SDL2
       - [ ] SDL_GameControllerAddMapping
       - [ ] SDL_GameControllerAddMappingsFromFile
       - [ ] SDL_GameControllerAddMappingsFromRW
-      - [ ] SDL_GameControllerClose
+      - [x] SDL_GameControllerClose
       - [ ] SDL_GameControllerEventState
       - [ ] SDL_GameControllerFromInstanceID
       - [ ] SDL_GameControllerGetAttached
@@ -335,9 +335,9 @@ SDL2
       - [ ] SDL_GameControllerGetStringForButton
       - [ ] SDL_GameControllerMapping
       - [ ] SDL_GameControllerMappingForGUID
-      - [ ] SDL_GameControllerName
+      - [x] SDL_GameControllerName
       - [ ] SDL_GameControllerNameForIndex
-      - [ ] SDL_GameControllerOpen
+      - [x] SDL_GameControllerOpen
       - [ ] SDL_GameControllerUpdate
       - [ ] SDL_IsGameController
 
