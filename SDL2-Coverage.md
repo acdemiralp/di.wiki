@@ -197,11 +197,11 @@ SDL2
       - [ ] SDL_DropEvent
       - [x] SDL_Event
       - [ ] SDL_Finger
-      - [ ] SDL_JoyAxisEvent
-      - [ ] SDL_JoyBallEvent
-      - [ ] SDL_JoyButtonEvent
-      - [ ] SDL_JoyDeviceEvent
-      - [ ] SDL_JoyHatEvent
+      - [x] SDL_JoyAxisEvent
+      - [x] SDL_JoyBallEvent
+      - [x] SDL_JoyButtonEvent
+      - [x] SDL_JoyDeviceEvent
+      - [x] SDL_JoyHatEvent
       - [x] SDL_KeyboardEvent
       - [x] SDL_MouseButtonEvent
       - [x] SDL_MouseMotionEvent
