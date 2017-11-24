@@ -258,6 +258,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
     - ~~Enumerations~~
       - [ ] ~~SDL_AudioFormat~~
       - [ ] ~~SDL_AudioStatus~~
+      - [ ] ~~SDL_AudioStream~~
     - ~~Structures~~
       - [ ] ~~SDL_AudioCVT~~
       - [ ] ~~SDL_AudioSpec~~
