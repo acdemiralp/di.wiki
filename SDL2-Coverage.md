@@ -306,7 +306,7 @@ SDL2
       - [ ] ~~SDL_JoystickFromInstanceID~~
       - [x] SDL_JoystickGetAttached
       - [x] SDL_JoystickGetAxis
-      - [ ] SDL_JoystickGetAxisInitialState
+      - [x] SDL_JoystickGetAxisInitialState
       - [x] SDL_JoystickGetBall
       - [x] SDL_JoystickGetButton
       - [x] SDL_JoystickGetDeviceGUID
@@ -319,10 +319,10 @@ SDL2
       - [ ] ~~SDL_JoystickGetGUIDFromString~~
       - [x] SDL_JoystickGetGUIDString
       - [x] SDL_JoystickGetHat
-      - [ ] SDL_JoystickGetProduct
-      - [ ] SDL_JoystickGetProductVersion
-      - [ ] SDL_JoystickGetType
-      - [ ] SDL_JoystickGetVendor
+      - [x] SDL_JoystickGetProduct
+      - [x] SDL_JoystickGetProductVersion
+      - [x] SDL_JoystickGetType
+      - [x] SDL_JoystickGetVendor
       - [x] SDL_JoystickInstanceID
       - [x] SDL_JoystickName
       - [x] SDL_JoystickNameForIndex
@@ -332,9 +332,9 @@ SDL2
       - [x] SDL_JoystickNumHats
       - [x] SDL_JoystickOpen
       - [x] SDL_JoystickUpdate
-      - [ ] SDL_LockJoysticks
+      - [x] SDL_LockJoysticks
       - [x] SDL_NumJoysticks
-      - [ ] SDL_UnlockJoysticks
+      - [x] SDL_UnlockJoysticks
   - Game Controller Support (SDL_gamecontroller.h)
     - Enumerations
       - [x] SDL_GameControllerAxis
@@ -354,11 +354,11 @@ SDL2
       - [ ] SDL_GameControllerGetButton
       - [ ] SDL_GameControllerGetButtonFromString
       - [ ] SDL_GameControllerGetJoystick
-      - [ ] SDL_GameControllerGetProduct
-      - [ ] SDL_GameControllerGetProductVersion
+      - [x] SDL_GameControllerGetProduct
+      - [x] SDL_GameControllerGetProductVersion
       - [ ] SDL_GameControllerGetStringForAxis
       - [ ] SDL_GameControllerGetStringForButton
-      - [ ] SDL_GameControllerGetVendor
+      - [x] SDL_GameControllerGetVendor
       - [ ] SDL_GameControllerMapping
       - [ ] SDL_GameControllerMappingForGUID
       - [ ] SDL_GameControllerMappingForIndex
