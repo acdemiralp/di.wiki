@@ -298,6 +298,7 @@ SDL2
   - Joystick Support (SDL_joystick.h)
     - Enumerations
       - [x] SDL_JoystickPowerLevel
+      - [x] SDL_JoystickType
     - Functions
       - [x] SDL_JoystickClose
       - [x] SDL_JoystickCurrentPowerLevel
@@ -309,11 +310,11 @@ SDL2
       - [x] SDL_JoystickGetBall
       - [x] SDL_JoystickGetButton
       - [x] SDL_JoystickGetDeviceGUID
-      - [ ] SDL_JoystickGetDeviceInstanceID
-      - [ ] SDL_JoystickGetDeviceProduct
-      - [ ] SDL_JoystickGetDeviceProductVersion
-      - [ ] SDL_JoystickGetDeviceType
-      - [ ] SDL_JoystickGetDeviceVendor
+      - [x] SDL_JoystickGetDeviceInstanceID
+      - [x] SDL_JoystickGetDeviceProduct
+      - [x] SDL_JoystickGetDeviceProductVersion
+      - [x] SDL_JoystickGetDeviceType
+      - [x] SDL_JoystickGetDeviceVendor
       - [x] SDL_JoystickGetGUID
       - [ ] ~~SDL_JoystickGetGUIDFromString~~
       - [x] SDL_JoystickGetGUIDString
