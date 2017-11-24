@@ -263,6 +263,11 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_AudioSpec~~
     - ~~Functions~~
       - [ ] ~~SDL_AudioInit~~
+      - [ ] ~~SDL_AudioStreamAvailable~~
+      - [ ] ~~SDL_AudioStreamClear~~
+      - [ ] ~~SDL_AudioStreamFlush~~
+      - [ ] ~~SDL_AudioStreamGet~~
+      - [ ] ~~SDL_AudioStreamPut~~
       - [ ] ~~SDL_AudioQuit~~
       - [ ] ~~SDL_BuildAudioCVT~~
       - [ ] ~~SDL_ClearQueuedAudio~~
@@ -270,6 +275,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_CloseAudioDevice~~
       - [ ] ~~SDL_ConvertAudio~~
       - [ ] ~~SDL_DequeueAudio~~
+      - [ ] ~~SDL_FreeAudioStream~~
       - [ ] ~~SDL_FreeWAV~~
       - [ ] ~~SDL_GetAudioDeviceName~~
       - [ ] ~~SDL_GetAudioDeviceStatus~~
@@ -285,6 +291,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_LockAudioDevice~~
       - [ ] ~~SDL_MixAudio~~
       - [ ] ~~SDL_MixAudioFormat~~
+      - [ ] ~~SDL_NewAudioStream~~
       - [ ] ~~SDL_OpenAudio~~
       - [ ] ~~SDL_OpenAudioDevice~~
       - [ ] ~~SDL_PauseAudio~~
