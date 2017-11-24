@@ -138,6 +138,12 @@ SDL2
       - [ ] ~~SDL_UpdateWindowSurfaceRects~~
       - [x] SDL_VideoInit
       - [x] SDL_VideoQuit
+      - [ ] SDL_Vulkan_LoadLibrary
+      - [ ] SDL_Vulkan_GetVkGetInstanceProcAddr
+      - [ ] SDL_Vulkan_GetInstanceExtensions
+      - [ ] SDL_Vulkan_CreateSurface
+      - [ ] SDL_Vulkan_GetDrawableSize
+      - [ ] SDL_Vulkan_UnloadLibrary
   - Pixel Formats and Conversion Routines (SDL_pixels.h)
     - ~~Enumerations~~
       - [ ] ~~SDL_PixelFormatEnum~~
@@ -299,13 +305,23 @@ SDL2
       - [ ] ~~SDL_JoystickFromInstanceID~~
       - [x] SDL_JoystickGetAttached
       - [x] SDL_JoystickGetAxis
+      - [ ] SDL_JoystickGetAxisInitialState
       - [x] SDL_JoystickGetBall
       - [x] SDL_JoystickGetButton
       - [x] SDL_JoystickGetDeviceGUID
+      - [ ] SDL_JoystickGetDeviceInstanceID
+      - [ ] SDL_JoystickGetDeviceProduct
+      - [ ] SDL_JoystickGetDeviceProductVersion
+      - [ ] SDL_JoystickGetDeviceType
+      - [ ] SDL_JoystickGetDeviceVendor
       - [x] SDL_JoystickGetGUID
       - [ ] ~~SDL_JoystickGetGUIDFromString~~
       - [x] SDL_JoystickGetGUIDString
       - [x] SDL_JoystickGetHat
+      - [ ] SDL_JoystickGetProduct
+      - [ ] SDL_JoystickGetProductVersion
+      - [ ] SDL_JoystickGetType
+      - [ ] SDL_JoystickGetVendor
       - [x] SDL_JoystickInstanceID
       - [x] SDL_JoystickName
       - [x] SDL_JoystickNameForIndex
@@ -315,7 +331,9 @@ SDL2
       - [x] SDL_JoystickNumHats
       - [x] SDL_JoystickOpen
       - [x] SDL_JoystickUpdate
+      - [ ] SDL_LockJoysticks
       - [x] SDL_NumJoysticks
+      - [ ] SDL_UnlockJoysticks
   - Game Controller Support (SDL_gamecontroller.h)
     - Enumerations
       - [x] SDL_GameControllerAxis
@@ -335,12 +353,17 @@ SDL2
       - [ ] SDL_GameControllerGetButton
       - [ ] SDL_GameControllerGetButtonFromString
       - [ ] SDL_GameControllerGetJoystick
+      - [ ] SDL_GameControllerGetProduct
+      - [ ] SDL_GameControllerGetProductVersion
       - [ ] SDL_GameControllerGetStringForAxis
       - [ ] SDL_GameControllerGetStringForButton
+      - [ ] SDL_GameControllerGetVendor
       - [ ] SDL_GameControllerMapping
       - [ ] SDL_GameControllerMappingForGUID
+      - [ ] SDL_GameControllerMappingForIndex
       - [x] SDL_GameControllerName
       - [ ] SDL_GameControllerNameForIndex
+      - [ ] SDL_GameControllerNumMappings
       - [x] SDL_GameControllerOpen
       - [x] SDL_GameControllerUpdate
       - [x] SDL_IsGameController
