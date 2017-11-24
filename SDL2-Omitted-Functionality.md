@@ -8,6 +8,8 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_HINT_ANDROID_SEPARATE_MOUSE_AND_TOUCH~~
       - [ ] ~~SDL_HINT_APPLE_TV_CONTROLLER_UI_EVENTS~~
       - [ ] ~~SDL_HINT_APPLE_TV_REMOTE_ALLOW_ROTATION~~
+      - [ ] ~~SDL_HINT_AUDIO_CATEGORY~~
+      - [ ] ~~SDL_HINT_AUDIO_RESAMPLING_MODE~~
       - [ ] ~~SDL_HINT_BMP_SAVE_LEGACY_FORMAT~~
       - [ ] ~~SDL_HINT_EMSCRIPTEN_KEYBOARD_ELEMENT~~
       - [ ] ~~SDL_HINT_FRAMEBUFFER_ACCELERATION~~
@@ -19,18 +21,22 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_HINT_MAC_BACKGROUND_APP~~
       - [ ] ~~SDL_HINT_MAC_CTRL_CLICK_EMULATE_RIGHT_CLICK~~
       - [ ] ~~SDL_HINT_MOUSE_FOCUS_CLICKTHROUGH~~
+      - [ ] ~~SDL_HINT_MOUSE_NORMAL_SPEED_SCALE~~
       - [ ] ~~SDL_HINT_MOUSE_RELATIVE_MODE_WARP~~
+      - [ ] ~~SDL_HINT_MOUSE_RELATIVE_SPEED_SCALE~~
       - [ ] ~~SDL_HINT_NO_SIGNAL_HANDLERS~~
       - [ ] ~~SDL_HINT_ORIENTATIONS~~
       - [ ] ~~SDL_HINT_RENDER_DIRECT3D11_DEBUG~~
       - [ ] ~~SDL_HINT_RENDER_DIRECT3D_THREADSAFE~~
       - [ ] ~~SDL_HINT_RENDER_DRIVER~~
+      - [ ] ~~SDL_HINT_RENDER_LOGICAL_SIZE_MODE~~
       - [ ] ~~SDL_HINT_RENDER_OPENGL_SHADERS~~
       - [ ] ~~SDL_HINT_RENDER_SCALE_QUALITY~~
       - [ ] ~~SDL_HINT_RENDER_VSYNC~~
       - [ ] ~~SDL_HINT_RPI_VIDEO_LAYER~~
       - [ ] ~~SDL_HINT_THREAD_STACK_SIZE~~
       - [ ] ~~SDL_HINT_TIMER_RESOLUTION~~
+      - [ ] ~~SDL_HINT_TOUCH_MOUSE_EVENTS~~
       - [ ] ~~SDL_HINT_VIDEO_ALLOW_SCREENSAVER~~
       - [ ] ~~SDL_HINT_VIDEO_HIGHDPI_DISABLED~~
       - [ ] ~~SDL_HINT_VIDEO_MAC_FULLSCREEN_SPACES~~
@@ -43,6 +49,8 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_HINT_VIDEO_X11_XVIDMODE~~
       - [ ] ~~SDL_HINT_WINDOWS_DISABLE_THREAD_NAMING~~
       - [ ] ~~SDL_HINT_WINDOWS_ENABLE_MESSAGELOOP~~
+      - [ ] ~~SDL_HINT_WINDOWS_INTRESOURCE_ICON~~
+      - [ ] ~~SDL_HINT_WINDOWS_INTRESOURCE_ICON_SMALL~~
       - [ ] ~~SDL_HINT_WINDOWS_NO_CLOSE_ON_ALT_F4~~
       - [ ] ~~SDL_HINT_WINDOW_FRAME_USABLE_WHILE_CURSOR_HIDDEN~~
       - [ ] ~~SDL_HINT_WINRT_HANDLE_BACK_BUTTON~~
@@ -106,6 +114,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_RendererInfo~~
       - [ ] ~~SDL_Texture~~
     - ~~Functions~~
+      - [ ] ~~SDL_ComposeCustomBlendMode~~
       - [ ] ~~SDL_CreateRenderer~~
       - [ ] ~~SDL_CreateSoftwareRenderer~~
       - [ ] ~~SDL_CreateTexture~~
@@ -168,6 +177,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
     - ~~Functions~~
       - [ ] ~~SDL_BlitScaled~~
       - [ ] ~~SDL_BlitSurface~~
+      - [ ] ~~SDL_DuplicateSurface~~
       - [ ] ~~SDL_ConvertPixels~~
       - [ ] ~~SDL_ConvertSurface~~
       - [ ] ~~SDL_ConvertSurfaceFormat~~
@@ -358,6 +368,8 @@ The following modules are fully omitted, due to either not fitting to the scope 
     - ~~Functions~~
       - [ ] ~~SDL_AllocRW~~
       - [ ] ~~SDL_FreeRW~~
+      - [ ] ~~SDL_LoadFile~~
+      - [ ] ~~SDL_LoadFile_RW~~
       - [ ] ~~SDL_RWFromConstMem~~
       - [ ] ~~SDL_RWFromFP~~
       - [ ] ~~SDL_RWFromFile~~
@@ -404,6 +416,7 @@ The following modules are fully omitted, due to either not fitting to the scope 
       - [ ] ~~SDL_HasAVX2~~
       - [ ] ~~SDL_HasAltiVec~~
       - [ ] ~~SDL_HasMMX~~
+      - [ ] ~~SDL_HasNEON~~
       - [ ] ~~SDL_HasRDTSC~~
       - [ ] ~~SDL_HasSSE~~
       - [ ] ~~SDL_HasSSE2~~
