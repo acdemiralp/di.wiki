@@ -138,11 +138,11 @@ SDL2
       - [ ] ~~SDL_UpdateWindowSurfaceRects~~
       - [x] SDL_VideoInit
       - [x] SDL_VideoQuit
-      - [ ] ~~SDL_Vulkan_LoadLibrary~~
-      - [ ] ~~SDL_Vulkan_GetVkGetInstanceProcAddr~~
-      - [ ] ~~SDL_Vulkan_GetInstanceExtensions~~
       - [x] SDL_Vulkan_CreateSurface
       - [x] SDL_Vulkan_GetDrawableSize
+      - [ ] ~~SDL_Vulkan_GetInstanceExtensions~~
+      - [ ] ~~SDL_Vulkan_GetVkGetInstanceProcAddr~~
+      - [ ] ~~SDL_Vulkan_LoadLibrary~~
       - [ ] ~~SDL_Vulkan_UnloadLibrary~~
   - Pixel Formats and Conversion Routines (SDL_pixels.h)
     - ~~Enumerations~~
