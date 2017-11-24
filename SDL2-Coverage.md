@@ -26,7 +26,11 @@ SDL2
       - [x] SDL_VERSION
       - [ ] ~~SDL_VERSIONNUM~~
       - [ ] ~~SDL_VERSION_ATLEAST~~
-
+  - ~~Memory Allocation~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetMemoryFunctions~~
+      - [ ] ~~SDL_GetNumAllocations~~
+      - [ ] ~~SDL_SetMemoryFunctions~~
 - Video
   - Display and Window Management (SDL_video.h)
     - Enumerations
@@ -314,16 +318,16 @@ SDL2
       - [x] SDL_NumJoysticks
   - Game Controller Support (SDL_gamecontroller.h)
     - Enumerations
-      - [ ] SDL_GameControllerAxis
-      - [ ] SDL_GameControllerButton
+      - [x] SDL_GameControllerAxis
+      - [x] SDL_GameControllerButton
     - Functions
       - [ ] SDL_GameControllerAddMapping
-      - [ ] SDL_GameControllerAddMappingsFromFile
-      - [ ] SDL_GameControllerAddMappingsFromRW
+      - [ ] ~~SDL_GameControllerAddMappingsFromFile~~
+      - [ ] ~~SDL_GameControllerAddMappingsFromRW~~
       - [x] SDL_GameControllerClose
-      - [ ] SDL_GameControllerEventState
-      - [ ] SDL_GameControllerFromInstanceID
-      - [ ] SDL_GameControllerGetAttached
+      - [ ] ~~SDL_GameControllerEventState~~
+      - [ ] ~~SDL_GameControllerFromInstanceID~~
+      - [x] SDL_GameControllerGetAttached
       - [ ] SDL_GameControllerGetAxis
       - [ ] SDL_GameControllerGetAxisFromString
       - [ ] SDL_GameControllerGetBindForAxis
@@ -338,8 +342,8 @@ SDL2
       - [x] SDL_GameControllerName
       - [ ] SDL_GameControllerNameForIndex
       - [x] SDL_GameControllerOpen
-      - [ ] SDL_GameControllerUpdate
-      - [ ] SDL_IsGameController
+      - [x] SDL_GameControllerUpdate
+      - [x] SDL_IsGameController
 
 - Additional Functionality
   - Standard-library Functionality (SDL_stdinc.h)
