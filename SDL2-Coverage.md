@@ -38,7 +38,7 @@ SDL2
       - [x] SDL_GLattr
       - [x] SDL_GLcontextFlag
       - [x] SDL_GLprofile
-      - [ ] SDL_HitTestResult
+      - [x] SDL_HitTestResult
       - [x] SDL_MessageBoxButtonFlags
       - [x] SDL_MessageBoxColorType
       - [x] SDL_MessageBoxFlags
@@ -120,7 +120,7 @@ SDL2
       - [x] SDL_SetWindowFullscreen
       - [x] SDL_SetWindowGammaRamp
       - [x] SDL_SetWindowGrab
-      - [ ] SDL_SetWindowHitTest
+      - [x] SDL_SetWindowHitTest
       - [x] SDL_SetWindowIcon
       - [x] SDL_SetWindowInputFocus
       - [x] SDL_SetWindowMaximumSize
@@ -204,7 +204,7 @@ SDL2
       - [ ] SDL_ControllerButtonEvent
       - [ ] SDL_ControllerDeviceEvent
       - [ ] SDL_DollarGestureEvent
-      - [ ] SDL_DropEvent
+      - [x] SDL_DropEvent
       - [x] SDL_Event
       - [ ] SDL_Finger
       - [x] SDL_JoyAxisEvent
