@@ -168,7 +168,7 @@ SDL2
       - [ ] ~~SDL_SetPixelFormatPalette~~
   - Rectangle Functions (SDL_rect.h)
     - Enumerations
-      - [ ] ~~SDL_Point~~
+      - [x] SDL_Point
       - [x] SDL_Rect
     - ~~Functions~~
       - [ ] ~~SDL_EnclosePoints~~
@@ -200,9 +200,9 @@ SDL2
       - [x] SDL_WindowEventID
     - Structures
       - [ ] ~~SDL_AudioDeviceEvent~~
-      - [ ] SDL_ControllerAxisEvent
-      - [ ] SDL_ControllerButtonEvent
-      - [ ] SDL_ControllerDeviceEvent
+      - [x] SDL_ControllerAxisEvent
+      - [x] SDL_ControllerButtonEvent
+      - [x] SDL_ControllerDeviceEvent
       - [x] SDL_DollarGestureEvent
       - [x] SDL_DropEvent
       - [x] SDL_Event
