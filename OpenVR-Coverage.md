@@ -1,6 +1,6 @@
 - Initialization and Cleanup
-  - [ ] VR_Init
-  - [ ] VR_Shutdown
+  - [x] VR_Init
+  - [x] VR_Shutdown
 
 - IVRSystem
   - Display
