@@ -1,6 +1,12 @@
 - Initialization and Cleanup
   - [x] VR_Init
   - [x] VR_Shutdown
+  - [ ] VR_IsHmdPresent
+  - [ ] VR_IsRuntimeInstalled
+  - [ ] VR_RuntimePath
+  - [ ] VR_GetVRInitErrorAsSymbol
+  - [x] VR_GetGenericInterface
+  - [ ] ~~VR_IsInterfaceVersionValid~~
 
 - IVRSystem
   - Display
