@@ -203,10 +203,10 @@ SDL2
       - [ ] SDL_ControllerAxisEvent
       - [ ] SDL_ControllerButtonEvent
       - [ ] SDL_ControllerDeviceEvent
-      - [ ] SDL_DollarGestureEvent
+      - [x] SDL_DollarGestureEvent
       - [x] SDL_DropEvent
       - [x] SDL_Event
-      - [ ] SDL_Finger
+      - [x] SDL_Finger
       - [x] SDL_JoyAxisEvent
       - [x] SDL_JoyBallEvent
       - [x] SDL_JoyButtonEvent
@@ -216,12 +216,12 @@ SDL2
       - [x] SDL_MouseButtonEvent
       - [x] SDL_MouseMotionEvent
       - [x] SDL_MouseWheelEvent
-      - [ ] SDL_MultiGestureEvent
+      - [x] SDL_MultiGestureEvent
       - [x] SDL_QuitEvent
       - [ ] ~~SDL_SysWMEvent~~
       - [x] SDL_TextEditingEvent
       - [x] SDL_TextInputEvent
-      - [ ] SDL_TouchFingerEvent
+      - [x] SDL_TouchFingerEvent
       - [ ] ~~SDL_UserEvent~~
       - [x] SDL_WindowEvent
     - Functions
@@ -233,22 +233,22 @@ SDL2
       - [x] SDL_FlushEvents
       - [ ] ~~SDL_GetEventFilter~~
       - [ ] ~~SDL_GetEventState~~
-      - [ ] SDL_GetNumTouchDevices
-      - [ ] SDL_GetNumTouchFingers
-      - [ ] SDL_GetTouchDevice
-      - [ ] SDL_GetTouchFinger
+      - [x] SDL_GetNumTouchDevices
+      - [x] SDL_GetNumTouchFingers
+      - [x] SDL_GetTouchDevice
+      - [x] SDL_GetTouchFinger
       - [ ] ~~SDL_HasEvent~~
       - [x] SDL_HasEvents
-      - [ ] SDL_LoadDollarTemplates
+      - [x] SDL_LoadDollarTemplates
       - [x] SDL_PeepEvents
       - [ ] ~~SDL_PollEvent~~
       - [x] SDL_PumpEvents
       - [ ] ~~SDL_PushEvent~~
       - [x] SDL_QuitRequested
-      - [ ] SDL_RecordGesture
+      - [x] SDL_RecordGesture
       - [ ] ~~SDL_RegisterEvents~~
-      - [ ] SDL_SaveAllDollarTemplates
-      - [ ] SDL_SaveDollarTemplate
+      - [x] SDL_SaveAllDollarTemplates
+      - [x] SDL_SaveDollarTemplate
       - [ ] ~~SDL_SetEventFilter~~
       - [ ] ~~SDL_WaitEvent~~
       - [ ] ~~SDL_WaitEventTimeout~~
@@ -342,7 +342,7 @@ SDL2
     - Functions
       - [ ] SDL_GameControllerAddMapping
       - [ ] ~~SDL_GameControllerAddMappingsFromFile~~
-      - [ ] ~~SDL_GameControllerAddMappingsFromRW~~
+      - [ ] SDL_GameControllerAddMappingsFromRW
       - [x] SDL_GameControllerClose
       - [ ] ~~SDL_GameControllerEventState~~
       - [ ] ~~SDL_GameControllerFromInstanceID~~
@@ -360,14 +360,52 @@ SDL2
       - [ ] SDL_GameControllerGetStringForButton
       - [x] SDL_GameControllerGetVendor
       - [ ] SDL_GameControllerMapping
-      - [ ] SDL_GameControllerMappingForGUID
+      - [ ] ~~SDL_GameControllerMappingForGUID~~
       - [ ] SDL_GameControllerMappingForIndex
       - [x] SDL_GameControllerName
       - [ ] SDL_GameControllerNameForIndex
-      - [ ] SDL_GameControllerNumMappings
+      - [ ] ~~SDL_GameControllerNumMappings~~
       - [x] SDL_GameControllerOpen
       - [x] SDL_GameControllerUpdate
       - [x] SDL_IsGameController
+
+- ~~File Abstraction~~
+  - ~~Filesystem Paths (SDL_filesystem.h)~~
+    - ~~Functions~~
+      - [ ] ~~SDL_GetBasePath~~
+      - [ ] ~~SDL_GetPrefPath~~
+  - ~~File I/O Abstraction (SDL_rwops.h)~~
+    - ~~Structures~~
+      - [x] SDL_RWops
+    - ~~Functions~~
+      - [ ] ~~SDL_AllocRW~~
+      - [x] ~~SDL_FreeRW~~
+      - [ ] ~~SDL_LoadFile~~
+      - [ ] ~~SDL_LoadFile_RW~~
+      - [ ] ~~SDL_RWFromConstMem~~
+      - [ ] ~~SDL_RWFromFP~~
+      - [x] SDL_RWFromFile
+      - [ ] ~~SDL_RWFromMem~~
+      - [ ] ~~SDL_RWclose~~
+      - [ ] ~~SDL_RWread~~
+      - [ ] ~~SDL_RWseek~~
+      - [ ] ~~SDL_RWsize~~
+      - [ ] ~~SDL_RWtell~~
+      - [ ] ~~SDL_RWwrite~~
+      - [ ] ~~SDL_ReadBE16~~
+      - [ ] ~~SDL_ReadBE32~~
+      - [ ] ~~SDL_ReadBE64~~
+      - [ ] ~~SDL_ReadLE16~~
+      - [ ] ~~SDL_ReadLE32~~
+      - [ ] ~~SDL_ReadLE64~~
+      - [ ] ~~SDL_ReadU8~~
+      - [ ] ~~SDL_WriteBE16~~
+      - [ ] ~~SDL_WriteBE32~~
+      - [ ] ~~SDL_WriteBE64~~
+      - [ ] ~~SDL_WriteLE16~~
+      - [ ] ~~SDL_WriteLE32~~
+      - [ ] ~~SDL_WriteLE64~~
+      - [ ] ~~SDL_WriteU8~~
 
 - Additional Functionality
   - Standard-library Functionality (SDL_stdinc.h)
