@@ -340,18 +340,18 @@ SDL2
       - [x] SDL_GameControllerAxis
       - [x] SDL_GameControllerButton
     - Functions
-      - [ ] SDL_GameControllerAddMapping
+      - [x] SDL_GameControllerAddMapping
       - [ ] ~~SDL_GameControllerAddMappingsFromFile~~
-      - [ ] SDL_GameControllerAddMappingsFromRW
+      - [x] SDL_GameControllerAddMappingsFromRW
       - [x] SDL_GameControllerClose
       - [ ] ~~SDL_GameControllerEventState~~
       - [ ] ~~SDL_GameControllerFromInstanceID~~
       - [x] SDL_GameControllerGetAttached
-      - [ ] SDL_GameControllerGetAxis
+      - [x] SDL_GameControllerGetAxis
       - [ ] ~~SDL_GameControllerGetAxisFromString~~
       - [ ] ~~SDL_GameControllerGetBindForAxis~~
       - [ ] ~~SDL_GameControllerGetBindForButton~~
-      - [ ] SDL_GameControllerGetButton
+      - [x] SDL_GameControllerGetButton
       - [ ] ~~SDL_GameControllerGetButtonFromString~~
       - [x] SDL_GameControllerGetJoystick
       - [x] SDL_GameControllerGetProduct
@@ -359,12 +359,12 @@ SDL2
       - [ ] ~~SDL_GameControllerGetStringForAxis~~
       - [ ] ~~SDL_GameControllerGetStringForButton~~
       - [x] SDL_GameControllerGetVendor
-      - [ ] SDL_GameControllerMapping
-      - [ ] SDL_GameControllerMappingForGUID
-      - [ ] SDL_GameControllerMappingForIndex
+      - [x] SDL_GameControllerMapping
+      - [ ] ~~SDL_GameControllerMappingForGUID~~
+      - [ ] ~~SDL_GameControllerMappingForIndex~~
       - [x] SDL_GameControllerName
       - [ ] ~~SDL_GameControllerNameForIndex~~
-      - [ ] SDL_GameControllerNumMappings
+      - [ ] ~~SDL_GameControllerNumMappings~~
       - [x] SDL_GameControllerOpen
       - [x] SDL_GameControllerUpdate
       - [x] SDL_IsGameController
