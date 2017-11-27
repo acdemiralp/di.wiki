@@ -11,8 +11,8 @@
 - IVRSystem
   - Display
     - [x] GetRecommendedRenderTargetSize
-    - [ ] GetProjectionMatrix
-    - [ ] GetProjectionRaw
+    - [x] GetProjectionMatrix
+    - [x] GetProjectionRaw
     - [ ] ComputeDistortion
     - [ ] GetEyeToHeadTransform
     - [ ] GetTimeSinceLastVsync
