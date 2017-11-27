@@ -1,16 +1,16 @@
 - Initialization and Cleanup
   - [x] VR_Init
   - [x] VR_Shutdown
-  - [ ] VR_IsHmdPresent
-  - [ ] VR_IsRuntimeInstalled
-  - [ ] VR_RuntimePath
-  - [ ] VR_GetVRInitErrorAsSymbol
+  - [x] VR_IsHmdPresent
+  - [x] VR_IsRuntimeInstalled
+  - [x] VR_RuntimePath
+  - [x] VR_GetVRInitErrorAsSymbol
   - [x] VR_GetGenericInterface
   - [ ] ~~VR_IsInterfaceVersionValid~~
 
 - IVRSystem
   - Display
-    - [ ] GetRecommendedRenderTargetSize
+    - [x] GetRecommendedRenderTargetSize
     - [ ] GetProjectionMatrix
     - [ ] GetProjectionRaw
     - [ ] ComputeDistortion
