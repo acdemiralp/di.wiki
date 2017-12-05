@@ -32,8 +32,8 @@
     - [x] ComputeDistortion
     - [x] GetEyeToHeadTransform
     - [x] GetTimeSinceLastVsync
-    - [x] GetDXGIOutputInfo
     - [x] GetD3D9AdapterIndex
+    - [x] GetDXGIOutputInfo
     - [ ] GetOutputDevice
   - Display Mode
     - [ ] IsDisplayOnDesktop
