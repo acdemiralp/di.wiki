@@ -36,8 +36,8 @@
     - [x] GetDXGIOutputInfo
     - [ ] GetOutputDevice
   - Display Mode
-    - [ ] IsDisplayOnDesktop
-    - [ ] SetDisplayVisibility
+    - [x] IsDisplayOnDesktop
+    - [x] SetDisplayVisibility
   - Tracking
     - [ ] GetDeviceToAbsoluteTrackingPose
     - [ ] ResetSeatedZeroPose
