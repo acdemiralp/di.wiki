@@ -5,19 +5,26 @@
   - [x] VR_IsRuntimeInstalled
   - [x] VR_RuntimePath
   - [x] VR_GetVRInitErrorAsSymbol
+  - [ ] VR_GetVRInitErrorAsEnglishDescription
   - [x] VR_GetGenericInterface
   - [ ] ~~VR_IsInterfaceVersionValid~~
+  - [ ] VR_GetInitToken
+  - [ ] VRToken
 
 - IVRSystem
   - Display
     - [x] GetRecommendedRenderTargetSize
     - [x] GetProjectionMatrix
     - [x] GetProjectionRaw
-    - [ ] ComputeDistortion
-    - [ ] GetEyeToHeadTransform
-    - [ ] GetTimeSinceLastVsync
-    - [ ] GetDXGIOutputInfo
-    - [ ] GetD3D9AdapterIndex
+    - [x] ComputeDistortion
+    - [x] GetEyeToHeadTransform
+    - [x] GetTimeSinceLastVsync
+    - [x] GetDXGIOutputInfo
+    - [x] GetD3D9AdapterIndex
+    - [ ] GetOutputDevice
+  - Display Mode
+    - [ ] IsDisplayOnDesktop
+    - [ ] SetDisplayVisibility
   - Tracking
     - [ ] GetDeviceToAbsoluteTrackingPose
     - [ ] ResetSeatedZeroPose
