@@ -5,11 +5,24 @@
   - [x] VR_IsRuntimeInstalled
   - [x] VR_RuntimePath
   - [x] VR_GetVRInitErrorAsSymbol
-  - [ ] VR_GetVRInitErrorAsEnglishDescription
-  - [x] VR_GetGenericInterface
+  - [x] VR_GetVRInitErrorAsEnglishDescription
+  - [ ] ~~VR_GetGenericInterface~~
   - [ ] ~~VR_IsInterfaceVersionValid~~
-  - [ ] VR_GetInitToken
-  - [ ] VRToken
+  - [ ] ~~VR_GetInitToken~~
+  - [ ] ~~VRToken~~
+  - [x] VRSystem
+  - [x] VRChaperone
+  - [x] VRChaperoneSetup
+  - [x] VRCompositor
+  - [x] VROverlay
+  - [x] VRScreenshots
+  - [x] VRRenderModels
+  - [x] VRApplications
+  - [x] VRSettings
+  - [x] VRResources
+  - [x] VRExtendedDisplay
+  - [x] VRTrackedCamera
+  - [x] VRDriverManager
 
 - IVRSystem
   - Display
