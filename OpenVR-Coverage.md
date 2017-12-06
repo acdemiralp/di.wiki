@@ -10,6 +10,7 @@
   - [ ] ~~VR_IsInterfaceVersionValid~~
   - [ ] ~~VR_GetInitToken~~
   - [ ] ~~VRToken~~
+  - [ ] ~~OpenVRInternal_ModuleContext~~
   - [x] VRSystem
   - [x] VRChaperone
   - [x] VRChaperoneSetup
@@ -23,6 +24,8 @@
   - [x] VRExtendedDisplay
   - [x] VRTrackedCamera
   - [x] VRDriverManager
+  - [ ] ~~VR_InitInternal2~~
+  - [ ] ~~VR_ShutdownInternal~~
 
 - IVRSystem
   - Display
@@ -34,7 +37,7 @@
     - [x] GetTimeSinceLastVsync
     - [x] GetD3D9AdapterIndex
     - [x] GetDXGIOutputInfo
-    - [ ] GetOutputDevice
+    - [x] GetOutputDevice
   - Display Mode
     - [x] IsDisplayOnDesktop
     - [x] SetDisplayVisibility
