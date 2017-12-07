@@ -77,9 +77,9 @@
     - [x] ReleaseInputFocus
     - [ ] ~~IsInputFocusCapturedByAnotherProcess~~
   - Debug
-    - [ ] DriverDebugRequest
+    - [x] DriverDebugRequest
   - Firmware
-    - [ ] PerformFirmwareUpdate
+    - [x] PerformFirmwareUpdate
   - Application Life Cycle
     - [x] AcknowledgeQuit_Exiting
     - [x] AcknowledgeQuit_UserPrompt
