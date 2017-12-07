@@ -45,6 +45,12 @@
     - [ ] GetDeviceToAbsoluteTrackingPose
     - [ ] ResetSeatedZeroPose
     - [ ] GetSeatedZeroPoseToStandingAbsoluteTrackingPose
+    - [ ] GetRawZeroPoseToStandingAbsoluteTrackingPose
+    - [ ] GetSortedTrackedDeviceIndicesOfClass
+    - [ ] GetTrackedDeviceActivityLevel
+    - [ ] ApplyTransform
+    - [ ] GetTrackedDeviceIndexForControllerRole
+    - [ ] GetControllerRoleForTrackedDeviceIndex
   - Property
     - [ ] GetTrackedDeviceClass
     - [ ] IsTrackedDeviceConnected
@@ -62,16 +68,21 @@
   - Rendering
     - [ ] GetHiddenAreaMesh
   - Controller
-    - [ ] TriggerHapticPulse
     - [ ] GetControllerState
     - [ ] GetControllerStateWithPose
+    - [ ] TriggerHapticPulse
     - [ ] GetButtonIdNameFromEnum
     - [ ] GetControllerAxisTypeNameFromEnum
-    - [ ] HandleControllerOverlayInteractionAsMouse
     - [ ] CaptureInputFocus
     - [ ] ReleaseInputFocus
     - [ ] IsInputFocusCapturedByAnotherProcess
-
+  - Debug
+    - [ ] DriverDebugRequest
+  - Firmware
+    - [ ] PerformFirmwareUpdate
+  - Application Life Cycle
+    - [ ] AcknowledgeQuit_Exiting
+    - [ ] AcknowledgeQuit_UserPrompt
 - IVRChaperone
   - [ ] GetCalibrationState
   - [ ] GetPlayAreaSize
