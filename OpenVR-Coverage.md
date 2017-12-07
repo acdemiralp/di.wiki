@@ -43,17 +43,17 @@
     - [x] SetDisplayVisibility
   - Tracking
     - [ ] GetDeviceToAbsoluteTrackingPose
-    - [ ] ResetSeatedZeroPose
-    - [ ] GetSeatedZeroPoseToStandingAbsoluteTrackingPose
-    - [ ] GetRawZeroPoseToStandingAbsoluteTrackingPose
+    - [x] ResetSeatedZeroPose
+    - [x] GetSeatedZeroPoseToStandingAbsoluteTrackingPose
+    - [x] GetRawZeroPoseToStandingAbsoluteTrackingPose
     - [ ] GetSortedTrackedDeviceIndicesOfClass
-    - [ ] GetTrackedDeviceActivityLevel
+    - [x] GetTrackedDeviceActivityLevel
     - [ ] ApplyTransform
-    - [ ] GetTrackedDeviceIndexForControllerRole
-    - [ ] GetControllerRoleForTrackedDeviceIndex
+    - [ ] ~~GetTrackedDeviceIndexForControllerRole~~
+    - [x] GetControllerRoleForTrackedDeviceIndex
   - Property
-    - [ ] GetTrackedDeviceClass
-    - [ ] IsTrackedDeviceConnected
+    - [ ] ~~GetTrackedDeviceClass~~
+    - [x] IsTrackedDeviceConnected
     - [ ] GetBoolTrackedDeviceProperty
     - [ ] GetFloatTrackedDeviceProperty
     - [ ] GetInt32TrackedDeviceProperty
@@ -66,23 +66,24 @@
     - [ ] PollNextEventWithPose
     - [ ] GetEventTypeNameFromEnum 
   - Rendering
-    - [ ] GetHiddenAreaMesh
+    - [x] GetHiddenAreaMesh
   - Controller
     - [ ] GetControllerState
     - [ ] GetControllerStateWithPose
     - [ ] TriggerHapticPulse
     - [ ] GetButtonIdNameFromEnum
     - [ ] GetControllerAxisTypeNameFromEnum
-    - [ ] CaptureInputFocus
-    - [ ] ReleaseInputFocus
-    - [ ] IsInputFocusCapturedByAnotherProcess
+    - [x] CaptureInputFocus
+    - [x] ReleaseInputFocus
+    - [ ] ~~IsInputFocusCapturedByAnotherProcess~~
   - Debug
     - [ ] DriverDebugRequest
   - Firmware
     - [ ] PerformFirmwareUpdate
   - Application Life Cycle
-    - [ ] AcknowledgeQuit_Exiting
-    - [ ] AcknowledgeQuit_UserPrompt
+    - [x] AcknowledgeQuit_Exiting
+    - [x] AcknowledgeQuit_UserPrompt
+
 - IVRChaperone
   - [ ] GetCalibrationState
   - [ ] GetPlayAreaSize
