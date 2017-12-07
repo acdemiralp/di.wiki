@@ -88,6 +88,33 @@
   - [ ] GetCalibrationState
   - [ ] GetPlayAreaSize
   - [ ] GetPlayAreaRect
+  - [ ] ReloadInfo
+  - [ ] SetSceneColor
+  - [ ] GetBoundsColor
+  - [ ] AreBoundsVisible
+  - [ ] ForceBoundsVisible
+
+- IVRChaperoneSetup
+  - [ ] CommitWorkingCopy
+  - [ ] RevertWorkingCopy
+  - [ ] GetWorkingPlayAreaSize
+  - [ ] GetWorkingPlayAreaRect
+  - [ ] GetWorkingCollisionBoundsInfo
+  - [ ] GetLiveCollisionBoundsInfo
+  - [ ] GetWorkingSeatedZeroPoseToRawTrackingPose
+  - [ ] GetWorkingStandingZeroPoseToRawTrackingPose
+  - [ ] SetWorkingPlayAreaSize
+  - [ ] SetWorkingCollisionBoundsInfo
+  - [ ] SetWorkingSeatedZeroPoseToRawTrackingPose
+  - [ ] SetWorkingStandingZeroPoseToRawTrackingPose
+  - [ ] ReloadFromDisk
+  - [ ] GetLiveSeatedZeroPoseToRawTrackingPose
+  - [ ] SetWorkingCollisionBoundsTagsInfo
+  - [ ] GetLiveCollisionBoundsTagsInfo
+  - [ ] SetWorkingPhysicalBoundsInfo
+  - [ ] GetLivePhysicalBoundsInfo
+  - [ ] ExportLiveToBuffer
+  - [ ] ImportFromBufferToWorking
 
 - IVRCompositor
   - Initialization
