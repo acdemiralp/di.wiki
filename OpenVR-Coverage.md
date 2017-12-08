@@ -68,8 +68,8 @@
   - Rendering
     - [x] GetHiddenAreaMesh
   - Controller
-    - [ ] GetControllerState
-    - [ ] GetControllerStateWithPose
+    - [ ] ~~GetControllerState~~
+    - [x] GetControllerStateWithPose
     - [ ] TriggerHapticPulse
     - [ ] GetButtonIdNameFromEnum
     - [ ] GetControllerAxisTypeNameFromEnum
