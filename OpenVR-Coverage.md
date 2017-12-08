@@ -48,7 +48,7 @@
     - [x] GetRawZeroPoseToStandingAbsoluteTrackingPose
     - [ ] GetSortedTrackedDeviceIndicesOfClass
     - [x] GetTrackedDeviceActivityLevel
-    - [ ] ApplyTransform
+    - [ ] ~~ApplyTransform~~
     - [ ] ~~GetTrackedDeviceIndexForControllerRole~~
     - [x] GetControllerRoleForTrackedDeviceIndex
   - Property
@@ -64,15 +64,15 @@
   - Event
     - [ ] PollNextEvent
     - [ ] PollNextEventWithPose
-    - [ ] GetEventTypeNameFromEnum 
+    - [ ] ~~GetEventTypeNameFromEnum~~ 
   - Rendering
     - [x] GetHiddenAreaMesh
   - Controller
     - [ ] ~~GetControllerState~~
     - [x] GetControllerStateWithPose
-    - [ ] TriggerHapticPulse
-    - [ ] GetButtonIdNameFromEnum
-    - [ ] GetControllerAxisTypeNameFromEnum
+    - [x] TriggerHapticPulse
+    - [ ] ~~GetButtonIdNameFromEnum~~
+    - [ ] ~~GetControllerAxisTypeNameFromEnum~~
     - [x] CaptureInputFocus
     - [x] ReleaseInputFocus
     - [ ] ~~IsInputFocusCapturedByAnotherProcess~~
