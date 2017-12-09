@@ -46,7 +46,7 @@
     - [x] ResetSeatedZeroPose
     - [x] GetSeatedZeroPoseToStandingAbsoluteTrackingPose
     - [x] GetRawZeroPoseToStandingAbsoluteTrackingPose
-    - [ ] GetSortedTrackedDeviceIndicesOfClass
+    - [x] GetSortedTrackedDeviceIndicesOfClass
     - [x] GetTrackedDeviceActivityLevel
     - [ ] ~~ApplyTransform~~
     - [ ] ~~GetTrackedDeviceIndexForControllerRole~~
