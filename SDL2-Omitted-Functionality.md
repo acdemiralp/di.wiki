@@ -368,13 +368,6 @@ The following modules are fully omitted, due to either not fitting to the scope 
     - ~~Functions~~
       - [ ] ~~SDL_MostSignificantBitIndex32~~
 
-- ~~Power Management~~
-  - ~~Power Management Status (SDL_power.h)~~
-    - ~~Enumerations~~
-      - [ ] ~~SDL_PowerState~~
-    - ~~Functions~~
-      - [ ] ~~SDL_GetPowerInfo~~
-
 - Additional Functionality
   - ~~Platform-specific Functionality (SDL_system.h)~~
     - ~~Enumerations~~
