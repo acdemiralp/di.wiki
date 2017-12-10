@@ -392,8 +392,8 @@ SDL2
       - [x] SDL_HapticNumEffects
       - [x] SDL_HapticNumEffectsPlaying
       - [x] SDL_HapticOpen
-      - [ ] SDL_HapticOpenFromJoystick
-      - [ ] SDL_HapticOpenFromMouse
+      - [x] SDL_HapticOpenFromJoystick
+      - [x] SDL_HapticOpenFromMouse
       - [x] SDL_HapticOpened
       - [x] SDL_HapticPause
       - [ ] SDL_HapticQuery
@@ -408,8 +408,8 @@ SDL2
       - [ ] SDL_HapticStopEffect
       - [x] SDL_HapticUnpause
       - [ ] SDL_HapticUpdateEffect
-      - [ ] SDL_JoystickIsHaptic
-      - [ ] SDL_MouseIsHaptic
+      - [x] SDL_JoystickIsHaptic
+      - [x] SDL_MouseIsHaptic
       - [x] SDL_NumHaptics
 
 - ~~File Abstraction~~
