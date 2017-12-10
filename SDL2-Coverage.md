@@ -369,6 +369,49 @@ SDL2
       - [x] SDL_GameControllerUpdate
       - [x] SDL_IsGameController
 
+- Force Feedback
+  - Force Feedback Support (SDL_haptic.h)
+    - Structures
+      - [ ] SDL_HapticCondition
+      - [ ] SDL_HapticConstant
+      - [ ] SDL_HapticCustom
+      - [ ] SDL_HapticDirection
+      - [ ] SDL_HapticEffect
+      - [ ] SDL_HapticLeftRight
+      - [ ] SDL_HapticPeriodic
+      - [ ] SDL_HapticRamp
+    - Functions
+      - [x] SDL_HapticClose
+      - [ ] SDL_HapticDestroyEffect
+      - [ ] SDL_HapticEffectSupported
+      - [ ] SDL_HapticGetEffectStatus
+      - [x] SDL_HapticIndex
+      - [x] SDL_HapticName
+      - [ ] SDL_HapticNewEffect
+      - [x] SDL_HapticNumAxes
+      - [x] SDL_HapticNumEffects
+      - [x] SDL_HapticNumEffectsPlaying
+      - [x] SDL_HapticOpen
+      - [ ] SDL_HapticOpenFromJoystick
+      - [ ] SDL_HapticOpenFromMouse
+      - [x] SDL_HapticOpened
+      - [x] SDL_HapticPause
+      - [ ] SDL_HapticQuery
+      - [x] SDL_HapticRumbleInit
+      - [x] SDL_HapticRumblePlay
+      - [x] SDL_HapticRumbleStop
+      - [x] SDL_HapticRumbleSupported
+      - [ ] SDL_HapticRunEffect
+      - [x] SDL_HapticSetAutocenter
+      - [x] SDL_HapticSetGain
+      - [x] SDL_HapticStopAll
+      - [ ] SDL_HapticStopEffect
+      - [x] SDL_HapticUnpause
+      - [ ] SDL_HapticUpdateEffect
+      - [ ] SDL_JoystickIsHaptic
+      - [ ] SDL_MouseIsHaptic
+      - [x] SDL_NumHaptics
+
 - ~~File Abstraction~~
   - ~~Filesystem Paths (SDL_filesystem.h)~~
     - ~~Functions~~
@@ -406,6 +449,13 @@ SDL2
       - [ ] ~~SDL_WriteLE32~~
       - [ ] ~~SDL_WriteLE64~~
       - [ ] ~~SDL_WriteU8~~
+
+- Power Management
+  - Power Management Status (SDL_power.h)
+    - Enumerations
+      - [x] SDL_PowerState
+    - Functions
+      - [x] SDL_GetPowerInfo
 
 - Additional Functionality
   - Standard-library Functionality (SDL_stdinc.h)
