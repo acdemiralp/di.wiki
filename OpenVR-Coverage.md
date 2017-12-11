@@ -54,12 +54,12 @@
   - Property
     - [ ] ~~GetTrackedDeviceClass~~
     - [x] IsTrackedDeviceConnected
-    - [x] GetBoolTrackedDeviceProperty
-    - [x] GetFloatTrackedDeviceProperty
-    - [x] GetInt32TrackedDeviceProperty
-    - [x] GetUint64TrackedDeviceProperty
-    - [x] GetMatrix34TrackedDeviceProperty
-    - [x] GetStringTrackedDeviceProperty
+    - [ ] GetBoolTrackedDeviceProperty
+    - [ ] GetFloatTrackedDeviceProperty
+    - [ ] GetInt32TrackedDeviceProperty
+    - [ ] GetUint64TrackedDeviceProperty
+    - [ ] GetMatrix34TrackedDeviceProperty
+    - [ ] GetStringTrackedDeviceProperty
     - [ ] ~~GetPropErrorNameFromEnum~~
   - Event
     - [ ] PollNextEvent
