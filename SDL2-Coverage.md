@@ -375,16 +375,16 @@ SDL2
       - [ ] SDL_HapticCondition
       - [ ] SDL_HapticConstant
       - [ ] SDL_HapticCustom
-      - [ ] SDL_HapticDirection
+      - [x] SDL_HapticDirection
       - [ ] SDL_HapticEffect
       - [ ] SDL_HapticLeftRight
       - [ ] SDL_HapticPeriodic
       - [ ] SDL_HapticRamp
     - Functions
       - [x] SDL_HapticClose
-      - [ ] SDL_HapticDestroyEffect
+      - [x] SDL_HapticDestroyEffect
       - [ ] SDL_HapticEffectSupported
-      - [ ] SDL_HapticGetEffectStatus
+      - [x] SDL_HapticGetEffectStatus
       - [x] SDL_HapticIndex
       - [x] SDL_HapticName
       - [ ] SDL_HapticNewEffect
@@ -396,18 +396,18 @@ SDL2
       - [x] SDL_HapticOpenFromMouse
       - [x] SDL_HapticOpened
       - [x] SDL_HapticPause
-      - [ ] SDL_HapticQuery
+      - [x] SDL_HapticQuery
       - [x] SDL_HapticRumbleInit
       - [x] SDL_HapticRumblePlay
       - [x] SDL_HapticRumbleStop
       - [x] SDL_HapticRumbleSupported
-      - [ ] SDL_HapticRunEffect
+      - [x] SDL_HapticRunEffect
       - [x] SDL_HapticSetAutocenter
       - [x] SDL_HapticSetGain
       - [x] SDL_HapticStopAll
-      - [ ] SDL_HapticStopEffect
+      - [x] SDL_HapticStopEffect
       - [x] SDL_HapticUnpause
-      - [ ] SDL_HapticUpdateEffect
+      - [ ] ~~SDL_HapticUpdateEffect~~
       - [x] SDL_JoystickIsHaptic
       - [x] SDL_MouseIsHaptic
       - [x] SDL_NumHaptics
