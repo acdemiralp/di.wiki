@@ -372,22 +372,22 @@ SDL2
 - Force Feedback
   - Force Feedback Support (SDL_haptic.h)
     - Structures
-      - [ ] SDL_HapticCondition
-      - [ ] SDL_HapticConstant
-      - [ ] SDL_HapticCustom
+      - [x] SDL_HapticCondition
+      - [x] SDL_HapticConstant
+      - [x] SDL_HapticCustom
       - [x] SDL_HapticDirection
-      - [ ] SDL_HapticEffect
-      - [ ] SDL_HapticLeftRight
-      - [ ] SDL_HapticPeriodic
-      - [ ] SDL_HapticRamp
+      - [x] SDL_HapticEffect
+      - [x] SDL_HapticLeftRight
+      - [x] SDL_HapticPeriodic
+      - [x] SDL_HapticRamp
     - Functions
       - [x] SDL_HapticClose
       - [x] SDL_HapticDestroyEffect
-      - [ ] SDL_HapticEffectSupported
+      - [x] SDL_HapticEffectSupported
       - [x] SDL_HapticGetEffectStatus
       - [x] SDL_HapticIndex
       - [x] SDL_HapticName
-      - [ ] SDL_HapticNewEffect
+      - [x] SDL_HapticNewEffect
       - [x] SDL_HapticNumAxes
       - [x] SDL_HapticNumEffects
       - [x] SDL_HapticNumEffectsPlaying
@@ -407,7 +407,7 @@ SDL2
       - [x] SDL_HapticStopAll
       - [x] SDL_HapticStopEffect
       - [x] SDL_HapticUnpause
-      - [ ] ~~SDL_HapticUpdateEffect~~
+      - [x] SDL_HapticUpdateEffect
       - [x] SDL_JoystickIsHaptic
       - [x] SDL_MouseIsHaptic
       - [x] SDL_NumHaptics
