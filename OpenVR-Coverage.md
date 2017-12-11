@@ -42,7 +42,7 @@
     - [x] IsDisplayOnDesktop
     - [x] SetDisplayVisibility
   - Tracking
-    - [ ] GetDeviceToAbsoluteTrackingPose
+    - [x] GetDeviceToAbsoluteTrackingPose
     - [x] ResetSeatedZeroPose
     - [x] GetSeatedZeroPoseToStandingAbsoluteTrackingPose
     - [x] GetRawZeroPoseToStandingAbsoluteTrackingPose
