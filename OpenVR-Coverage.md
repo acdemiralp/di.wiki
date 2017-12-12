@@ -107,17 +107,17 @@
   - [x] CompositorGoToBack
   - [x] CompositorQuit
   - [x] IsFullscreen
-  - [ ] GetCurrentSceneFocusProcess
-  - [ ] GetLastFrameRenderer
+  - [x] GetCurrentSceneFocusProcess
+  - [x] GetLastFrameRenderer
   - [x] CanRenderScene
   - [x] ShowMirrorWindow
   - [x] HideMirrorWindow
   - [x] IsMirrorWindowVisible
   - [x] CompositorDumpImages
   - [x] ShouldAppRenderWithLowResources
-  - [ ] ForceInterleavedReprojectionOn
-  - [ ] ForceReconnectProcess
-  - [ ] SuspendRendering
+  - [x] ForceInterleavedReprojectionOn
+  - [x] ForceReconnectProcess
+  - [x] SuspendRendering
   - [ ] GetMirrorTextureD3D11
   - [ ] ReleaseMirrorTextureD3D11
   - [ ] GetMirrorTextureGL
