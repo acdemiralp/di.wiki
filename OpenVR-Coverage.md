@@ -84,138 +84,59 @@
     - [x] AcknowledgeQuit_Exiting
     - [x] AcknowledgeQuit_UserPrompt
 
-- IVRChaperone
-  - [ ] GetCalibrationState
-  - [ ] GetPlayAreaSize
-  - [ ] GetPlayAreaRect
-  - [ ] ReloadInfo
-  - [ ] SetSceneColor
-  - [ ] GetBoundsColor
-  - [ ] AreBoundsVisible
-  - [ ] ForceBoundsVisible
-
-- IVRChaperoneSetup
-  - [ ] CommitWorkingCopy
-  - [ ] RevertWorkingCopy
-  - [ ] GetWorkingPlayAreaSize
-  - [ ] GetWorkingPlayAreaRect
-  - [ ] GetWorkingCollisionBoundsInfo
-  - [ ] GetLiveCollisionBoundsInfo
-  - [ ] GetWorkingSeatedZeroPoseToRawTrackingPose
-  - [ ] GetWorkingStandingZeroPoseToRawTrackingPose
-  - [ ] SetWorkingPlayAreaSize
-  - [ ] SetWorkingCollisionBoundsInfo
-  - [ ] SetWorkingSeatedZeroPoseToRawTrackingPose
-  - [ ] SetWorkingStandingZeroPoseToRawTrackingPose
-  - [ ] ReloadFromDisk
-  - [ ] GetLiveSeatedZeroPoseToRawTrackingPose
-  - [ ] SetWorkingCollisionBoundsTagsInfo
-  - [ ] GetLiveCollisionBoundsTagsInfo
-  - [ ] SetWorkingPhysicalBoundsInfo
-  - [ ] GetLivePhysicalBoundsInfo
-  - [ ] ExportLiveToBuffer
-  - [ ] ImportFromBufferToWorking
-
 - IVRCompositor
-  - Initialization
-    - [ ] GetLastError
-  - Core Usage
-    - [ ] WaitGetPoses
-    - [ ] Submit
-    - [ ] ClearLastSubmittedFrame
-  - Accessors
-    - [ ] SetGamma
-    - [ ] GetGamma
-    - [ ] SetTrackingSpace
-    - [ ] GetTrackingSpace
-    - [ ] SetVSync
-    - [ ] GetVSync
-    - [ ] GetFrameTiming
-    - [ ] IsFullscreen
-  - Fade Support
-    - [ ] FadeToColor
-    - [ ] FadeGrid
-  - Focus
-    - [ ] CompositorBringToFront
-    - [ ] CompositorGoToBack
-    - [ ] CompositorQuit
-
-- IVROverlay
-  - Management
-    - [ ] FindOverlay
-    - [ ] CreateOverlay
-    - [ ] DestroyOverlay
-    - [ ] SetHighQualityOverlay
-    - [ ] GetHighQualityOverlay
-    - [ ] GetOverlayKey
-    - [ ] GetOverlayName
-    - [ ] GetOverlayImageData
-    - [ ] GetOverlayErrorNameFromEnum
-  - Rendering
-    - [ ] SetOverlayFlag
-    - [ ] GetOverlayFlag
-    - [ ] SetOverlayColor
-    - [ ] GetOverlayColor
-    - [ ] SetOverlayAlpha
-    - [ ] GetOverlayAlpha
-    - [ ] SetOverlayWidthInMeters
-    - [ ] GetOverlayWidthInMeters
-    - [ ] SetOverlayAutoCurveDistanceRangeInMeters
-    - [ ] GetOverlayAutoCurveDistanceRangeInMeters
-    - [ ] SetOverlayTextureBounds
-    - [ ] GetOverlayTextureBounds
-    - [ ] GetOverlayTransformType
-    - [ ] SetOverlayTransformAbsolute
-    - [ ] GetOverlayTransformAbsolute
-    - [ ] SetOverlayTransformTrackedDeviceRelative
-    - [ ] GetOverlayTransformTrackedDeviceRelative
-    - [ ] ShowOverlay
-    - [ ] HideOverlay
-    - [ ] IsOverlayVisible
-  - Input
-    - [ ] PollNextOverlayEvent
-    - [ ] SetOverlayInputMethod
-    - [ ] GetOverlayInputMethod
-    - [ ] SetOverlayMouseScale
-    - [ ] GetOverlayMouseScale
-    - [ ] ComputeOverlayIntersection
-    - [ ] HandleControllerOverlayInteractionAsMouse
-  - Textures
-    - [ ] SetOverlayTexture
-    - [ ] ClearOverlayTexture
-    - [ ] SetOverlayRaw
-    - [ ] SetOverlayFromFile
-  - Dashboard
-    - [ ] CreateDashboardOverlay
-    - [ ] IsDashboardVisible
-    - [ ] IsActiveDashboardOverlay
-    - [ ] SetDashboardOverlaySceneProcess
-    - [ ] GetDashboardOverlaySceneProcess
-    - [ ] ShowDashboard
-
-- IVRScreenshots
-  - [ ] RequestScreenshot
-  - [ ] HookScreenshot
-  - [ ] GetScreenshotPropertyType
-  - [ ] GetScreenshotPropertyFilename
-  - [ ] UpdateScreenshotProgress
-  - [ ] TakeStereoScreenshot
-  - [ ] SubmitScreenshot
-
-- IVRRenderModels
-  - [ ] LoadRenderModel
-  - [ ] FreeRenderModel
-  - [ ] GetRenderModelName
-  - [ ] GetRenderModelCount
+  - [x] SetTrackingSpace
+  - [x] GetTrackingSpace
+  - [ ] WaitGetPoses
+  - [ ] GetLastPoses
+  - [ ] GetLastPoseForTrackedDeviceIndex
+  - [ ] Submit
+  - [ ] ClearLastSubmittedFrame
+  - [x] PostPresentHandoff
+  - [ ] GetFrameTiming
+  - [ ] GetFrameTimings
+  - [ ] GetFrameTimeRemaining
+  - [ ] GetCumulativeStats
+  - [x] FadeToColor
+  - [x] GetCurrentFadeColor
+  - [x] FadeGrid
+  - [x] GetCurrentGridAlpha
+  - [ ] SetSkyboxOverride
+  - [ ] ClearSkyboxOverride
+  - [x] CompositorBringToFront
+  - [x] CompositorGoToBack
+  - [x] CompositorQuit
+  - [x] IsFullscreen
+  - [ ] GetCurrentSceneFocusProcess
+  - [ ] GetLastFrameRenderer
+  - [x] CanRenderScene
+  - [x] ShowMirrorWindow
+  - [x] HideMirrorWindow
+  - [x] IsMirrorWindowVisible
+  - [x] CompositorDumpImages
+  - [x] ShouldAppRenderWithLowResources
+  - [ ] ForceInterleavedReprojectionOn
+  - [ ] ForceReconnectProcess
+  - [ ] SuspendRendering
+  - [ ] GetMirrorTextureD3D11
+  - [ ] ReleaseMirrorTextureD3D11
+  - [ ] GetMirrorTextureGL
+  - [ ] ReleaseSharedGLTexture
+  - [ ] LockGLSharedTextureForAccess
+  - [ ] UnlockGLSharedTextureForAccess
+  - [ ] GetVulkanInstanceExtensionsRequired
+  - [ ] GetVulkanDeviceExtensionsRequired
+  - [ ] SetExplicitTimingMode
+  - [ ] SubmitExplicitTimingData
 
 - IVRApplications
-
-- IVRSettings
-
-- IVRResources
-
-- IVRExtendedDisplay
-
-- IVRTrackedCamera
-
+- IVRChaperone
+- IVRChaperoneSetup
 - IVRDriverManager
+- IVRExtendedDisplay
+- IVROverlay
+- IVRRenderModels
+- IVRResources
+- IVRScreenshots
+- IVRSettings
+- IVRTrackedCamera
