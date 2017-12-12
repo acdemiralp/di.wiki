@@ -91,7 +91,7 @@
   - [ ] GetLastPoses
   - [ ] GetLastPoseForTrackedDeviceIndex
   - [ ] Submit
-  - [ ] ClearLastSubmittedFrame
+  - [x] ClearLastSubmittedFrame
   - [x] PostPresentHandoff
   - [ ] GetFrameTiming
   - [ ] GetFrameTimings
@@ -102,7 +102,7 @@
   - [x] FadeGrid
   - [x] GetCurrentGridAlpha
   - [ ] SetSkyboxOverride
-  - [ ] ClearSkyboxOverride
+  - [x] ClearSkyboxOverride
   - [x] CompositorBringToFront
   - [x] CompositorGoToBack
   - [x] CompositorQuit
