@@ -134,6 +134,7 @@
 - IVRChaperoneSetup
 - IVRDriverManager
 - IVRExtendedDisplay
+- IVRNotifications
 - IVROverlay
 - IVRRenderModels
 - IVRResources
