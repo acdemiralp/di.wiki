@@ -87,9 +87,9 @@
 - IVRCompositor
   - [x] SetTrackingSpace
   - [x] GetTrackingSpace
-  - [ ] WaitGetPoses
-  - [ ] GetLastPoses
-  - [ ] GetLastPoseForTrackedDeviceIndex
+  - [x] WaitGetPoses
+  - [ ] ~~GetLastPoses~~
+  - [ ] ~~GetLastPoseForTrackedDeviceIndex~~
   - [ ] Submit
   - [x] ClearLastSubmittedFrame
   - [x] PostPresentHandoff
