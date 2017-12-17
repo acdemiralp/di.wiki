@@ -95,7 +95,7 @@
   - [x] PostPresentHandoff
   - [ ] GetFrameTiming
   - [ ] GetFrameTimings
-  - [ ] GetFrameTimeRemaining
+  - [x] GetFrameTimeRemaining
   - [ ] GetCumulativeStats
   - [x] FadeToColor
   - [x] GetCurrentFadeColor
@@ -118,16 +118,16 @@
   - [x] ForceInterleavedReprojectionOn
   - [x] ForceReconnectProcess
   - [x] SuspendRendering
-  - [ ] GetMirrorTextureD3D11
-  - [ ] ReleaseMirrorTextureD3D11
-  - [ ] GetMirrorTextureGL
-  - [ ] ReleaseSharedGLTexture
-  - [ ] LockGLSharedTextureForAccess
-  - [ ] UnlockGLSharedTextureForAccess
-  - [ ] GetVulkanInstanceExtensionsRequired
-  - [ ] GetVulkanDeviceExtensionsRequired
-  - [ ] SetExplicitTimingMode
-  - [ ] SubmitExplicitTimingData
+  - [x] GetMirrorTextureD3D11
+  - [x] ReleaseMirrorTextureD3D11
+  - [x] GetMirrorTextureGL
+  - [x] ReleaseSharedGLTexture
+  - [x] LockGLSharedTextureForAccess
+  - [x] UnlockGLSharedTextureForAccess
+  - [x] GetVulkanInstanceExtensionsRequired
+  - [x] GetVulkanDeviceExtensionsRequired
+  - [x] SetExplicitTimingMode
+  - [x] SubmitExplicitTimingData
 
 - IVRApplications
 - IVRChaperone
