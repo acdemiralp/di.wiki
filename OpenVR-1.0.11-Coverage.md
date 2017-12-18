@@ -118,7 +118,18 @@
   - [ ] GetCurrentSceneProcessId
 
 - IVRSettings
-  - NYI
+  - [ ] GetSettingsErrorNameFromEnum
+  - [ ] Sync
+  - [ ] SetBool
+  - [ ] SetInt32
+  - [ ] SetFloat
+  - [ ] SetString
+  - [ ] GetBool
+  - [ ] GetInt32
+  - [ ] GetFloat
+  - [ ] GetString
+  - [ ] RemoveSection
+  - [ ] RemoveKeyInSection
 
 - IVRChaperone
   - [ ] GetCalibrationState
@@ -131,7 +142,26 @@
   - [ ] ForceBoundsVisible
 
 - IVRChaperoneSetup
-  - NYI
+  - [ ] CommitWorkingCopy
+  - [ ] RevertWorkingCopy
+  - [ ] GetWorkingPlayAreaSize
+  - [ ] GetWOrkingPlayAreaRect
+  - [ ] GetWorkingCollisionBoundsInfo
+  - [ ] GetLiveCollisionBoundsInfo
+  - [ ] GetWorkingSeatedZeroPoseToRawTrackingPose
+  - [ ] GetWorkingStandingZeroPoseToRawTrackingPose
+  - [ ] SetWorkingPlayAreaSize
+  - [ ] SetWorkingCollisionBoundsInfo
+  - [ ] SetWorkingSeatedZeroPoseToRawTrackingPose
+  - [ ] SetWorkingStandingZeroPoseToRawTrackingPose
+  - [ ] ReloadFromDisk
+  - [ ] GetLiveSeatedZeroPoseToRawTrackingPose
+  - [ ] SetWorkingCollisionBoundsTagsInfo
+  - [ ] GetLiveCollisionBoundsTagsInfo
+  - [ ] SetWorkingPhysicalBoundsInfo
+  - [ ] GetLivePhysicalBoundsInfo
+  - [ ] ExportLiveToBuffer
+  - [ ] ImportFromBufferToWorking
 
 - IVRCompositor
   - [x] SetTrackingSpace
