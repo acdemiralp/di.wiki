@@ -85,6 +85,37 @@
     - [x] AcknowledgeQuit_UserPrompt
 
 - IVRApplications
+  - [ ] AddApplicationManifest
+  - [ ] RemoveApplicationManifest
+  - [ ] IsApplicationInstalled
+  - [ ] GetApplicationCount
+  - [ ] GetApplicationKeyByIndex
+  - [ ] GetApplicationKeyByProcessId
+  - [ ] LaunchApplication
+  - [ ] LaunchTemplateApplication
+  - [ ] LaunchAPplicationFromMimeType
+  - [ ] LaunchDashboardOverlay
+  - [ ] CancelApplicationLaunch
+  - [ ] IdentifyApplication
+  - [ ] GetApplicationProcessId
+  - [ ] GetApplicationsErrorNameFromEnum
+  - [ ] GetApplicationPropertyString
+  - [ ] GetApplicationPropertyBool
+  - [ ] GetApplicationPropertyUint64
+  - [ ] SetApplicationAutoLaunch
+  - [ ] GetApplicationAutoLaunch
+  - [ ] SetDefaultApplicationForMimeType
+  - [ ] GetDefaultApplicationForMimeType
+  - [ ] GetApplicationSupportedMimeTypes
+  - [ ] GetApplicationsThatSupportMimeType
+  - [ ] GetApplicationLaunchArguments
+  - [ ] GetStartingApplication
+  - [ ] GetTransitionState
+  - [ ] PerformApplicationPrelaunchCheck
+  - [ ] GetApplicationsTransitionStateNameFromEnum
+  - [ ] IsQuitUserPromptRequested
+  - [ ] LaunchInternalProcess
+  - [ ] GetCurrentSceneProcessId
 
 - IVRSettings
   - NYI
@@ -152,6 +183,89 @@
   - [ ] RemoveNotification
 
 - IVROverlay
+  - [ ] FindOverlay
+  - [ ] CreateOverlay
+  - [ ] DestroyOverlay
+  - [ ] SetHighQualityOverlay
+  - [ ] GetHighQualityOverlay
+  - [ ] GetOverlayKey
+  - [ ] GetOverlayName
+  - [ ] SetOverlayName
+  - [ ] GetOverlayImageData
+  - [ ] GetOverlayErrorNameFromEnum
+  - [ ] SetOverlayRenderingPid
+  - [ ] GetOverlayRenderingPid
+  - [ ] SetOverlayFlag
+  - [ ] GetOverlayFlag
+  - [ ] SetOverlayColor
+  - [ ] GetOverlayColor
+  - [ ] SetOverlayAlpha
+  - [ ] GetOverlayAlpha
+  - [ ] SetOverlayTexelAspect
+  - [ ] GetOverlayTexelAspect
+  - [ ] SetOverlaySortOrder
+  - [ ] GetOverlaySortOrder
+  - [ ] SetOverlayWidthInMeters
+  - [ ] GetOverlayWidthInMeters
+  - [ ] SetOverlayAutoCurveDistanceRangeInMeters
+  - [ ] GetOverlayAutoCurveDistanceRangeInMeters
+  - [ ] SetOverlayTextureColorSpace
+  - [ ] GetOverlayTextureColorSpace
+  - [ ] SetOverlayTextureBounds
+  - [ ] GetOverlayTextureBounds
+  - [ ] SetOverlayRenderModel
+  - [ ] GetOverlayRenderModel
+  - [ ] GetOverlayTransformType
+  - [ ] SetOverlayTransformAbsolute
+  - [ ] GetOverlayTransformAbsolute
+  - [ ] SetOverlayTransformTrackedDeviceRelative
+  - [ ] GetOverlayTransformTrackedDeviceRelative
+  - [ ] SetOverlayTransformTrackedDeviceComponent
+  - [ ] GetOverlayTransformTrackedDeviceComponent
+  - [ ] SetOverlayTransformOverlayRelative
+  - [ ] GetOverlayTransformOverlayRelative
+  - [ ] ShowOverlay
+  - [ ] HideOverlay
+  - [ ] IsOverlayVisible
+  - [ ] GetTransformForOverlayCoordinates
+  - [ ] PollNextOverlayEvent
+  - [ ] SetOverlayInputMethod
+  - [ ] GetOverlayInputMethod
+  - [ ] SetOverlayMouseScale
+  - [ ] GetOverlayMouseScale
+  - [ ] ComputeOverlayIntersection
+  - [ ] HandleCOntrollerOverlayInteractionAsMouse
+  - [ ] IsHoverTargetDisplay
+  - [ ] SetGamepadFocusOverlay
+  - [ ] GetGamepadFocusOverlay
+  - [ ] SetOverlayNeighbor
+  - [ ] MoveGamepadFocusToNeighbor
+  - [ ] GetOverlayDualAnalogTransform
+  - [ ] SetOverlayDualAnalogTransform
+  - [ ] GetOverlayTexture
+  - [ ] SetOverlayTexture
+  - [ ] ClearOverlayTexture
+  - [ ] SetOverlayRaw
+  - [ ] GetOverlayTextureSize
+  - [ ] SetOverlayFromFile
+  - [ ] ReleaseNativeOverlayHandle
+  - [ ] CreateDashboardOverlay
+  - [ ] IsDashboardVisible
+  - [ ] IsActiveDashboardOverlay
+  - [ ] GetDashboardOverlaySceneProcess
+  - [ ] SetDashboardOverlaySceneProcess
+  - [ ] ShowDashboard
+  - [ ] GetPrimaryDashboardDevice
+  - [ ] ShowKeyboard
+  - [ ] ShowKeyboardForOverlay
+  - [ ] GetKeyboardText
+  - [ ] HideKeyboard
+  - [ ] SetKeyboardTransformAbsolute
+  - [ ] SetKeyboardPositionForOverlay
+  - [ ] SetOverlayIntersectionMask
+  - [ ] GetOverlayFlags
+  - [ ] ShowMessageOverlay
+  - [ ] CloseMessageOverlay
 
 - IVRRenderModels
   - [ ] LoadRenderModel_Async
