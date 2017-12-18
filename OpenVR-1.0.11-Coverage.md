@@ -84,6 +84,24 @@
     - [x] AcknowledgeQuit_Exiting
     - [x] AcknowledgeQuit_UserPrompt
 
+- IVRApplications
+
+- IVRSettings
+  - NYI
+
+- IVRChaperone
+  - [ ] GetCalibrationState
+  - [ ] GetPlayAreaSize
+  - [ ] GetPlayAreaRect
+  - [ ] ReloadInfo
+  - [ ] SetSceneColor
+  - [ ] GetBoundsColor
+  - [ ] AreBoundsVisible
+  - [ ] ForceBoundsVisible
+
+- IVRChaperoneSetup
+  - NYI
+
 - IVRCompositor
   - [x] SetTrackingSpace
   - [x] GetTrackingSpace
@@ -129,15 +147,64 @@
   - [x] SetExplicitTimingMode
   - [x] SubmitExplicitTimingData
 
-- IVRApplications
-- IVRChaperone
-- IVRChaperoneSetup
-- IVRDriverManager
-- IVRExtendedDisplay
 - IVRNotifications
+  - [ ] CreateNotification
+  - [ ] RemoveNotification
+
 - IVROverlay
+
 - IVRRenderModels
-- IVRResources
-- IVRScreenshots
-- IVRSettings
+  - [ ] LoadRenderModel_Async
+  - [ ] FreeRenderModel
+  - [ ] LoadTexture_Async
+  - [ ] FreeTexture
+  - [ ] LoadTextureD3D11_Async
+  - [ ] LoadIntoTextureD3D11_Async
+  - [ ] FreeTextureD3D11
+  - [ ] GetRenderModelName
+  - [ ] GetRenderModelCount
+  - [ ] GetComponentCount
+  - [ ] GetComponentName
+  - [ ] GetComponentButtonMask
+  - [ ] GetComponentRenderModelName
+  - [ ] GetComponentState
+  - [ ] RenderModelHasComponent
+  - [ ] GetRenderModelThumbnailURL
+  - [ ] GetRenderModelOriginalPath
+  - [ ] GetRenderModelErrorNameFromEnum
+
+- IVRExtendedDisplay
+  - [ ] GetWindowBounds
+  - [ ] GetEyeOutputViewport
+  - [ ] GetDXGIOutputInfo
+
 - IVRTrackedCamera
+  - [ ] GetCameraErrorNameFromEnum
+  - [ ] HasCamera
+  - [ ] GetCameraFrameSize
+  - [ ] GetCameraIntrinsics
+  - [ ] GetCameraProjection
+  - [ ] AcquireVideoStreamingService
+  - [ ] ReleaseVideoStreamingService
+  - [ ] GetVideoStreamFrameBuffer
+  - [ ] GetVideoStreamTextureSize
+  - [ ] GetVideoStreamTextureD3D11
+  - [ ] GetVideoStreamTextureGL
+  - [ ] ReleaseVideoStreamTextureGL
+
+- IVRScreenshots
+  - [ ] RequestScreenshot
+  - [ ] HookScreenshot
+  - [ ] GetScreenshotPropertyType
+  - [ ] GetScreenshotPropertyFilename
+  - [ ] UpdateScreenshotProgress
+  - [ ] TakeStereoScreenshot
+  - [ ] SubmitScreenshot
+
+- IVRResources
+  - [ ] LoadSharedResource
+  - [ ] GetResourceFullPath
+
+- IVRDriverManager
+  - [ ] GetDriverCount
+  - [ ] GetDriverName
