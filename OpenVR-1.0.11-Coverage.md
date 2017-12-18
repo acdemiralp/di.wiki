@@ -90,7 +90,7 @@
   - [x] WaitGetPoses
   - [ ] ~~GetLastPoses~~
   - [ ] ~~GetLastPoseForTrackedDeviceIndex~~
-  - [ ] Submit
+  - [x] Submit
   - [x] ClearLastSubmittedFrame
   - [x] PostPresentHandoff
   - [ ] GetFrameTiming
