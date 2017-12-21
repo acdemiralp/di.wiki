@@ -180,7 +180,7 @@
   - [x] GetCurrentFadeColor
   - [x] FadeGrid
   - [x] GetCurrentGridAlpha
-  - [ ] SetSkyboxOverride
+  - [x] SetSkyboxOverride
   - [x] ClearSkyboxOverride
   - [x] CompositorBringToFront
   - [x] CompositorGoToBack
