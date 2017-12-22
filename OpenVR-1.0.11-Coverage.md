@@ -172,10 +172,10 @@
   - [x] Submit
   - [x] ClearLastSubmittedFrame
   - [x] PostPresentHandoff
-  - [ ] GetFrameTiming
-  - [ ] GetFrameTimings
+  - [x] GetFrameTiming
+  - [ ] ~~GetFrameTimings~~
   - [x] GetFrameTimeRemaining
-  - [ ] GetCumulativeStats
+  - [x] GetCumulativeStats
   - [x] FadeToColor
   - [x] GetCurrentFadeColor
   - [x] FadeGrid
