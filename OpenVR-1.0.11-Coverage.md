@@ -317,11 +317,6 @@
   - [ ] GetRenderModelOriginalPath
   - [ ] GetRenderModelErrorNameFromEnum
 
-- IVRExtendedDisplay
-  - [ ] GetWindowBounds
-  - [ ] GetEyeOutputViewport
-  - [ ] GetDXGIOutputInfo
-
 - IVRTrackedCamera
   - [ ] GetCameraErrorNameFromEnum
   - [ ] HasCamera
@@ -346,9 +341,9 @@
   - [ ] SubmitScreenshot
 
 - IVRResources
-  - [ ] LoadSharedResource
-  - [ ] GetResourceFullPath
+  - [x] LoadSharedResource
+  - [x] GetResourceFullPath
 
 - IVRDriverManager
-  - [ ] GetDriverCount
-  - [ ] GetDriverName
+  - [x] GetDriverCount
+  - [x] GetDriverName
