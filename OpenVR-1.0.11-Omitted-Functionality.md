@@ -1,1 +1,4 @@
-The 
+- IVRExtendedDisplay
+  - [ ] GetWindowBounds
+  - [ ] GetEyeOutputViewport
+  - [ ] GetDXGIOutputInfo
