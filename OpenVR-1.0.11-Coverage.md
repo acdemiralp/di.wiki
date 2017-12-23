@@ -132,14 +132,14 @@
   - [ ] RemoveKeyInSection
 
 - IVRChaperone
-  - [ ] GetCalibrationState
-  - [ ] GetPlayAreaSize
-  - [ ] GetPlayAreaRect
-  - [ ] ReloadInfo
-  - [ ] SetSceneColor
-  - [ ] GetBoundsColor
-  - [ ] AreBoundsVisible
-  - [ ] ForceBoundsVisible
+  - [x] GetCalibrationState
+  - [x] GetPlayAreaSize
+  - [x] GetPlayAreaRect
+  - [x] ReloadInfo
+  - [x] SetSceneColor
+  - [x] GetBoundsColor
+  - [x] AreBoundsVisible
+  - [x] ForceBoundsVisible
 
 - IVRChaperoneSetup
   - [ ] CommitWorkingCopy
