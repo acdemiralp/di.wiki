@@ -142,26 +142,26 @@
   - [x] ForceBoundsVisible
 
 - IVRChaperoneSetup
-  - [ ] CommitWorkingCopy
-  - [ ] RevertWorkingCopy
-  - [ ] GetWorkingPlayAreaSize
-  - [ ] GetWOrkingPlayAreaRect
-  - [ ] GetWorkingCollisionBoundsInfo
-  - [ ] GetLiveCollisionBoundsInfo
-  - [ ] GetWorkingSeatedZeroPoseToRawTrackingPose
-  - [ ] GetWorkingStandingZeroPoseToRawTrackingPose
-  - [ ] SetWorkingPlayAreaSize
-  - [ ] SetWorkingCollisionBoundsInfo
-  - [ ] SetWorkingSeatedZeroPoseToRawTrackingPose
-  - [ ] SetWorkingStandingZeroPoseToRawTrackingPose
-  - [ ] ReloadFromDisk
-  - [ ] GetLiveSeatedZeroPoseToRawTrackingPose
-  - [ ] SetWorkingCollisionBoundsTagsInfo
-  - [ ] GetLiveCollisionBoundsTagsInfo
-  - [ ] SetWorkingPhysicalBoundsInfo
-  - [ ] GetLivePhysicalBoundsInfo
-  - [ ] ExportLiveToBuffer
-  - [ ] ImportFromBufferToWorking
+  - [x] CommitWorkingCopy
+  - [x] RevertWorkingCopy
+  - [x] GetWorkingPlayAreaSize
+  - [x] GetWorkingPlayAreaRect
+  - [x] GetWorkingCollisionBoundsInfo
+  - [x] GetLiveCollisionBoundsInfo
+  - [x] GetWorkingSeatedZeroPoseToRawTrackingPose
+  - [x] GetWorkingStandingZeroPoseToRawTrackingPose
+  - [x] SetWorkingPlayAreaSize
+  - [x] SetWorkingCollisionBoundsInfo
+  - [x] SetWorkingSeatedZeroPoseToRawTrackingPose
+  - [x] SetWorkingStandingZeroPoseToRawTrackingPose
+  - [x] ReloadFromDisk
+  - [x] GetLiveSeatedZeroPoseToRawTrackingPose
+  - [x] SetWorkingCollisionBoundsTagsInfo
+  - [x] GetLiveCollisionBoundsTagsInfo
+  - [x] SetWorkingPhysicalBoundsInfo
+  - [x] GetLivePhysicalBoundsInfo
+  - [x] ExportLiveToBuffer
+  - [x] ImportFromBufferToWorking
 
 - IVRCompositor
   - [x] SetTrackingSpace
