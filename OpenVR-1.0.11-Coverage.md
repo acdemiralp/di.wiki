@@ -332,12 +332,12 @@
   - [ ] ReleaseVideoStreamTextureGL
 
 - IVRScreenshots
-  - [ ] RequestScreenshot
+  - [x] RequestScreenshot
   - [x] HookScreenshot
   - [x] GetScreenshotPropertyType
   - [x] GetScreenshotPropertyFilename
   - [x] UpdateScreenshotProgress
-  - [ ] TakeStereoScreenshot
+  - [x] TakeStereoScreenshot
   - [x] SubmitScreenshot
 
 - IVRResources
