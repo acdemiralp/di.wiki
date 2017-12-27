@@ -333,12 +333,12 @@
 
 - IVRScreenshots
   - [ ] RequestScreenshot
-  - [ ] HookScreenshot
-  - [ ] GetScreenshotPropertyType
-  - [ ] GetScreenshotPropertyFilename
-  - [ ] UpdateScreenshotProgress
+  - [x] HookScreenshot
+  - [x] GetScreenshotPropertyType
+  - [x] GetScreenshotPropertyFilename
+  - [x] UpdateScreenshotProgress
   - [ ] TakeStereoScreenshot
-  - [ ] SubmitScreenshot
+  - [x] SubmitScreenshot
 
 - IVRResources
   - [x] LoadSharedResource
