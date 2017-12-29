@@ -325,11 +325,11 @@
   - [x] GetCameraProjection
   - [x] AcquireVideoStreamingService
   - [x] ReleaseVideoStreamingService
-  - [ ] GetVideoStreamFrameBuffer
+  - [x] GetVideoStreamFrameBuffer
   - [x] GetVideoStreamTextureSize
-  - [ ] GetVideoStreamTextureD3D11
-  - [ ] GetVideoStreamTextureGL
-  - [ ] ReleaseVideoStreamTextureGL
+  - [x] GetVideoStreamTextureD3D11
+  - [x] GetVideoStreamTextureGL
+  - [ ] ~~ReleaseVideoStreamTextureGL~~
 
 - IVRScreenshots
   - [x] RequestScreenshot
