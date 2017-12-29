@@ -318,15 +318,15 @@
   - [ ] GetRenderModelErrorNameFromEnum
 
 - IVRTrackedCamera
-  - [ ] GetCameraErrorNameFromEnum
-  - [ ] HasCamera
-  - [ ] GetCameraFrameSize
-  - [ ] GetCameraIntrinsics
-  - [ ] GetCameraProjection
-  - [ ] AcquireVideoStreamingService
-  - [ ] ReleaseVideoStreamingService
+  - [ ] ~~GetCameraErrorNameFromEnum~~
+  - [x] HasCamera
+  - [x] GetCameraFrameSize
+  - [x] GetCameraIntrinsics
+  - [x] GetCameraProjection
+  - [x] AcquireVideoStreamingService
+  - [x] ReleaseVideoStreamingService
   - [ ] GetVideoStreamFrameBuffer
-  - [ ] GetVideoStreamTextureSize
+  - [x] GetVideoStreamTextureSize
   - [ ] GetVideoStreamTextureD3D11
   - [ ] GetVideoStreamTextureGL
   - [ ] ReleaseVideoStreamTextureGL
