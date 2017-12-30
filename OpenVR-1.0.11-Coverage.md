@@ -300,11 +300,11 @@
 - IVRRenderModels
   - [x] LoadRenderModel_Async
   - [x] FreeRenderModel
-  - [ ] LoadTexture_Async
-  - [ ] FreeTexture
-  - [ ] LoadTextureD3D11_Async
-  - [ ] LoadIntoTextureD3D11_Async
-  - [ ] FreeTextureD3D11
+  - [x] LoadTexture_Async
+  - [x] FreeTexture
+  - [x] LoadTextureD3D11_Async
+  - [x] LoadIntoTextureD3D11_Async
+  - [ ] ~~FreeTextureD3D11~~
   - [ ] ~~GetRenderModelName~~
   - [ ] ~~GetRenderModelCount~~
   - [ ] GetComponentCount
