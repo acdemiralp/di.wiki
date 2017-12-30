@@ -298,24 +298,24 @@
   - [ ] CloseMessageOverlay
 
 - IVRRenderModels
-  - [ ] LoadRenderModel_Async
-  - [ ] FreeRenderModel
+  - [x] LoadRenderModel_Async
+  - [x] FreeRenderModel
   - [ ] LoadTexture_Async
   - [ ] FreeTexture
   - [ ] LoadTextureD3D11_Async
   - [ ] LoadIntoTextureD3D11_Async
   - [ ] FreeTextureD3D11
-  - [ ] GetRenderModelName
-  - [ ] GetRenderModelCount
+  - [ ] ~~GetRenderModelName~~
+  - [ ] ~~GetRenderModelCount~~
   - [ ] GetComponentCount
   - [ ] GetComponentName
   - [ ] GetComponentButtonMask
   - [ ] GetComponentRenderModelName
   - [ ] GetComponentState
-  - [ ] RenderModelHasComponent
-  - [ ] GetRenderModelThumbnailURL
-  - [ ] GetRenderModelOriginalPath
-  - [ ] GetRenderModelErrorNameFromEnum
+  - [ ] ~~RenderModelHasComponent~~
+  - [x] GetRenderModelThumbnailURL
+  - [x] GetRenderModelOriginalPath
+  - [x] GetRenderModelErrorNameFromEnum
 
 - IVRTrackedCamera
   - [ ] ~~GetCameraErrorNameFromEnum~~
