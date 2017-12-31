@@ -307,11 +307,11 @@
   - [ ] ~~FreeTextureD3D11~~
   - [ ] ~~GetRenderModelName~~
   - [ ] ~~GetRenderModelCount~~
-  - [ ] GetComponentCount
-  - [ ] GetComponentName
-  - [ ] GetComponentButtonMask
-  - [ ] GetComponentRenderModelName
-  - [ ] GetComponentState
+  - [x] GetComponentCount
+  - [x] GetComponentName
+  - [ ] ~~GetComponentButtonMask~~
+  - [x] GetComponentRenderModelName
+  - [ ] ~~GetComponentState~~
   - [ ] ~~RenderModelHasComponent~~
   - [x] GetRenderModelThumbnailURL
   - [x] GetRenderModelOriginalPath
