@@ -209,14 +209,14 @@
   - [x] SubmitExplicitTimingData
 
 - IVROverlay
-  - [ ] FindOverlay
+  - [x] FindOverlay
   - [x] CreateOverlay
   - [x] DestroyOverlay
-  - [ ] SetHighQualityOverlay
-  - [ ] GetHighQualityOverlay
-  - [ ] GetOverlayKey
-  - [ ] GetOverlayName
-  - [ ] SetOverlayName
+  - [x] SetHighQualityOverlay
+  - [x] GetHighQualityOverlay
+  - [x] GetOverlayKey
+  - [x] GetOverlayName
+  - [x] SetOverlayName
   - [ ] GetOverlayImageData
   - [ ] GetOverlayErrorNameFromEnum
   - [ ] SetOverlayRenderingPid
@@ -250,9 +250,9 @@
   - [ ] GetOverlayTransformTrackedDeviceComponent
   - [ ] SetOverlayTransformOverlayRelative
   - [ ] GetOverlayTransformOverlayRelative
-  - [ ] ShowOverlay
-  - [ ] HideOverlay
-  - [ ] IsOverlayVisible
+  - [x] ShowOverlay
+  - [x] HideOverlay
+  - [x] IsOverlayVisible
   - [ ] GetTransformForOverlayCoordinates
   - [ ] PollNextOverlayEvent
   - [ ] SetOverlayInputMethod
