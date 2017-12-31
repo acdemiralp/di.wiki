@@ -208,14 +208,10 @@
   - [x] SetExplicitTimingMode
   - [x] SubmitExplicitTimingData
 
-- IVRNotifications
-  - [ ] CreateNotification
-  - [ ] RemoveNotification
-
 - IVROverlay
   - [ ] FindOverlay
-  - [ ] CreateOverlay
-  - [ ] DestroyOverlay
+  - [x] CreateOverlay
+  - [x] DestroyOverlay
   - [ ] SetHighQualityOverlay
   - [ ] GetHighQualityOverlay
   - [ ] GetOverlayKey
@@ -279,7 +275,7 @@
   - [ ] GetOverlayTextureSize
   - [ ] SetOverlayFromFile
   - [ ] ReleaseNativeOverlayHandle
-  - [ ] CreateDashboardOverlay
+  - [x] CreateDashboardOverlay
   - [ ] IsDashboardVisible
   - [ ] IsActiveDashboardOverlay
   - [ ] GetDashboardOverlaySceneProcess
