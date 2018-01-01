@@ -217,28 +217,28 @@
   - [x] GetOverlayKey
   - [x] GetOverlayName
   - [x] SetOverlayName
-  - [ ] GetOverlayImageData
-  - [ ] GetOverlayErrorNameFromEnum
-  - [ ] SetOverlayRenderingPid
-  - [ ] GetOverlayRenderingPid
+  - [x] GetOverlayImageData
+  - [ ] ~~GetOverlayErrorNameFromEnum~~
+  - [x] SetOverlayRenderingPid
+  - [x] GetOverlayRenderingPid
   - [ ] SetOverlayFlag
   - [ ] GetOverlayFlag
-  - [ ] SetOverlayColor
-  - [ ] GetOverlayColor
-  - [ ] SetOverlayAlpha
-  - [ ] GetOverlayAlpha
-  - [ ] SetOverlayTexelAspect
-  - [ ] GetOverlayTexelAspect
-  - [ ] SetOverlaySortOrder
-  - [ ] GetOverlaySortOrder
-  - [ ] SetOverlayWidthInMeters
-  - [ ] GetOverlayWidthInMeters
-  - [ ] SetOverlayAutoCurveDistanceRangeInMeters
-  - [ ] GetOverlayAutoCurveDistanceRangeInMeters
-  - [ ] SetOverlayTextureColorSpace
-  - [ ] GetOverlayTextureColorSpace
-  - [ ] SetOverlayTextureBounds
-  - [ ] GetOverlayTextureBounds
+  - [x] SetOverlayColor
+  - [x] GetOverlayColor
+  - [x] SetOverlayAlpha
+  - [x] GetOverlayAlpha
+  - [x] SetOverlayTexelAspect
+  - [x] GetOverlayTexelAspect
+  - [x] SetOverlaySortOrder
+  - [x] GetOverlaySortOrder
+  - [x] SetOverlayWidthInMeters
+  - [x] GetOverlayWidthInMeters
+  - [x] SetOverlayAutoCurveDistanceRangeInMeters
+  - [x] GetOverlayAutoCurveDistanceRangeInMeters
+  - [x] SetOverlayTextureColorSpace
+  - [x] GetOverlayTextureColorSpace
+  - [x] SetOverlayTextureBounds
+  - [x] GetOverlayTextureBounds
   - [ ] SetOverlayRenderModel
   - [ ] GetOverlayRenderModel
   - [ ] GetOverlayTransformType
@@ -257,13 +257,13 @@
   - [ ] PollNextOverlayEvent
   - [ ] SetOverlayInputMethod
   - [ ] GetOverlayInputMethod
-  - [ ] SetOverlayMouseScale
-  - [ ] GetOverlayMouseScale
+  - [x] SetOverlayMouseScale
+  - [x] GetOverlayMouseScale
   - [ ] ComputeOverlayIntersection
   - [ ] HandleCOntrollerOverlayInteractionAsMouse
-  - [ ] IsHoverTargetDisplay
-  - [ ] SetGamepadFocusOverlay
-  - [ ] GetGamepadFocusOverlay
+  - [x] IsHoverTargetDisplay
+  - [x] SetGamepadFocusOverlay
+  - [x] GetGamepadFocusOverlay
   - [ ] SetOverlayNeighbor
   - [ ] MoveGamepadFocusToNeighbor
   - [ ] GetOverlayDualAnalogTransform
