@@ -239,8 +239,8 @@
   - [x] GetOverlayTextureColorSpace
   - [x] SetOverlayTextureBounds
   - [x] GetOverlayTextureBounds
-  - [ ] SetOverlayRenderModel
-  - [ ] GetOverlayRenderModel
+  - [x] SetOverlayRenderModel
+  - [x] GetOverlayRenderModel
   - [ ] GetOverlayTransformType
   - [ ] SetOverlayTransformAbsolute
   - [ ] GetOverlayTransformAbsolute
