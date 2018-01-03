@@ -259,8 +259,8 @@
   - [ ] GetOverlayInputMethod
   - [x] SetOverlayMouseScale
   - [x] GetOverlayMouseScale
-  - [ ] ComputeOverlayIntersection
-  - [ ] HandleCOntrollerOverlayInteractionAsMouse
+  - [x] ComputeOverlayIntersection
+  - [ ] HandleControllerOverlayInteractionAsMouse
   - [x] IsHoverTargetDisplay
   - [x] SetGamepadFocusOverlay
   - [x] GetGamepadFocusOverlay
@@ -276,10 +276,10 @@
   - [ ] SetOverlayFromFile
   - [ ] ReleaseNativeOverlayHandle
   - [x] CreateDashboardOverlay
-  - [ ] IsDashboardVisible
+  - [x] IsDashboardVisible
   - [ ] IsActiveDashboardOverlay
-  - [ ] GetDashboardOverlaySceneProcess
-  - [ ] SetDashboardOverlaySceneProcess
+  - [x] GetDashboardOverlaySceneProcess
+  - [x] SetDashboardOverlaySceneProcess
   - [ ] ShowDashboard
   - [ ] GetPrimaryDashboardDevice
   - [ ] ShowKeyboard
