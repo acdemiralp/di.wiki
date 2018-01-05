@@ -62,8 +62,8 @@
     - [x] GetStringTrackedDeviceProperty
     - [ ] ~~GetPropErrorNameFromEnum~~
   - Event
-    - [ ] PollNextEvent
-    - [ ] PollNextEventWithPose
+    - [ ] **PollNextEvent**
+    - [ ] **PollNextEventWithPose**
     - [ ] ~~GetEventTypeNameFromEnum~~ 
   - Rendering
     - [x] GetHiddenAreaMesh
@@ -257,7 +257,7 @@
     - [x] IsOverlayVisible
     - [x] GetTransformForOverlayCoordinates
   - Input
-    - [ ] PollNextOverlayEvent
+    - [ ] **PollNextOverlayEvent**
     - [x] SetOverlayInputMethod
     - [x] GetOverlayInputMethod
     - [x] SetOverlayMouseScale
@@ -290,12 +290,12 @@
     - [x] ShowDashboard
     - [x] GetPrimaryDashboardDevice
   - Keyboard
-    - [ ] ShowKeyboard
-    - [ ] ShowKeyboardForOverlay
-    - [ ] GetKeyboardText
-    - [ ] HideKeyboard
-    - [ ] SetKeyboardTransformAbsolute
-    - [ ] SetKeyboardPositionForOverlay
+    - [x] ShowKeyboard
+    - [x] ShowKeyboardForOverlay
+    - [x] GetKeyboardText
+    - [x] HideKeyboard
+    - [x] SetKeyboardTransformAbsolute
+    - [x] SetKeyboardPositionForOverlay
   - Message Box
     - [x] ShowMessageOverlay
     - [x] CloseMessageOverlay
