@@ -209,89 +209,96 @@
   - [x] SubmitExplicitTimingData
 
 - IVROverlay
-  - [x] FindOverlay
-  - [x] CreateOverlay
-  - [x] DestroyOverlay
-  - [x] SetHighQualityOverlay
-  - [x] GetHighQualityOverlay
-  - [x] GetOverlayKey
-  - [x] GetOverlayName
-  - [x] SetOverlayName
-  - [x] GetOverlayImageData
-  - [ ] ~~GetOverlayErrorNameFromEnum~~
-  - [x] SetOverlayRenderingPid
-  - [x] GetOverlayRenderingPid
-  - [ ] SetOverlayFlag
-  - [ ] GetOverlayFlag
-  - [x] SetOverlayColor
-  - [x] GetOverlayColor
-  - [x] SetOverlayAlpha
-  - [x] GetOverlayAlpha
-  - [x] SetOverlayTexelAspect
-  - [x] GetOverlayTexelAspect
-  - [x] SetOverlaySortOrder
-  - [x] GetOverlaySortOrder
-  - [x] SetOverlayWidthInMeters
-  - [x] GetOverlayWidthInMeters
-  - [x] SetOverlayAutoCurveDistanceRangeInMeters
-  - [x] GetOverlayAutoCurveDistanceRangeInMeters
-  - [x] SetOverlayTextureColorSpace
-  - [x] GetOverlayTextureColorSpace
-  - [x] SetOverlayTextureBounds
-  - [x] GetOverlayTextureBounds
-  - [x] SetOverlayRenderModel
-  - [x] GetOverlayRenderModel
-  - [x] GetOverlayTransformType
-  - [x] SetOverlayTransformAbsolute
-  - [x] GetOverlayTransformAbsolute
-  - [x] SetOverlayTransformTrackedDeviceRelative
-  - [x] GetOverlayTransformTrackedDeviceRelative
-  - [x] SetOverlayTransformTrackedDeviceComponent
-  - [x] GetOverlayTransformTrackedDeviceComponent
-  - [x] SetOverlayTransformOverlayRelative
-  - [x] GetOverlayTransformOverlayRelative
-  - [x] ShowOverlay
-  - [x] HideOverlay
-  - [x] IsOverlayVisible
-  - [ ] GetTransformForOverlayCoordinates
-  - [ ] PollNextOverlayEvent
-  - [ ] SetOverlayInputMethod
-  - [ ] GetOverlayInputMethod
-  - [x] SetOverlayMouseScale
-  - [x] GetOverlayMouseScale
-  - [x] ComputeOverlayIntersection
-  - [ ] HandleControllerOverlayInteractionAsMouse
-  - [x] IsHoverTargetDisplay
-  - [x] SetGamepadFocusOverlay
-  - [x] GetGamepadFocusOverlay
-  - [ ] SetOverlayNeighbor
-  - [ ] MoveGamepadFocusToNeighbor
-  - [ ] GetOverlayDualAnalogTransform
-  - [ ] SetOverlayDualAnalogTransform
-  - [ ] GetOverlayTexture
-  - [ ] SetOverlayTexture
-  - [ ] ClearOverlayTexture
-  - [ ] SetOverlayRaw
-  - [ ] GetOverlayTextureSize
-  - [ ] SetOverlayFromFile
-  - [ ] ReleaseNativeOverlayHandle
-  - [x] CreateDashboardOverlay
-  - [x] IsDashboardVisible
-  - [ ] IsActiveDashboardOverlay
-  - [x] GetDashboardOverlaySceneProcess
-  - [x] SetDashboardOverlaySceneProcess
-  - [x] ShowDashboard
-  - [x] GetPrimaryDashboardDevice
-  - [ ] ShowKeyboard
-  - [ ] ShowKeyboardForOverlay
-  - [ ] GetKeyboardText
-  - [ ] HideKeyboard
-  - [ ] SetKeyboardTransformAbsolute
-  - [ ] SetKeyboardPositionForOverlay
-  - [ ] SetOverlayIntersectionMask
-  - [ ] GetOverlayFlags
-  - [x] ShowMessageOverlay
-  - [x] CloseMessageOverlay
+  - Management
+    - [x] FindOverlay
+    - [x] CreateOverlay
+    - [x] DestroyOverlay
+    - [x] SetHighQualityOverlay
+    - [x] GetHighQualityOverlay
+    - [x] GetOverlayKey
+    - [x] GetOverlayName
+    - [x] SetOverlayName
+    - [x] GetOverlayImageData
+    - [ ] ~~GetOverlayErrorNameFromEnum~~
+  - Rendering
+    - [x] SetOverlayRenderingPid
+    - [x] GetOverlayRenderingPid
+    - [x] SetOverlayFlag
+    - [x] GetOverlayFlag
+    - [x] SetOverlayColor
+    - [x] GetOverlayColor
+    - [x] SetOverlayAlpha
+    - [x] GetOverlayAlpha
+    - [x] SetOverlayTexelAspect
+    - [x] GetOverlayTexelAspect
+    - [x] SetOverlaySortOrder
+    - [x] GetOverlaySortOrder
+    - [x] SetOverlayWidthInMeters
+    - [x] GetOverlayWidthInMeters
+    - [x] SetOverlayAutoCurveDistanceRangeInMeters
+    - [x] GetOverlayAutoCurveDistanceRangeInMeters
+    - [x] SetOverlayTextureColorSpace
+    - [x] GetOverlayTextureColorSpace
+    - [x] SetOverlayTextureBounds
+    - [x] GetOverlayTextureBounds
+    - [x] SetOverlayRenderModel
+    - [x] GetOverlayRenderModel
+    - [x] GetOverlayTransformType
+    - [x] SetOverlayTransformAbsolute
+    - [x] GetOverlayTransformAbsolute
+    - [x] SetOverlayTransformTrackedDeviceRelative
+    - [x] GetOverlayTransformTrackedDeviceRelative
+    - [x] SetOverlayTransformTrackedDeviceComponent
+    - [x] GetOverlayTransformTrackedDeviceComponent
+    - [x] SetOverlayTransformOverlayRelative
+    - [x] GetOverlayTransformOverlayRelative
+    - [x] ShowOverlay
+    - [x] HideOverlay
+    - [x] IsOverlayVisible
+    - [x] GetTransformForOverlayCoordinates
+  - Input
+    - [ ] PollNextOverlayEvent
+    - [ ] SetOverlayInputMethod
+    - [ ] GetOverlayInputMethod
+    - [x] SetOverlayMouseScale
+    - [x] GetOverlayMouseScale
+    - [x] ComputeOverlayIntersection
+    - [ ] HandleControllerOverlayInteractionAsMouse
+    - [x] IsHoverTargetDisplay
+    - [x] SetGamepadFocusOverlay
+    - [x] GetGamepadFocusOverlay
+    - [ ] SetOverlayNeighbor
+    - [ ] MoveGamepadFocusToNeighbor
+    - [ ] GetOverlayDualAnalogTransform
+    - [ ] SetOverlayDualAnalogTransform
+    - [ ] SetOverlayIntersectionMask
+    - [ ] ~~GetOverlayFlags~~
+  - Texture
+    - [ ] GetOverlayTexture
+    - [ ] SetOverlayTexture
+    - [ ] ClearOverlayTexture
+    - [ ] SetOverlayRaw
+    - [ ] GetOverlayTextureSize
+    - [ ] SetOverlayFromFile
+    - [ ] ReleaseNativeOverlayHandle
+  - Dashboard
+    - [x] CreateDashboardOverlay
+    - [x] IsDashboardVisible
+    - [x] IsActiveDashboardOverlay
+    - [x] GetDashboardOverlaySceneProcess
+    - [x] SetDashboardOverlaySceneProcess
+    - [x] ShowDashboard
+    - [x] GetPrimaryDashboardDevice
+  - Keyboard
+    - [ ] ShowKeyboard
+    - [ ] ShowKeyboardForOverlay
+    - [ ] GetKeyboardText
+    - [ ] HideKeyboard
+    - [ ] SetKeyboardTransformAbsolute
+    - [ ] SetKeyboardPositionForOverlay
+  - Message Box
+    - [x] ShowMessageOverlay
+    - [x] CloseMessageOverlay
 
 - IVRRenderModels
   - [x] LoadRenderModel_Async
