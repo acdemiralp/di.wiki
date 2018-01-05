@@ -85,37 +85,40 @@
     - [x] AcknowledgeQuit_UserPrompt
 
 - IVRApplications
-  - [ ] AddApplicationManifest
-  - [ ] RemoveApplicationManifest
-  - [ ] IsApplicationInstalled
-  - [ ] GetApplicationCount
-  - [ ] GetApplicationKeyByIndex
-  - [ ] GetApplicationKeyByProcessId
-  - [ ] LaunchApplication
-  - [ ] LaunchTemplateApplication
-  - [ ] LaunchAPplicationFromMimeType
-  - [ ] LaunchDashboardOverlay
-  - [ ] CancelApplicationLaunch
-  - [ ] IdentifyApplication
-  - [ ] GetApplicationProcessId
-  - [ ] GetApplicationsErrorNameFromEnum
-  - [ ] GetApplicationPropertyString
-  - [ ] GetApplicationPropertyBool
-  - [ ] GetApplicationPropertyUint64
-  - [ ] SetApplicationAutoLaunch
-  - [ ] GetApplicationAutoLaunch
-  - [ ] SetDefaultApplicationForMimeType
-  - [ ] GetDefaultApplicationForMimeType
-  - [ ] GetApplicationSupportedMimeTypes
-  - [ ] GetApplicationsThatSupportMimeType
-  - [ ] GetApplicationLaunchArguments
-  - [ ] GetStartingApplication
-  - [ ] GetTransitionState
-  - [ ] PerformApplicationPrelaunchCheck
-  - [ ] GetApplicationsTransitionStateNameFromEnum
-  - [ ] IsQuitUserPromptRequested
-  - [ ] LaunchInternalProcess
-  - [ ] GetCurrentSceneProcessId
+  - Management
+    - [ ] AddApplicationManifest
+    - [ ] RemoveApplicationManifest
+    - [ ] IsApplicationInstalled
+    - [ ] GetApplicationCount
+    - [ ] GetApplicationKeyByIndex
+    - [ ] GetApplicationKeyByProcessId
+    - [ ] LaunchApplication
+    - [ ] LaunchTemplateApplication
+    - [ ] LaunchApplicationFromMimeType
+    - [x] LaunchDashboardOverlay
+    - [ ] CancelApplicationLaunch
+    - [ ] IdentifyApplication
+    - [ ] GetApplicationProcessId
+    - [ ] GetApplicationsErrorNameFromEnum
+  - Properties
+    - [ ] GetApplicationPropertyString
+    - [ ] GetApplicationPropertyBool
+    - [ ] GetApplicationPropertyUint64
+    - [ ] SetApplicationAutoLaunch
+    - [ ] GetApplicationAutoLaunch
+    - [ ] SetDefaultApplicationForMimeType
+    - [ ] GetDefaultApplicationForMimeType
+    - [ ] GetApplicationSupportedMimeTypes
+    - [ ] GetApplicationsThatSupportMimeType
+    - [ ] GetApplicationLaunchArguments
+  - Transition Methods
+    - [ ] GetStartingApplication
+    - [ ] GetTransitionState
+    - [ ] PerformApplicationPrelaunchCheck
+    - [ ] GetApplicationsTransitionStateNameFromEnum
+    - [ ] IsQuitUserPromptRequested
+    - [ ] LaunchInternalProcess
+    - [ ] GetCurrentSceneProcessId
 
 - IVRChaperone
   - [x] GetCalibrationState
