@@ -258,29 +258,29 @@
     - [x] GetTransformForOverlayCoordinates
   - Input
     - [ ] PollNextOverlayEvent
-    - [ ] SetOverlayInputMethod
-    - [ ] GetOverlayInputMethod
+    - [x] SetOverlayInputMethod
+    - [x] GetOverlayInputMethod
     - [x] SetOverlayMouseScale
     - [x] GetOverlayMouseScale
     - [x] ComputeOverlayIntersection
-    - [ ] HandleControllerOverlayInteractionAsMouse
+    - [x] HandleControllerOverlayInteractionAsMouse
     - [x] IsHoverTargetDisplay
     - [x] SetGamepadFocusOverlay
     - [x] GetGamepadFocusOverlay
-    - [ ] SetOverlayNeighbor
-    - [ ] MoveGamepadFocusToNeighbor
-    - [ ] GetOverlayDualAnalogTransform
-    - [ ] SetOverlayDualAnalogTransform
-    - [ ] SetOverlayIntersectionMask
+    - [x] SetOverlayNeighbor
+    - [x] MoveGamepadFocusToNeighbor
+    - [x] GetOverlayDualAnalogTransform
+    - [x] SetOverlayDualAnalogTransform
+    - [x] SetOverlayIntersectionMask
     - [ ] ~~GetOverlayFlags~~
   - Texture
-    - [ ] GetOverlayTexture
-    - [ ] SetOverlayTexture
-    - [ ] ClearOverlayTexture
-    - [ ] SetOverlayRaw
-    - [ ] GetOverlayTextureSize
-    - [ ] SetOverlayFromFile
-    - [ ] ReleaseNativeOverlayHandle
+    - [ ] ~~GetOverlayTexture~~
+    - [x] SetOverlayTexture
+    - [x] ClearOverlayTexture
+    - [x] SetOverlayRaw
+    - [x] GetOverlayTextureSize
+    - [x] SetOverlayFromFile
+    - [ ] ~~ReleaseNativeOverlayHandle~~
   - Dashboard
     - [x] CreateDashboardOverlay
     - [x] IsDashboardVisible
