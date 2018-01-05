@@ -241,15 +241,15 @@
   - [x] GetOverlayTextureBounds
   - [x] SetOverlayRenderModel
   - [x] GetOverlayRenderModel
-  - [ ] GetOverlayTransformType
-  - [ ] SetOverlayTransformAbsolute
-  - [ ] GetOverlayTransformAbsolute
-  - [ ] SetOverlayTransformTrackedDeviceRelative
-  - [ ] GetOverlayTransformTrackedDeviceRelative
-  - [ ] SetOverlayTransformTrackedDeviceComponent
-  - [ ] GetOverlayTransformTrackedDeviceComponent
-  - [ ] SetOverlayTransformOverlayRelative
-  - [ ] GetOverlayTransformOverlayRelative
+  - [x] GetOverlayTransformType
+  - [x] SetOverlayTransformAbsolute
+  - [x] GetOverlayTransformAbsolute
+  - [x] SetOverlayTransformTrackedDeviceRelative
+  - [x] GetOverlayTransformTrackedDeviceRelative
+  - [x] SetOverlayTransformTrackedDeviceComponent
+  - [x] GetOverlayTransformTrackedDeviceComponent
+  - [x] SetOverlayTransformOverlayRelative
+  - [x] GetOverlayTransformOverlayRelative
   - [x] ShowOverlay
   - [x] HideOverlay
   - [x] IsOverlayVisible
@@ -280,8 +280,8 @@
   - [ ] IsActiveDashboardOverlay
   - [x] GetDashboardOverlaySceneProcess
   - [x] SetDashboardOverlaySceneProcess
-  - [ ] ShowDashboard
-  - [ ] GetPrimaryDashboardDevice
+  - [x] ShowDashboard
+  - [x] GetPrimaryDashboardDevice
   - [ ] ShowKeyboard
   - [ ] ShowKeyboardForOverlay
   - [ ] GetKeyboardText
@@ -290,8 +290,8 @@
   - [ ] SetKeyboardPositionForOverlay
   - [ ] SetOverlayIntersectionMask
   - [ ] GetOverlayFlags
-  - [ ] ShowMessageOverlay
-  - [ ] CloseMessageOverlay
+  - [x] ShowMessageOverlay
+  - [x] CloseMessageOverlay
 
 - IVRRenderModels
   - [x] LoadRenderModel_Async
