@@ -73,9 +73,10 @@
     - [x] TriggerHapticPulse
     - [ ] ~~GetButtonIdNameFromEnum~~
     - [ ] ~~GetControllerAxisTypeNameFromEnum~~
-    - [x] CaptureInputFocus
-    - [x] ReleaseInputFocus
-    - [ ] ~~IsInputFocusCapturedByAnotherProcess~~
+    - [x] IsInputAvailable
+    - [x] IsSteamVRDrawingControllers
+    - [x] ShouldApplicationPause
+    - [x] ShouldApplicationReduceRenderingWork
   - Debug
     - [x] DriverDebugRequest
   - Firmware
